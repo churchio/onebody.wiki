@@ -16,7 +16,7 @@ script/server
 
 h2. Installation
 
-Create a "deploy" user with sudo powers, copy <code>config/deploy.rb.example</code> to <code>config/deploy.rb</code and tweak, then:
+Create a "deploy" user with sudo powers, make a copy of <code>config/deploy.rb.example</code> and tweak, then:
 <pre class="console"><code>cap deploy:install # works on Ubuntu
 cap deploy:setup
 cap deploy:cold</code></pre>
