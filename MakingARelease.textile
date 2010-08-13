@@ -10,3 +10,13 @@ These are some notes for myself...
 # Upgrade VM and upload to download.beonebody.org.
 # Make post on "blog.beonebody.com":http://blog.beonebody.com
 # Post message to "Twitter account":http://twitter.com/onebody
+
+h2. VM Stuff
+
+pre. sudo -u onebody mkdir -p /var/lib/onebody/photos/{pictures,people,families,groups,recipes}
+sudo rm /var/log/onebody/production.log
+sudo dd if=/dev/zero of=/zerofile; sudo rm /zerofile
+exit
+# login
+rm .bash_history
+shutdown -h now
