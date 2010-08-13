@@ -1,4 +1,8 @@
-To use, copy this script ("updateagent.rb":/seven1m/onebody/tree/master/updateagent.rb) somewhere. The script can run locally or remotely, separately from OneBody.
+Update Agent is the REST API client built to supersede the [[OneBodyConnector]]. UA takes a single CSV file for input and remotely synchronizes with your OneBody installation.
+
+h2. Usage
+
+To use, copy the script ("updateagent.rb":/seven1m/onebody/tree/master/updateagent.rb) somewhere. The script can run locally or remotely, separately from OneBody.
 
 Using your membership management software, reporting solution, database utility, custom script, etc., export your people and family data to a single comma separated values (CSV) file, e.g. people.csv.
 
@@ -10,7 +14,7 @@ Or, you can run @rake onebody:export:people:csv@ to export current OneBody data 
 
 Use the attributes @legacy_id@ and @legacy_family_id@ in order to track the identity/foreign keys from your existing membership management database. You may *not* use/include @id@ and @family_id@.
 
-Edit the first three constants below to match your environment. You can get your api key from OneBody (you must be a super user) by running the following command (on the server): 
+Edit the first three constants near the top of the file to match your environment. You can get your api key from OneBody (you must be a super user) by running the following command (on the server): 
 <pre class="console"><code>cd /path/to/onebody
 rake onebody:api:key EMAIL=admin@example.com</code></pre>
 (use your own email address; account must already exist)
