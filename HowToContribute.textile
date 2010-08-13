@@ -14,6 +14,6 @@ git remote add official git://github.com/seven1m/onebody.git</code></pre>
   <pre class="console"><code>git push</code></pre>
 # Do a "pull request" so we can merge your code.
 
-Once your code is merged in, you will probably want to bring your fork to the same point as the official repo. See "UsingGit#pull":/seven1m/onebody/wikis/usinggit#pull
+Once your code is merged in, you will probably want to bring your fork to the same point as the official repo. See "UsingGit#pull":/seven1m/onebody/wikis/usinggit#pull for help.
 
 See [[UsingGit]] and [[DevelopOneBody]] for more help.
