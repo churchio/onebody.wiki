@@ -53,6 +53,7 @@ See [[InstallOneBody]].
 
 h2. More Information
 
+* "Mailing List":http://groups.google.com/group/onebodyapp
 * OneBody is offered as a paid service at "beonebody.com":http://beonebody.com, with free accounts for small communities.
 * [[BuiltWith]]
 * [[OneBodyContributors]]
