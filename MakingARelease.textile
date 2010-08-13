@@ -20,3 +20,5 @@ exit
 # login
 rm .bash_history
 shutdown -h now
+VBoxManage modifyvdi /home/tim/.VirtualBox/VDI/onebody.vdi compact
+# export
