@@ -25,7 +25,7 @@ If you originally installed OneBody by downloading a tarball or zip file, do thi
 
 # "Backup your database.":/seven1m/onebody/databasebackups
 # Make a backup copy of your OneBody files, in case something goes wrong (just copy the entire directory somewhere safe).
-# Download the new version from "here":/seven1m/onebody/downloads.
+# Download the new zip/tarball from "here":/seven1m/onebody/downloads.
 # Extract all files on top of your existing path to OneBody. This will overwrite your current files with the new ones.
 # Run @sudo rake gems:install@
 # Run @sudo rake db:migrate@
