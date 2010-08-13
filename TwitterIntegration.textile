@@ -1,4 +1,4 @@
-**This feature is currently broken.**
+**This feature is currently broken. ([[FeedImport]] from Twitter still works, though -- that's different)**
 
 <strike>OneBody can optionally be integrated with "Twitter":http://twitter.com to allow for remote/mobile contact info lookup.
 
