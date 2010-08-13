@@ -1,6 +1,1 @@
-To start up "setup mode" enter the following at a terminal:
-<pre class="console"><code>ruby script/server -e setup</code></pre>
-
-With your web browser, visit http://localhost:3000.
-
-If you are "deploying with Capistrano":/seven1m/onebody/deploywithcapistrano, you can start the setup mode server with @cap onebody:setup:start@.
+The "setup mode" plugin is no longer installed by default. If you still need it, you can install it yourself from "here":http://github.com/seven1m/onebody-setup.
