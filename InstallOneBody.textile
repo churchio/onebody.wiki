@@ -49,7 +49,7 @@ Next, do these:
 
 # [[WebServerConfiguration]]
 # [[SchedulerSetup]]
-# [[OneBodyConnector]]
+# =[[OneBodyConnector]]= [[UpdateAgent]]
 # [[EmailSetup]]
 # [[ChangeSettings]]
 
