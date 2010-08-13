@@ -32,7 +32,7 @@ We recommend a VPS (virtual private server) type of hosting company, where you g
 
 h2. Who created [[OneBody]]?
 
-[[TimMorgan]] created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as an online directory.
+[[TimMorgan]] created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as an online directory. Since then other [[OneBodyContributors]] have helped out.
 
 h2. What happens if something breaks? Do you support your product?
 
