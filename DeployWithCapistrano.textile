@@ -26,9 +26,9 @@ Now "configure your web server":/seven1m/onebody/wikis/WebServerConfiguration.
 h2. Subsequent Updates
 
 First, update your local copy in case the deployment recipes have changed, then:
-<pre><code>cap deploy</code></pre>
+<pre><code>cap onebody:scheduler:stop deploy:migrations onebody:scheduler:start</code></pre>
 
-You may also need to run @cap deploy:migrate@ from time to time, if new database migrations are added to [[OneBody]].
+Note, at this time the [[TwitterBot]] does not have any recipes, so you'll have to manually stop and start the TwitterBot daemon.
 
 h2. Setup Mode
 
