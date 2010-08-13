@@ -17,7 +17,7 @@ Features:
 h2. Download
 
 * "Tarball":http://github.com/seven1m/onebody/tarball/stable
-* With Git: <code>git clone git://github.com/seven1m/onebody.git && git checkout stable</code>
+* With Git: <code>git clone git://github.com/seven1m/onebody.git && cd onebody && git checkout stable</code>
 
 h2. Getting Started
 
