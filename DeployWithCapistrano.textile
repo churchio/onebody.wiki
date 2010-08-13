@@ -33,7 +33,7 @@ See [[EmailSetup]] and [[CrontabSetup]] for the final pieces. In short, you coul
 h2. Upgrades
 
 First, update your local copy in case the deployment recipes have changed, then:
-<pre class="console"><code>cap deploy:migrations deploy:scheduler:restart</code></pre>
+<pre class="console"><code>cap deploy:migrations</code></pre>
 
 Occasionally, you'll need to upgrade the dependencies:
 <pre class="console"><code>cap deploy:install:dependencies</code></pre>
