@@ -14,14 +14,18 @@ script/server
 * [[FrequentlyAskedQuestions]]
 * *[[HowToContribute]]*
 
-h2. Installation (with Capistrano)
+h2. Installation with Capistrano
 
 Create a "deploy" user with sudo powers, make a copy of <code>config/deploy.rb.example</code> and tweak, then:
 <pre class="console"><code>cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
 cap deploy:setup
 cap deploy:cold</code></pre>
 
-See *[[InstallOneBody]]* and [[DeployWithCapistrano]] for more details.
+See [[DeployWithCapistrano]] for more details.
+
+h2. Manual Installation
+
+See [[InstallOneBody]].
 
 * [[RecommendedWebHosts]]
 * [[UpgradeOneBody]]
