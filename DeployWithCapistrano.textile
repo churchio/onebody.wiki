@@ -7,8 +7,8 @@ visudo # add deploy to sudoers file</code></pre>
 On the local computer:
 <pre><code>cd onebody
 cp config/deploy.rb.example config/deploy.rb
-# edit deploy.rb appropriately
-cap deploy:install
+# edit deploy.rb appropriately and save
+cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
 cap deploy:setup
 cap deploy:cold</code></pre>
 
