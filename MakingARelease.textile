@@ -7,5 +7,6 @@ These are some notes for myself...
 # Tag release: "x.y.z"
 # Push to GitHub.
 # Build deb package and upload to GitHub.
+# Upgrade VM and upload to apt.beonebody.com.
 # Make post on "blog.beonebody.com":http://blog.beonebody.com
 # Post message to "Twitter account":http://twitter.com/onebody
