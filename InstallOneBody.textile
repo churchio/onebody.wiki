@@ -28,7 +28,7 @@ h3. Via Git
 The preferred method is to download via "git":http://git.or.cz/.
 
 * Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
-* Install git on Linux: <code>sudo aptitude install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
+* Install git on Linux: <pre class="console">sudo aptitude install git</pre> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
 * [[InstallGitOnWindows]]
 
 <pre class="console"><code>mkdir -p /var/www/apps
