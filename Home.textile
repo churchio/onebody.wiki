@@ -6,8 +6,7 @@ h2. Getting Started
 
 Install [[OneBodyPrerequisites]], then download the tarball "here":http://github.com/seven1m/onebody/tarball/master and expand it.
 
-<pre class="console"><code>ruby script/server -e setup</code></pre>
-...and browse to "http://localhost:3000":http://localhost:3000.
+<pre class="console"><code>ruby script/server -e setup # then browse to http://localhost:3000</code></pre>
 
 See [[InstallOneBody]] for more in-depth instructions for installing on a production server.
 
