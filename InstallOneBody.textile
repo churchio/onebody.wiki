@@ -17,11 +17,11 @@ Check out the [[DeployWithCapistrano]] docs for a more maintainable way of insta
 
 h3. Via Git
 
-The preferred method is to download via "git":http://git.or.cz/.
+The preferred method is to download via "git":http://git-scm.com
 
-* Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
-* Install git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
-* [[InstallGitOnWindows]]
+* Install Git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#macosx)
+* Install Git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#linux)
+* Install Git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
 
 <pre class="console"><code>mkdir -p /var/www/apps
 cd /var/www/apps
