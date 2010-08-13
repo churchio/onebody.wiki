@@ -42,10 +42,4 @@ We recently released version 1.0 which represents the most stable and production
 
 h2. How hard is it to install?
 
-Depends.
-* If you just want to play around with the software, then it shouldn't take more than a few minutes of installing software and running some commands.
-* If you want to run OneBody for your community, you'll need some familiarity with running a server. We don't recommend running the software on a Windows server, so some understanding of Linux is important.
-
-h2. When will it be ready for me to install with one click?
-
-Probably never, since OneBody relies on so many things being just right. However, if you [[DeployWithCapistrano]] on Ubuntu, you will most likely find installation to be easier than you think.
+Easy! By far, the easiest way to install OneBody is to download our [[VirtualAppliance]] and fire it up in VMWare or VirtualBox. Once downloaded, you'll be up and running in only minutes.
