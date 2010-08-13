@@ -1,11 +1,11 @@
 This document contains (roughly) the commands needed to deploy [[OneBody]] with "Capistrano":http://www.capify.org/. Use in conjunction with [[InstallOneBody]].
 
 On the server:
-<pre><code>sudo adduser deploy
+<pre class="console"><code>sudo adduser deploy
 visudo # add deploy to sudoers file</code></pre>
 
 On the local computer:
-<pre><code>cd onebody
+<pre class="console"><code>cd onebody
 cp config/deploy.rb.example config/deploy.rb
 # edit deploy.rb appropriately and save
 cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
@@ -21,4 +21,4 @@ The Scheduler is a separate process that must be started in order for email and 
 h2. Upgrades
 
 First, update your local copy in case the deployment recipes have changed, then:
-<pre><code>cap deploy:migrations deploy:scheduler:restart</code></pre>
+<pre class="console"><code>cap deploy:migrations deploy:scheduler:restart</code></pre>
