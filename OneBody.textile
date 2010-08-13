@@ -1,3 +1,6 @@
 OneBody is free, open-source, web-based church directory and social networking software.
 
-See "http://beonebody.org":http://beonebody.org for more information.
+* See "http://beonebody.org":http://beonebody.org for a basic overview.
+* See "this wiki":http://github.com/seven1m/onebody/wikis for help setting up, getting involved, etc.
+* See the GitHub "source code repository":http://github.com/seven1m/onebody/tree/master to view the source.
+* See "the blog":http://onebodyapp.wordpress.com for the latest news.
