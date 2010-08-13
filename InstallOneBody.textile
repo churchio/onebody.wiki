@@ -34,7 +34,7 @@ Alternatively, you may download [[OneBody]] as a tarball "here":http://github.co
 
 h2. Dependencies
 
-<pre class="console"><code>[sudo] rake gems:install</code></pre>
+<pre class="console"><code>sudo rake gems:install</code></pre>
 
 h2. Setup
 
