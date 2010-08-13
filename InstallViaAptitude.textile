@@ -1,4 +1,4 @@
-This only works on Ubuntu 8.04 LTS.
+*This only works on Ubuntu 8.04 LTS.*
 
 First, edit your @/etc/apt/sources.list@ file and add the following on a line of its own below everything else:
 
