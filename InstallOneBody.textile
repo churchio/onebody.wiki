@@ -4,7 +4,7 @@
 
 All instructions assume you'll be installing on *Linux* or another flavor of Unix. The commands we provide apply to "Ubuntu":http://ubuntu.com, but should be adaptable to run on other major distributions. We don't recommend installing [[OneBody]] on Windows for real, though you can "DevelopOnWindows":/seven1m/onebody/wikis/DevelopOneBody.
 
-You can either install [[OneBody]] on your own in-house server, on a server you control somewhere else, or on a virtual private server (VPS). _A traditional shared web host will probably not give you the control needed to get [[OneBody]] up and running. See our [[RecommendedWebHosts]]._
+You can either install [[OneBody]] on your own in-house server, on a server you control somewhere else, or on a virtual private server (VPS). A traditional shared web host will probably not give you the control needed to get [[OneBody]] up and running. See our [[RecommendedWebHosts]].
 
 h2. Prerequisites
 
