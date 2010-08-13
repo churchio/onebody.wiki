@@ -12,7 +12,7 @@ To utilize:
     return matched;
   }
 });</code></pre>
-# Open the Rails console (script/console): <pre class="console"><code>Person.push_to_mongo</code></pre>
+# Open the Rails console (script/console) and type: <pre class="console"><code>Person.push_to_mongo</code></pre>
 # Add the following to you config/database.yml:<pre><code>mongo:
   host: localhost
   database: onebody</code></pre>
