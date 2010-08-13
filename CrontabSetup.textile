@@ -1,0 +1,26 @@
+OneBody has a handful of tasks that run on a scheduled basis. We use plain ol' crontab.
+
+First, check that you don't already have anything in your crontab. If you do, you may wish to edit manually.
+
+<pre class="console"><code>crontab -e</code></pre>
+
+You'll need the "whenever" gem from Javan Makhmali installed first:
+
+<pre class="console"><code>gem install chronic
+gem install javan-whenever -s http://gems.github.com</code></pre>
+
+See what entries will be added:
+
+<pre class="console"><code>cd path/to/onebody
+whenever</code></pre>
+
+You should something like the following:
+
+<pre>
+* * * * * /home/tim/Projects/onebody/script/inbox -e production "localhost" "onebody" "onebody"
+19 * * * * /home/tim/Projects/onebody/script/runner -e production "Group.update_memberships; NewsItem.update_from_feed; LogItem.flag_suspicious_activity"
+</pre>
+
+Now, to update your user crontab (not /etc/crontab), issue the following command (*warning*: this will overwrite your entire user crontab):
+
+<pre class="console"><code>whenever -w</code></pre>
