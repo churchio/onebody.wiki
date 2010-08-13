@@ -5,4 +5,4 @@ If you choose to install and maintain OneBody yourself, we recommend one of the 
 
 Be sure to select a server with at least 512MB of ram to adequately run OneBody.
 
-OneBody is also offered as a paid service at "beonebody.com":http://beonebody.com, with free accounts for small communities.
+OneBody is also offered as a paid service at "beonebody.com":http://beonebody.com.
