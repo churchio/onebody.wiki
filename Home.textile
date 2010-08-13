@@ -8,4 +8,4 @@ Get more information and view screenshots at "beonebody.com":http://beonebody.co
 
 h2. Open Source
 
-This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[GeneralPublicLicense]]. Its development is supported by paid hosting service at "beonebody.com":http://beonebody.com.
+This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[GeneralPublicLicense]].
