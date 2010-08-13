@@ -9,7 +9,7 @@ h2. Environment Setup
 <pre class="console"><code>ruby script/server -e setup</code></pre>
 ...and browse to http://localhost:3000. Switch the "environment" in the top-right to "development."
 
-h1. Run OneBody
+h2. Run OneBody
 
 <pre class="console"><code>ruby script/server</code></pre>
 ...and log in at http://localhost:3000 with @admin@example.com@ and password "secret".
