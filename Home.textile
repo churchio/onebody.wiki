@@ -1,1 +1,1 @@
-Welcome to the onebody wiki!
+[[a page|link]]
