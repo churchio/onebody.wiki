@@ -7,6 +7,7 @@ If you want to ensure the greatest chance for getting your modifications merged 
 # Fork [[OneBody]] on "GitHub":http://github.com.
 # Get a local copy and connect it to the official repo:
   <pre class="console"><code>git clone git@github.com:yourusername/onebody.git
+cd onebody
 git remote add official git://github.com/seven1m/onebody.git</code></pre>
 # Install [[OneBodyPrerequisites]] and [[DevelopOneBody]].
 # Push your changes to your GitHub repo:
