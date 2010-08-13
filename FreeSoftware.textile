@@ -1,0 +1,21 @@
+[[OneBody]] is "Free Software":/seven1m/onebody/wikis/Wikipedia:Free_software.
+
+h2. Costs Nothing
+
+It is free in the sense that it *costs nothing*. You get the full version
+(not a so-called "lite" or crippled version) for zero dollars. It's hard to be any
+clearer than that.
+
+h2. Free From Restriction
+
+Wikipedia says of Free Software:
+
+  Free software is software that can be used, studied, and modified without restriction,
+  and which can be copied and redistributed in modified or unmodified form either without
+  restriction, or with restrictions only to ensure that further recipients can also do these things.
+
+You and your church can use, improve, and distribute [[OneBody]] completely free, without restriction,
+provided you make your changes freely available in the same way we have.
+Bottom line: if you make improvements to the software, we'd like for you to share.
+
+See "our license":/seven1m/onebody/wikis//license.html for the nitty-gritty details.
