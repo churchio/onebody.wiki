@@ -1,5 +1,7 @@
 OneBody is free, open-source, web-based social networking and online directory software for churches.
 
+<a href="http://beonebody.com"><img src="http://timmorgan.org/images/onebody.png" alt="OneBody"/></a>
+
 Get more information and view screenshots at "beonebody.com":http://beonebody.com.
 
 *[[Download]]* | [[BuiltWith]] | [[HowToContribute]] | "Bugs":http://github.com/seven1m/onebody/issues | [[FrequentlyAskedQuestions]] | "Blog":http://blog.beonebody.com | "Google Group":http://groups.google.com/group/onebodyapp
