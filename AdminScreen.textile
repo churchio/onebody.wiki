@@ -1,8 +1,26 @@
-The Admin screen is available at <code>/administration</code> or by clicking "admin" near the top-right of any page. Anyone who is an admin or [[SuperAdmin]] can access this screen, while the things available there are limited according to the access the user has.
+The Admin screen is available at <code>/admin</code> or by clicking "admin" near the top-right of any page. Anyone who is an admin or [[SuperAdmin]] can access this screen, while the settings and options available there are limited according to the access the user has.
 
 h2. Admins
 
 On the left is the list of admins (not including "SuperAdmins":/seven1m/onebody/wikis/SuperAdmin). Each line is expandable to show/modify the specific privileges the user has.
+
+h2. Your Status
+
+This section tells you what type of administrator access you have.
+
+h2. Settings and Logo
+
+Most of the configuration of OneBody is done on the [[Settings]] screen.
+
+Also, if you're using a standard theme that supports it, you can easily upload a community logo file to be displayed in place of the standard text heading on the site.
+
+h2. Custom Theme
+
+If you're familiar with HTML, CSS, etc., this is where you can completely customize the overall look of the site. You can even upload additional images, CSS files, and more (called "assets").
+
+h2. System Pages
+
+Even if you have the [[ContentManagementSystem]] (CMS) feature disabled, some "pages" are modifiable in this section, including the Privacy Policy and other visible elements of the site.
 
 h2. Log
 
@@ -10,12 +28,20 @@ The log is where activity on the site is kept in case review is needed. Suspicio
 
 h2. Updates
 
-Because [[OneBody]] is synchronized from your church's standard membership database, data that needs to be updated there is saved so that staff can review.
+Because [[OneBody]] can optionally be synchronized from your church's standard membership database (a one-way sync), changes by users that need to be updated the other way are saved as "updates" so that staff can review.
 
 h2. Groups
 
-Creation of new groups must be approved by an admin. This section of the admin screen displays pending groups.
+Creation of new groups requires approval by an admin. This section of the admin screen displays pending groups.
 
 h2. Group Memberships
 
-Users must request to join a group and be approved by an admin. This section of the admin screen displays pending group memberships.
+Users can optionally (per group) be required to request to join a group. These requests are sent to group admins and can also be approved by an overall site admin. This section of the admin screen displays pending group memberships.
+
+h2. Import Data
+
+Use this administration screen to import user data from an external source via a Comma Separated Values (CSV) file. This is a simpler (but less powerful) alternative to using [[UpdateAgent]].
+
+h2. Export Data
+
+You can easily export the core of your database (people, family, and group data) to either XML or CSV format.
