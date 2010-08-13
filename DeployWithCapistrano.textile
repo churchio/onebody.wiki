@@ -12,7 +12,7 @@ cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
 cap deploy:setup
 cap deploy:cold</code></pre>
 
-Now set up a virtual host in Apache pointing to <code>/var/www/apps/onebody/current/public</code>. See [[WebServerConfiguration]] for help.
+Now set up a virtual host in Apache pointing to <code>/var/www/apps/onebody/current/public</code>. Check out "Passenger":http://modrails.com/ for more info.
 
 h2. Scheduler
 
