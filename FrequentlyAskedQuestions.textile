@@ -34,13 +34,11 @@ h2. What happens if something breaks? Do you support your product?
 
 If by support, you mean do we log into your server and fix what's broke, then the answer is _No_. But, by all means, we do our best to provide timely updates and bug fixes and help for common problems.
 
-h2. When will OneBody be _done_?
-
-At this point, OneBody is perpetually "beta" like all good software.
-
 h2. Is it stable?
 
-"Cedar Ridge":http://cedarridgecc.com has been using the software successfully since late 2006, so we believe it to be production ready.
+Yes. "Cedar Ridge":http://cedarridgecc.com (our pilot church) has been using the software successfully since late 2006. Other churches around the world use OneBody on a daily basis.
+
+We recently released version 1.0 which represents the most stable and production-ready version of OneBody yet. Of course, we will continue to add new features and squash any bugs we find, but stability is a primary goal going forward.
 
 h2. How hard is it to install?
 
