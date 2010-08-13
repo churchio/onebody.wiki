@@ -2,11 +2,17 @@ There is a special authentication resource available at @/authentications@.
 
 You must first authenticate to the [[API]] as a super user using HTTP basic auth.
 
+h2. Details
+
+Required parameters:
+* @authentication[email]@
+* @authentication[password]@
+
 Possible return values are:
-* 201, authenticated person as xml
-* 401, unauthorized (incorrect password)
-* 404, not found (email address not found)
-* 400, bad request - bad api authentication or not a super user
+* @201@, authenticated person as xml
+* @401@, unauthorized (incorrect password)
+* @404@, not found (email address not found)
+* @400@, bad request - bad api authentication or not a super user
 
 h2. Curl Example
 
