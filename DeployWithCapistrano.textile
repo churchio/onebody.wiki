@@ -16,7 +16,8 @@ Now set up a virtual host in Apache pointing to <code>/var/www/apps/onebody/curr
 
 h2. Scheduler
 
-The Scheduler is a separate process that must be started in order for email and other periodic processing to work. To start the Scheduler, run @script/scheduler start@ on the server or @cap deploy:scheduler:start@ on the client.
+The Scheduler is a separate process that must be started in order for email and other periodic processing to work.
+<pre class="console"><code>cap deploy:scheduler:start</code></pre>
 
 h2. Upgrades
 
