@@ -1,5 +1,3 @@
-OneBody ties in with your existing church [[MembershipDatabase]] to provide appropriate information to members (and to others you give access).
-
 The Directory provides some advanced search capability, including live search (search results update as you type/click without a page reload).
 
 When hovering your mouse over a person in the directory, additional information pops up to aide in finding the right person and to reduce the amount of clicking necessary to get at the information you want.
