@@ -8,13 +8,11 @@ h2. Environment Setup
 
 <pre class="console"><code>rake db:migrate</code></pre>
 
-If you want to start from a clean database, you'll need at least one user to log in with:
+You need at least one user in your database to log in:
 
-<pre class="console"><code>rake onebody:newuser</code></pre>
-
-If, instead, you want to start with some sample data:
-
-<pre class="console"><code>rake onebody:load_sample_data</code></pre>
+<pre class="console"><code>rake onebody:newuser
+# or...
+rake onebody:load_sample_data</code></pre>
 
 h2. Setup Mode (optional)
 
