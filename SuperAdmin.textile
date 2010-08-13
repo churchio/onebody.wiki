@@ -4,6 +4,6 @@ It is recommended that you only make one or maybe two people super admins, and o
 
 If you find yourself in a situation where you need to add a new Super Admin (i.e. you just set up [[OneBody]] and filled the database), you can do so with the following command:
 
-<pre><code>rake onebody:new_user RAILS_ENV=production</code></pre>
+<pre class="console"><code>rake onebody:new_user RAILS_ENV=production</code></pre>
 
 Then, restart your server for the new setting to take effect.
