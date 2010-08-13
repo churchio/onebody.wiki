@@ -3,17 +3,8 @@ In [[Edge]] exists new reporting functionality. The final product is targeted fo
 To utilize:
 
 # Install and run an instance of "MongoDB":http://www.mongodb.org (version 1.2.0 or higher).
-# Launch the console (bin/mongo) and type the following: <pre class="console"><code>db.system.js.save({_id: "select", value:
-  function(arr, fun){
-    var matched=[];
-    for(var i=0; i<arr.length; i++) {
-      if(fun(arr[i])) matched.push(arr[i]);
-    };
-    return matched;
-  }
-});</code></pre>
-# Open the Rails console (script/console) and type: <pre class="console"><code>Person.push_to_mongo</code></pre>
-# Add the following to you config/database.yml:<pre><code>mongo:
+# Run the following terminal command (this should be run regularly from cron, probably nightly, to keep the db up-to-date): <pre class="console"><code>script/runner -e ENVIRONMENT "Site.each { Person.push_to_mongo }"</code></pre> Be sure to replace ENVIRONMENT with either "development" or "production" (without quotes)
+# Add the following to your config/database.yml:<pre><code>mongo:
   host: localhost
   database: onebody</code></pre>
 # Visit @/admin/reports@ and get started!
