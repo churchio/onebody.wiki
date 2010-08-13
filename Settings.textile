@@ -1,0 +1,5 @@
+Almost all site configuration is done on the Settings screen. Navigate there by clicking "admin" in the upper-right of the screen, then click "Edit Settings."
+
+Click through all the tabs, read all the descriptions; a lot of functionality and customization is hidden away in this screen.
+
+*But be careful.* It is easy to lock yourself out of the site by removing your email address from the "Super Admins" setting box.
