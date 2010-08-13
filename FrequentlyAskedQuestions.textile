@@ -43,3 +43,13 @@ We recently released version 1.0 which represents the most stable and production
 h2. How hard is it to install?
 
 Easy! By far, the easiest way to install OneBody is to download our [[VirtualAppliance]] and fire it up in VMWare or VirtualBox. Once downloaded, you'll be up and running in only minutes.
+
+h2. How do users sign up?
+
+See [[HowLoginsWork]] for an explanation.
+
+h2. How do I add people to the database?
+
+To add individuals one-at-a-time, click the Directory tab, then click "Add Family." Once saved, you can add people to the family.
+
+To bulk import, click on "Import" from within the [[AdminScreen]], or use the [[UpdateAgent]].
