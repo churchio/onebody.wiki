@@ -26,9 +26,9 @@ h2. Do you provide a hosted service?
 
 Yes. Your can sign up for an account at "beonebody.com":http://beonebody.com.
 
-h2. Who created [[OneBody]]?
+h2. Who created OneBody?
 
-"Tim Morgan":http://timmorgan.org created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as an online directory. Since then other [[OneBodyContributors]] have helped out.
+"Tim Morgan":http://timmorgan.org created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as an online directory. Since then other [[Contributors]] have helped out.
 
 h2. What happens if something breaks? Do you support your product?
 
