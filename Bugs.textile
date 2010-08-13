@@ -1,1 +1,1 @@
-Please file bugs at "Lighthouse":http://onebody.lighthouseapp.com/projects/9168-onebody/tickets.
+Please file bugs at "here":http://github.com/seven1m/onebody/issues.
