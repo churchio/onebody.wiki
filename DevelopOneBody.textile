@@ -14,7 +14,7 @@ If, instead, you want to start with some sample data:
 
 h2. Setup Mode (optional)
 
-Setup Mode was created to eliminate some of the manual commands listed above, but is still under heavy development.
+Setup Mode was created to eliminate some of the manual commands listed above, but is still completely optional.
 
 <pre class="console"><code>ruby script/server -e setup</code></pre>
 ...and browse to http://localhost:3000. Switch the "environment" in the top-right to "development."
