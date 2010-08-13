@@ -20,5 +20,7 @@ If you have multi-site enabled, you must specify the site name, like this:
 
 h2. Methods
 
-[[HashifyPeople]]
-[[HashifyFamilies]]
+* [[HashifyPeople]]
+* [[HashifyFamilies]]
+* [[BatchPeople]]
+* [[BatchFamilies]]
