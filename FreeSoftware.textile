@@ -18,4 +18,4 @@ You and your church can use, improve, and distribute [[OneBody]] completely free
 provided you make your changes freely available in the same way we have.
 Bottom line: if you make improvements to the software, we'd like for you to share.
 
-See "our license":/seven1m/onebody/wikis//license.html for the nitty-gritty details.
+See "our license":http://beonebody.org/license.html for the nitty-gritty details.
