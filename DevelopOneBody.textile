@@ -9,8 +9,6 @@ h2. Environment Setup
 <pre class="console"><code>ruby script/server -e setup</code></pre>
 ...and browse to http://localhost:3000. Switch the "environment" in the top-right to "development."
 
-(After the initial setup, whenever there are changes to the DB, you must run @rake db:migrate@, not -e setup.)
-
 h2. Run OneBody
 
 <pre class="console"><code>ruby script/server</code></pre>
