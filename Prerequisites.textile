@@ -1,0 +1,40 @@
+* Ruby 1.8
+* Rubygems
+* ImageMagick
+* SQLite 3 (Ruby lib) or MySQL
+
+OneBody uses SQLite 3 for its database by default, to make getting up and running easier for *development*. If however, you are setting up a production environment, you should use MySQL.
+
+h2. Install on Mac
+
+Install "MacPorts":http://www.macports.org/ and add the following to your <code>/etc/profile</code>:
+<pre class="console"><code>PATH="/opt/local/bin:/opt/local/sbin:/usr/local/bin:/usr/local/sbin:/bin:/sbin:/usr/bin:/usr/sbin"</code></pre>
+
+Restart all terminal instances.
+<pre class="console"><code>sudo port install imagemagick
+sudo gem install rails sqlite3-ruby</code></pre>
+
+h2. Install on Linux
+
+Because each Linux Distribution can be slightly different, all commands are specific to our favorite, "Ubuntu":http://ubuntu.com (and will probably work on other Debian-based distributions).
+<pre class="console"><code>sudo aptitude install ruby1.8 libgems-ruby1.8 imagemagick libsqlite3-ruby1.8
+sudo gem install rails</code></pre>
+
+If you have trouble with RubyGems, try this:
+<pre class="console"><code>cd /tmp
+wget -nv http://rubyforge.org/frs/download.php/38646/rubygems-1.2.0.tgz
+tar xzf rubygems-1.2.0.tgz
+cd rubygems-1.2.0
+sudo ruby setup.rb
+sudo ln -sf /usr/bin/gem1.8 /usr/bin/gem
+sudo gem update --system</code></pre>
+
+h2. Install on Windows
+
+Install the Ruby One-Click Installer from "here":http://rubyforge.org/frs/?group_id=167&release_id=17128.
+When installing Ruby, install to <code>C:\ruby</code> as suggested -- not <code>C:\Program Files</code> or another path with a space.
+
+Download and install an ImageMagick binary from "here":http://www.imagemagick.org/script/binary-releases.php#windows.
+Choose <code>ImageMagick-x.y.z-Q16-windows-dll.exe</code> or similar.
+
+<pre class="console"><code>gem install rails sqlite3-ruby</code></pre>
