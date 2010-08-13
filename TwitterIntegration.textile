@@ -1,4 +1,6 @@
-OneBody can optionally be integrated with "Twitter":http://twitter.com to allow for remote/mobile contact info lookup.
+**This feature is currently broken.**
+
+<strike>OneBody can optionally be integrated with "Twitter":http://twitter.com to allow for remote/mobile contact info lookup.
 
 To setup, create a Twitter account for your community, and add the following command to your crontab:
 
@@ -28,4 +30,4 @@ d communityname address john smith
 
 h2. Privacy
 
-All the same privacy rules take effect. If a person has hidden a piece of their contact information, then lookup attempts via Twitter will return "info unavailable."
+All the same privacy rules take effect. If a person has hidden a piece of their contact information, then lookup attempts via Twitter will return "info unavailable."</strike>
