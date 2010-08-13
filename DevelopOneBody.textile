@@ -1,5 +1,9 @@
 *First*, install the [[OneBodyPrerequisites]].
 
+h2. Gem Dependencies
+
+<pre class="console"><code>rake gems:install</code></pre>
+
 h2. Environment Setup
 
 <pre class="console"><code>rake db:migrate</code></pre>
