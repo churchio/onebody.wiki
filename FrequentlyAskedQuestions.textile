@@ -24,11 +24,7 @@ That's up to you. The software is free, but your community will still need to pa
 
 h2. Do you provide a hosted service?
 
-*We're working on it.* Once ready, your community will be able to sign up for an account at "beonebody.com":http://beonebody.com.
-
-h2. Can you recommend a web hosting company where [[OneBody]] will run smoothly?
-
-We recommend a VPS (virtual private server) type of hosting company, where you get your very own virtual server and you have full control. "SliceHost":https://manage.slicehost.com/customers/new?referrer=198350528 is the best we think.
+Yes. Your can sign up for an account at "beonebody.com":http://beonebody.com.
 
 h2. Who created [[OneBody]]?
 
@@ -44,12 +40,14 @@ At this point, OneBody is perpetually "beta" like all good software.
 
 h2. Is it stable?
 
-"Cedar Ridge":http://cedarridgecc.com has been using the software for nearly two years now, so we believe it to be production ready.
+"Cedar Ridge":http://cedarridgecc.com has been using the software for nearly three years now, so we believe it to be production ready.
 
-h2. When will [[OneBody]] be ready for me to install with one click?
+h2. How hard is it to install?
+
+Depends.
+* If you just want to play around with the software, then it shouldn't take more than a few minutes of installing software and running some commands.
+* If you want to run OneBody for your community, you'll need some familiarity with running a server. We don't recommend running the software on a Windows server, so some understanding of Linux is important.
+
+h2. When will it be ready for me to install with one click?
 
 Probably never, since OneBody relies on so many things being just right. However, if you [[DeployWithCapistrano]] on Ubuntu, you will most likely find installation to be easier than you think.
-
-<hr/>
-
-*More questions and answers "here":http://digital.leadnet.org/2007/12/onebody-new-app.html.*
