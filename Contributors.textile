@@ -1,0 +1,8 @@
+Besides the thousands and thousands of lines of open-source code [[OneBody]] was [[BuiltWith]], here are the people who have contributed directly to the project:
+
+* "Tim Morgan":http://timmorgan.org
+* "Justin Richter":http://www.jetfive.com
+* "Power Church":http://powerchurch.com (Dan Taylor)
+* Ben Hudson
+* Kris Martin
+* "Robin Curry":http://www.robincurry.org
