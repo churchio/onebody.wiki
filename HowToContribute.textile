@@ -123,7 +123,7 @@ h2. Commit and Push Your Changes
 After you add your killer feature or kill that featured bug, you'll need to "commit" your changes and "push" them up to GitHub:
 
 <pre class="console"><code>git add files/you/added # if any
-git ci -a -v # now write a descriptive note at the top and save
+git commit -a -v # now write a descriptive note at the top and save
 git push</code></pre>
 
 Now, do a "pull request" on GitHub to let us know about all your hard work.
