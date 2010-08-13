@@ -1,1 +1,1 @@
-[[a page|link]]
+[[a page]]
