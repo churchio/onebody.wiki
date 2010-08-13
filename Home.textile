@@ -8,7 +8,7 @@ OneBody is web-based software that connects community members, especially church
 
 Social Network, Church Management System, Online Directory -- call it what you will; OneBody is a tool to help connect real physical communities online when they're not connecting in real life.
 
-[[BuiltWith]] | [[HowToContribute]]<br/>
+[[BuiltWith]] | [[HowToContribute]] | "Bugs":http://onebody.lighthouseapp.com/projects/9168-onebody/tickets<br/>
 [[FrequentlyAskedQuestions]] | "Blog":http://onebodyapp.wordpress.com | "Google Group":http://groups.google.com/group/onebodyapp
 
 <br clear="left"/>
