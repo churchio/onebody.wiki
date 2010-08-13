@@ -1,3 +1,7 @@
+If you'd like to make OneBody better, make it do something *you need.*
+
+If you want to ensure the greatest chance for getting your modifications merged in, check out UsingGit. In a nutshell, it looks something like this:
+
 # Fork the "OneBody tree":http://github.com/seven1m/onebody/tree/master on GitHub.
-# "UseGit":/seven1m/onebody/wikis/UsingGit.
+# [[DevelopOneBody]] (also see [[UsingGit]])
 # Commit and push your changes to GitHub and do a "pull request."
