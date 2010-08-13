@@ -32,13 +32,15 @@ h2. Features
 ** messaging
 ** favorites
 ** wall
+** Twitter integration
 * Membership Management
 ** sync with external source
 ** import, export
 ** basic church management system with add, edit, delete
+** unlimited custom fields
 * Content Management System
 ** visitor-facing website hosting
-** custom theme
+** custom theme and logo
 
 ...and more.
 
