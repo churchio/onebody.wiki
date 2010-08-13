@@ -21,6 +21,7 @@ h2. Installation
 
 h2. More Information
 
+* [[OneBodyBugs]]
 * [[OneBodyRoadmap]]
 * "Commits":/seven1m/onebody/commits/master
 * [[BuiltWith]]
