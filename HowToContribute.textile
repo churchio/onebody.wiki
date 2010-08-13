@@ -131,6 +131,7 @@ Now, do a "pull request" on GitHub to let us know about all your hard work.
 For more help with git commands, you can watch "this screencast":http://gitcasts.com/posts/normal-workflow and read all kinds of documentation at the "git-scm":http://git-scm.com site.
 
 <a name="sync-up"></a>
+
 h2. Getting Caught Up
 
 When you see the official repo is ahead of your fork, you have two main ways of getting the commits into your own repo:
