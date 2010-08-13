@@ -38,12 +38,20 @@ h2. Dependencies
 
 h2. Setup
 
+h3. Via "Setup Mode"
+
 <pre class="console"><code>ruby script/server -e setup</code></pre>
 
 Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up. Things to do:
 
 # Configure your database.
 # Enter [[ServiceAPIKeys]]
+
+h3. Via Command Line
+
+If you're unable to run setup mode, you can setup your database with this command:
+
+<pre class="console"><code>rake db:migrate RAILS_ENV=production</code></pre>
 
 Next steps:
 
