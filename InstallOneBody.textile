@@ -45,12 +45,12 @@ Browse to http://server:3000 (replace "server" with the name or IP of your serve
 # Configure your database.
 # Enter [[ServiceAPIKeys]]
 
-Next, do these:
+Next steps:
 
 # [[WebServerConfiguration]]
+# [[EmailSetup]]
 # <strike>[[SchedulerSetup]]</strike> [[CrontabSetup]]
 # [[UpdateAgent]]
-# [[EmailSetup]]
 # [[ChangeSettings]]
 
 h2. Upgrade
