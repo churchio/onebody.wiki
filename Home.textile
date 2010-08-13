@@ -21,6 +21,7 @@ h2. Installation
 ** [[EmailSetup]]
 ** [[SchedulerSetup]]
 * [[UpgradeOneBody]]
+* [[DeployWithCapistrano]]
 * [[OneBodyThemes]]
 
 h2. More Information
