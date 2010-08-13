@@ -1,1 +1,1 @@
-OneBody is license under the terms of the GNU General Public License, available "here":http://beonebody.org/license.html and at the GNU website here: http://www.gnu.org/copyleft/gpl.html
+OneBody is license under the terms of the GNU General Public License, available "here":http://beonebody.org/license.html and at the GNU website "here":http://www.gnu.org/copyleft/gpl.html.
