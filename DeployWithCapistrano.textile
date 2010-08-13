@@ -1,0 +1,47 @@
+On the server:
+<pre><code>
+sudo adduser deploy
+sudo mkdir -p /var/www/apps
+sudo chown deploy:deploy /var/www/apps
+mysql -uroot -p
+mysql> create database onebody;
+mysql> grant all on onebody.* to onebody@localhost identified by 'onebody';
+</code></pre>
+
+On the local computer:
+<pre><code>
+cd onebody
+cp config/deploy.rb.example config/deploy.rb
+# edit deploy.rb appropriately
+cap deploy:setup
+</code></pre>
+
+On the server, edit <code>shared/config/database.yml</code> to match your database settings (if different than defaults).
+
+On the local computer:
+<pre><code>
+cap deploy:cold
+</code></pre>
+
+Try to hit http://localhost:8000
+
+Now "configure your web server":/seven1m/onebody/wikis/Web[[ServerConfiguration]].
+
+h2. Subsequent Updates
+
+First, update your local copy in case the deployment recipes have changed, then:
+<pre><code>
+cap deploy
+</code></pre>
+
+h2. Setup Mode
+
+You can run [[OneBody]] in [[SetupMode]] with the following command:
+<pre><code>
+cap onebody:setup:start
+cap onebody:setup:secret # if you need the secret to log in
+</code></pre>
+
+Browse to http://yourserver:7999.
+
+<code>cap onebody:setup:stop</code> to stop the setup server.
