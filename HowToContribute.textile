@@ -15,7 +15,7 @@ git remote add official git://github.com/seven1m/onebody.git</code></pre>
 # Do a "pull request" so we can merge your code.
 
 To get up-to-date with the official repo:
-<pre class="console"><code>git pull official master
+<pre class="console"><code>git pull --rebase official master
 git push</code></pre>
 
 See [[UsingGit]] and [[DevelopOneBody]] for more help.
