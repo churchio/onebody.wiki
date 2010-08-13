@@ -17,11 +17,7 @@ h2. Installation
 
 * [[PaidSupport]]
 * [[RecommendedWebHosts]]
-* [[InstallOneBody]]
-** [[WebServerConfiguration]]
-** [[OneBodyConnector]]
-** [[EmailSetup]]
-** [[SchedulerSetup]]
+* *[[InstallOneBody]]* | [[WebServerConfiguration]] | [[OneBodyConnector]] | [[EmailSetup]] | [[SchedulerSetup]]
 * [[UpgradeOneBody]]
 * [[DeployWithCapistrano]]
 * [[OneBodyThemes]]
