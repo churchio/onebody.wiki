@@ -4,6 +4,8 @@ You can find a more broad overview of the project here: "beonebody.org":http://b
 
 Report a bug "here":http://onebody.lighthouseapp.com/projects/9168-onebody/tickets.
 
+*[[UpAndRunning]]* (the no-fuss install so you can see OneBody in action)
+
 h2. Getting Started
 
 * [[HowItWorks]]
