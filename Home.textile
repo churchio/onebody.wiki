@@ -34,8 +34,5 @@ See [[InstallOneBody]].
 h2. More Information
 
 * OneBody is offered as a paid service at "beonebody.com":http://beonebody.com, with free accounts for small communities.
-* "Bugs":http://onebody.lighthouseapp.com/projects/9168-onebody/tickets
-* [[OneBodyRoadmap]]
-* "Commits":/seven1m/onebody/commits/master
 * [[BuiltWith]]
 * [[OneBodyContributors]]
