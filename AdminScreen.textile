@@ -1,30 +1,36 @@
-The Admin screen is available at <code>/admin</code> or by clicking "admin" near the top-right of any page. Anyone who is an admin or [[SuperAdmin]] can access this screen, while the settings and options available there are limited according to the access the user has.
+<a href="http://seven1m.github.com/onebody/images/admin.png"><img src="http://seven1m.github.com/onebody/images/admin.350.png" style="float:left;margin:0 15px 15px 0;"></a>
+
+The Admin screen is available at <code>/admin</code> or by clicking "admin" near the top-right of any page.
+
+Anyone who is an administrator or [[SuperAdmin]] can access this screen, while the settings and options available are limited according to the access the user has.
+
+<br clear="left"/>
 
 h2. Admins
 
 On the left is the list of admins (not including "SuperAdmins":/seven1m/onebody/wikis/SuperAdmin). Each line is expandable to show/modify the specific privileges the user has.
 
-h2. Your Status
+h2. Customization
 
-This section tells you what type of administrator access you have.
-
-h2. Settings and Logo
+h3. Settings
 
 Most of the configuration of OneBody is done on the [[Settings]] screen.
 
+h3. Community Logo
+
 Also, if you're using a standard theme that supports it, you can easily upload a community logo file to be displayed in place of the standard text heading on the site.
 
-h2. Custom Theme
+h3. Custom Theme
 
-If you're familiar with HTML, CSS, etc., this is where you can completely customize the overall look of the site. You can even upload additional images, CSS files, and more (called "assets").
+If you're familiar with HTML, CSS, etc., click "Custom Theme" to completely customize the overall look of the site. You can even upload additional images, CSS files, and more (called "assets").
 
-h2. System Pages
+h3. Pages
 
 Even if you have the [[ContentManagementSystem]] (CMS) feature disabled, some "pages" are modifiable in this section, including the Privacy Policy and other visible elements of the site.
 
-h2. Log
+h2. Your Status
 
-The log is where activity on the site is kept in case review is needed. Suspicious activity is flagged for review by trained staff. This is done to protect people from harassment, and especially to protect children from predators or other harmful Internet activity.
+This section tells you what type of administrator access you have.
 
 h2. Updates
 
@@ -33,6 +39,10 @@ Because [[OneBody]] can optionally be synchronized from your church's standard m
 h2. Groups
 
 Creation of new groups requires approval by an admin. This section of the admin screen displays pending groups.
+
+h2. Log
+
+The log is where activity on the site is kept in case review is needed. Suspicious activity is flagged for review by trained staff. This is done to protect people from harassment, and especially to protect children from predators or other harmful Internet activity.
 
 h2. Group Memberships
 
