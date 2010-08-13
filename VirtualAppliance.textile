@@ -11,25 +11,6 @@ h2. Email
 
 Postfix is installed to handle email. You'll need to modify @/etc/postfix/main.cf@ to accept email for your domain, and of course set up the proper MX records and other DNS records to properly accept email for your domain.
 
-h2. Directory Layout
-
-See [[DebianPackage]] for information about the directory layout of the OneBody files.
-
 h2. Running Commands
 
-The web app runs as the user @onebody@, but you cannot log in as that user. To run database migrations, rake tasks, or other scripts as the @onebody@ user (which you should always), use the @sudo@ command like this:
-
-<pre class="console"><code>sudo -u onebody COMMAND</code></pre>
-
-Also, you'll need to tell Rails which environment to work in, which will almost certainly be "production." To specify that for Rake tasks, specify it like so:
-
-<pre class="console"><code>RAKE_COMMAND RAILS_ENV=production</code></pre>
-
-So, putting it all together, the @onebody:settings@ rake task (see [[RakeTasks]]) would be executed like so:
-
-<pre class="console"><code>cd /usr/lib/onebody
-sudo -u onebody rake onebody:sites RAILS_ENV=production</code></pre>
-
-The console can be run with this command (RAILS_ENV isn't needed for this script -- just pass the environment as the last arg):
-
-<pre class="console"><code>sudo -u onebody script/console production</code></pre>
+See [[DebianPackage]] for information about the directory layout of the OneBody files and how to run commands.
