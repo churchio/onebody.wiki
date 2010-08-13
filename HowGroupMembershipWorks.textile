@@ -12,16 +12,16 @@ There's not much to say about this group type, as it works about like you'd expe
 
 h2. Linked Group
 
-First, let's talk a bit about the [[OneBodyConnector]]. 
+First, let's talk a bit about [[UpdateAgent]]. 
 
 h3. The "Classes" Field
 
-One of the fields imported through your Connector is the "classes" field. At our pilot church, class and committee membership is handled by our standard membership management software. Each of these classes/committees have a unique three to six character code, so for each person imported, we join each of their class/committee membership codes into a string, separated by comma, and put it in the "classes" field.
+One of the fields imported through UpdateAgent (or via the simple web-based CSV import) is the "classes" field. This is a simple text field where you can store unique group ids from your external data source, separated by comma.
 
 h3. The "Link Code" Field
 
-When editing groups, you may have noticed the "Class Link Code(s)" field. This is a space to enter one or more codes from the "classes" field we talked about above. When this field contains something, membership in that group is said to be "linked," meaning it is automatically managed by the system, based on data passed in through the connector. Changes in the membership management software should cause a change in synchronized data and the data in [[OneBody]] (whenever the Connector runs). This automatically changes the membership rolls of the linked group.
+When editing groups, you may have noticed the "Class Link Code(s)" field. This is a space to enter one or more codes from the "classes" field we talked about above. When this field contains something, membership in that group is said to be "linked," meaning it is automatically managed by the system, based on data passed in through data synchronization (and available in the "classes" field).
 
-h2. Parents Of Group
+h2. "Parents Of" Group
 
-This one shouldn't require much explanation. If you select a group for the "Parents of" field when editing a group, then membership in that group is automatically generated based on pulling parents of kids/youth from the selected group.
+If you select a group for the "Parents of" field when editing a group, then membership in that group is automatically generated based on pulling parents of kids/youth from the selected group.
