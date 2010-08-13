@@ -6,7 +6,6 @@ Features:
 * Groups (with email list management, attendance tracking, and more)
 * Social Network
 * Content Management System
-...and more.
 
 [[FrequentlyAskedQuestions]] | [[HowItWorks]] | "Blog":http://onebodyapp.wordpress.com | *[[HowToContribute]]*
 
