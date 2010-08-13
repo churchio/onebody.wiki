@@ -1,5 +1,10 @@
 OneBody is web-based software that connects community members, especially churches, on the web.
 
+* [[HowItWorks]]
+* [[FeatureList]]
+* [[FrequentlyAskedQuestions]]
+* *[[HowToContribute]]*
+
 h2. Getting Started
 
 Install [[OneBodyPrerequisites]], then download "the tarball":http://github.com/seven1m/onebody/tarball/master and expand it.
@@ -8,11 +13,6 @@ rake db:migrate
 rake onebody:newuser # or rake onebody:load_sample_data
 script/server
 # browse to http://localhost:3000</code></pre>
-
-* [[HowItWorks]]
-* [[FeatureList]]
-* [[FrequentlyAskedQuestions]]
-* *[[HowToContribute]]*
 
 h2. Installation with Capistrano
 
