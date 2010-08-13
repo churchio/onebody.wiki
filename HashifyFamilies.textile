@@ -1,4 +1,4 @@
-The “hashify” method is used to compare local records to remote ones, to determine if changes were made that need to be pushed to the remote end.
+The “hashify” [[API]] method is used to compare local records to remote ones, to determine if changes were made that need to be pushed to the remote end.
 
 *POST to /families/hashify.xml*
 
