@@ -2,7 +2,7 @@ OneBody is free, open-source, web-based social networking and online directory s
 
 Get more information and view screenshots at "beonebody.com":http://beonebody.com.
 
-*[[HowToContribute]]* | [[BuiltWith]] | "Bugs":http://github.com/seven1m/onebody/issues | [[FrequentlyAskedQuestions]] | "Blog":http://onebodyapp.wordpress.com | "Google Group":http://groups.google.com/group/onebodyapp
+*[[HowToContribute]]* | [[BuiltWith]] | "Bugs":http://github.com/seven1m/onebody/issues | [[FrequentlyAskedQuestions]] | "Blog":http://blog.beonebody.com | "Google Group":http://groups.google.com/group/onebodyapp
 
 h2. Open Source
 
