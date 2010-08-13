@@ -1,6 +1,4 @@
-OneBody is web-based software that connects churchgoers on the web. You can find a more broad overview of the project at "beonebody.org":http://beonebody.org.
-
-Our development on this project is completely open, and "you can contribute":/seven1m/onebody/wikis/HowToContribute! Report bugs "here":http://onebody.lighthouseapp.com/projects/9168-onebody/tickets.
+OneBody is web-based software that connects community members, especially churches, on the web.
 
 h2. Getting Started
 
