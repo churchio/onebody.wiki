@@ -1,0 +1,15 @@
+[[OneBody]] must have access to an email server to send and receive email.
+
+h2. Outgoing Email
+
+# Start [[OneBody]] in [[SetupMode]]:
+  @script/server -e setup@
+# Browse to http://server:3000 (replace "server" with your server name or IP) and click the Global Settings tab. Edit the Domain and Host settings appropriately.
+
+h2. Incoming Email
+
+To set up [[OneBody]] to accept email on your domain, set up your favorite email server (we use "Postfix":http://www.postfix.org/) and:
+
+# Create a catch-all address/mailbox for your domain (this will be different for every mail server). You'll also need a username and password capable of logging into this mailbox via POP and downloading the email.
+
+# Set [[OneBody]] to check for email every minute by making a copy of the @db/tasks/minutely/email_downloader.example@ (or just remove ".example") and edit appropriately. Make sure "Scheduler":/seven1m/onebody/wikis/SchedulerSetup is running.
