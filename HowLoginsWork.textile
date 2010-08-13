@@ -1,22 +1,5 @@
-Straight out of a recent email sent describing the process
+Currently, there is no "provided" way of transferring passwords from outside the system into [[OneBody]].
 
-  Currently, there is no "provided" way of transferring passwords from
-  outside the system into [[OneBody]]. Though, it's all just Ruby, so it is
-  possible.
+Rather, OneBody was designed like this: a typical/potential user goes to the website and clicks the big question mark "I need help" link. They enter their email address and get a verification link sent to their email. They then click the link and taken back to the site where they enter their password. Or they can choose one of the other verification methods (mobile phone, birthday verification) in case their email address isn't in the system.
 
-  How we use the system is this: a new user goes to the website and
-  clicks the big question mark "I need help" link. They enter their
-  email address and get a verification link sent to their email. They
-  then click the link and taken back to the site where they enter their
-  password. Or they can choose one of the other verification methods
-  (mobile phone, birthday verification) in case we don't have their
-  email address on file.
-
-  We do it this way because we don't have user passwords anywhere else
-  in our church. This is the only app where people "log in."  Also, we
-  didn't want to assign passwords to people and send them out in email,
-  because a good portion of our members would be very confused by this.
-  Since only staff people can enter a user's email address, and only
-  people marked as Member/Attender can log into our system (or verify in
-  such a way they would be able to log in), it is relatively secure from
-  unauthorized persons trying to gain access.
+Effectively, the user's email address or mobile phone number (and the verification of) is proof enough that they belong to the community and can sign into the site.
