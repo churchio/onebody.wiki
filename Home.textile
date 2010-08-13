@@ -16,11 +16,15 @@ script/server
 
 h2. Installation
 
-* *[[InstallOneBody]]* | [[WebServerConfiguration]] | [[OneBodyConnector]] | [[EmailSetup]] | [[SchedulerSetup]]
-* [[PaidSupport]]
+Create a "deploy" user with sudo powers, copy <code>config/deploy.rb.example</code> to <code>config/deploy.rb</code and tweak, then:
+<pre class="console"><code>cap deploy:install # works on Ubuntu
+cap deploy:setup
+cap deploy:cold</code></pre>
+
+See *[[InstallOneBody]]* and [[DeployWithCapistrano]] for more details.
+
 * [[RecommendedWebHosts]]
 * [[UpgradeOneBody]]
-* [[DeployWithCapistrano]]
 * [[OneBodyThemes]]
 
 h2. More Information
