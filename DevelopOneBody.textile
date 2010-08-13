@@ -10,7 +10,7 @@ h2. Environment Setup
 
 You need at least one user in your database to log in:
 
-<pre class="console"><code>rake onebody:newuser
+<pre class="console"><code>rake onebody:new_user
 # or...
 rake onebody:load_sample_data</code></pre>
 
