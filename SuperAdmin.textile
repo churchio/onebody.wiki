@@ -2,6 +2,10 @@ OneBody has the concept of a "Super Admin" as a way to specify one (or more than
 
 It is recommended that you only make one or maybe two people super admins, and only people you absolutely trust not to break the system. The rest of your admins can be created via the interface in the Admin section.
 
+h2. Add a Super Admin From the Command Line
+
+**You can only do this if you host OneBody yourself. Otherwise, you'll need to contact your host.**
+
 If you find yourself in a situation where you need to add a new Super Admin (i.e. you just set up [[OneBody]] and filled the database), you can do so with the following command:
 
 <pre class="console"><code>rake onebody:new_user RAILS_ENV=production</code></pre>
