@@ -13,7 +13,7 @@ Postfix is installed to handle email. You'll need to modify @/etc/postfix/main.c
 
 h2. Directory Layout
 
-See [[DebianPackage]] for information about the directory layout of the OneBod files.
+See [[DebianPackage]] for information about the directory layout of the OneBody files.
 
 h2. Running Commands
 
