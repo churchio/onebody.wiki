@@ -1,5 +1,3 @@
-h1. Admin Screen
-
 The Admin screen is available at <code>/administration</code> or by clicking "admin" near the top-right of any page. Anyone who is an admin or [[SuperAdmin]] can access this screen, while the things available there are limited according to the access the user has.
 
 h2. Admins
