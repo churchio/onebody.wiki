@@ -4,9 +4,9 @@ If you'd like to make OneBody better, fix a bug or make it do something *you nee
 
 h2. Install Git
 
-* Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
-* Install git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
-* [[InstallGitOnWindows]]
+* Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#macosx)
+* Install git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#linux)
+* Install git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
 
 h2. Install the Prerequisites
 
