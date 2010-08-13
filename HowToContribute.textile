@@ -1,17 +1,32 @@
-<div style="border:1px solid #ccc;background-color:#ffc;padding:5px;">
-If you'd like to make OneBody better, fix a bug or make it do something *you need.*
-</div>
+*[[Contributors]] are welcome!* OneBody is what it is because of people like you meeting the needs of their own community. If there's something you'd like to see OneBody do (or do better), or you want an annoying bug fixed, and can make it happen, then _go for it_! In short, do the work that _you_ need done.
 
+Below is a fairly good resource for getting you started.
+
+* <a href="#install-git">Install Git</a>
+* <a href="#install-prerequisites">Install Prerequisites</a>
+* <a href="#first-time-setup">First Time Setup</a>
+* <a href="#get-code">Grab the Code</a>
+* <a href="#setup-database">Setup the Database</a>
+** <a href="#setup-database-sqlite">SQLite (easiest)</a>
+** <a href="#setup-database-mysql">MySQL (harder)</a>
+* <a href="#start-server">Start the Development Server</a>
+* <a href="#do-work">Add [Your Awesome Feature] or Fix [Bug You Found]</a>
+* <a href="#commit-and-push">Commit and Push Your Changes</a>
+* <a href="#sync-up">Getting Caught Up</a>
+
+<a name="install-git"></a>
 h2. Install Git
 
 * Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#macosx)
 * Install git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#linux)
 * Install git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
 
-h2. Install the Prerequisites
+<a name="install-prerequisites"></a>
+h2. Install Prerequisites
 
 See [[Prerequisites]].
 
+<a name="first-time-setup"></a>
 h2. First Time Setup
 
 First, you need to set up Git to know who you are and set a few other settings as well:
@@ -19,6 +34,7 @@ First, you need to set up Git to know who you are and set a few other settings a
 git config --global user.name "John Doe"
 git config --global apply.whitespace nowarn</code></pre>
 
+<a name="get-code"></a>
 h2. Grab the Code
 
 Fork "OneBody on GitHub":http://github.com/seven1m/onebody. Then: 
@@ -26,15 +42,18 @@ Fork "OneBody on GitHub":http://github.com/seven1m/onebody. Then:
 cd onebody
 git remote add official git://github.com/seven1m/onebody.git</code></pre>
 
+<a name="setup-database"></a>
 h2. Setup the Database
 
 Choose your database...
 
+<a name="setup-database-sqlite"></a>
 h3. SQLite (easiest)
 
 <pre class="console"><code>rake db:migrate
 rake onebody:load_sample_data</code></pre>
 
+<a name="setup-database-mysql"></a>
 h3. MySQL (harder)
 
 You'll need to install "MySQL"http://mysql.org (easy as @sudo aptitude install mysql-server@ on Ubuntu). Then:
@@ -69,16 +88,19 @@ Now, migrate and load the sample data:
 <pre class="console"><code>rake db:migrate
 rake onebody:load_sample_data</code></pre>
 
+<a name="start-server"></a>
 h2. Start the Development Server
 
 <pre class="console"><code>ruby script/server</code></pre>
 
 Now, browse to "http://localhost:3000":http://localhost:3000
 
+<a name="do-work"></a>
 h2. Add [Your Awesome Feature] or Fix [Bug You Found]
 
 If you're new to Ruby and Rails, check out the Rails "documentation page":http://rubyonrails.org/documentation.
 
+<a name="commit-and-push"></a>
 h2. Commit and Push Your Changes
 
 After you add your killer feature or kill that featured bug, you'll need to "commit" your changes and "push" them up to GitHub:
@@ -91,6 +113,7 @@ Now, do a "pull request" on GitHub to let us know about all your hard work.
 
 For more help with git commands, you can watch "this screencast":http://gitcasts.com/posts/normal-workflow and read all kinds of documentation at the "git-scm":http://git-scm.com site.
 
+<a name="sync-up"></a>
 h2. Getting Caught Up
 
 When you see the official repo is ahead of your fork, you have two main ways of getting the commits into your own repo:
