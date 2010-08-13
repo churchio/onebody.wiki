@@ -2,7 +2,7 @@ OneBody has a handful of tasks that run on a scheduled basis. We use plain ol' c
 
 First, do some [[EmailSetup]].
 
-Second, check that you don't already have anything in your crontab. If you do, you may wish to edit it manually instead of performing the steps below.
+Second, check that you don't already have anything in your crontab. If you do, you may wish to edit it manually instead of performing the steps below. *Because it will be overwritten.*
 
 <pre class="console"><code>crontab -e</code></pre>
 
