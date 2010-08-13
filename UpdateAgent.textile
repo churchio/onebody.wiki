@@ -1,3 +1,3 @@
-UpdateAgent is the REST API client built to supersede the OneBody Connector concept. UA takes a single CSV file for input and remotely synchronizes with your OneBody installation.
+UpdateAgent is the REST API client that takes a single CSV file for input and remotely synchronizes with your OneBody installation.
 
-UpdateAgent is hosted as a separate project on GitHub: "github.com/seven1m/onebody-updateagent":http://github.com/seven1m/onebody-updateagent. The Readme includes instructions for installation, configuration, and usage.
+UpdateAgent is hosted as a "separate project":http://github.com/seven1m/onebody-updateagent on GitHub. The Readme includes instructions for installation, configuration, and usage.
