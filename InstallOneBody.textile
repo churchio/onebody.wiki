@@ -62,4 +62,4 @@ If you downloaded via Git:
 
 If you downloaded via tarball, you'll need to download the "latest version":http://github.com/seven1m/onebody/tarball/stable and update your local files.
 
-It may also be necessary to run <code>[sudo] rake gems:install</code> after upgrading.
+It may also be necessary to run <code>[sudo] rake gems:install</code> after upgrading. Use <code>cap deploy:install:dependencies</code> if you deployed with Capistrano.
