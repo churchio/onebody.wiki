@@ -38,7 +38,7 @@ h2. Is it stable?
 
 Yes. "Cedar Ridge":http://cedarridgecc.com (our pilot church) has been using the software successfully since late 2006. Other churches around the world use OneBody on a daily basis.
 
-We recently released version 1.0 which represents the most stable and production-ready version of OneBody yet. Of course, we will continue to add new features and squash any bugs we find, but stability is a primary goal going forward.
+We recently released version 1.0 which represents the most stable and production-ready version of OneBody yet. Of course, we will continue to add new features, but stability is a primary goal going forward.
 
 h2. How hard is it to install?
 
