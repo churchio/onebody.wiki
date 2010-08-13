@@ -1,3 +1,5 @@
+This document contains (roughly) the commands needed to deploy [[OneBody]] with "Capistrano":http://www.capify.org/. Use in conjunction with [[InstallOneBody]].
+
 On the server:
 <pre><code>sudo adduser deploy
 sudo mkdir -p /var/www/apps
