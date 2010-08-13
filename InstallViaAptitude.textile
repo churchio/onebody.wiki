@@ -4,7 +4,7 @@ First, edit your @/etc/apt/sources.list@ file and add the following on a line of
 
 <pre><code>deb http://apt.beonebody.org hardy main</code></pre>
 
-Then, you'll need to add my public key so apt will trust the download:
+Then, you'll need to add my (Tim's) public key so apt will trust the download:
 
 <pre class="console"><code>cd /tmp
 wget http://timmorgan.org/public_key.asc
