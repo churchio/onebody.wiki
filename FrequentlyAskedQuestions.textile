@@ -49,7 +49,7 @@ h2. Who created [[OneBody]]?
 [[TimMorgan]] created the software originally
 for "Cedar Ridge Christian Church":http://cedarridgecc.com as a replacement
 for its aging online directory. The project grew from there with
-help from other "contributors":/seven1m/onebody/wikis/One[[BodyContributors]].
+help from other "contributors":/seven1m/onebody/wikis/OneBodyContributors.
 
 h2. What happens if something breaks? Do you support your product?
 
