@@ -1,4 +1,6 @@
-*First, install the [[OneBodyPrerequisites]].*
+<div style="border:1px solid #ccc;background-color:#ffc;padding:5px;">
+First, install the [[OneBodyPrerequisites]].
+</div>
 
 h2. From The Command Line
 
