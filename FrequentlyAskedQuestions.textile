@@ -1,24 +1,30 @@
-*More questions and answers "here":http://digital.leadnet.org/2007/12/onebody-new-app.html.*
-
 h2. What is [[OneBody]]?
 
-Software that runs on a server, either a server inside your church or a paid web host somewhere else, that provides a secure online application for use by church members/attenders (and other people you give access) as a communication medium and social networking tool.
+OneBody is software that runs on a server you control and provides a secure online application for use by community members as a communication medium and social networking tool.
 
-h2. What kind of church is it for?
+h2. What kind of community is it for?
 
-Any kind we suppose. While it was written specifically for a medium independent protestant Christian church, we think it could work for just about any kind of church. And for that matter, with a bit of work, [[OneBody]] might make a decent online community type site for just about any group of people, religious or not (but we haven't tried that yet).
+OneBody was written specifically for a medium independent protestant church, but it is built to accommodate any sort of community.
+
+h2. What size community is it designed for?
+
+Any size, from 10 people on up to thousands. The capacity to handle many users at the same time will depend directly on the capability of your server hardware and how you set up the software. Though, one modern server should be able to handle hundreds of simultaneous users at any given time.
+
+h2. What does it cost?
+
+Nothing.
 
 h2. Is it completely free, or do you mean the "lite" version is free?
 
-No, the entire package is completely and absolutely free. [[OneBody]] is not a so-called "lite" version with just the basic features. There is no big-brother version with the rest of the goods. You get it all in one package, no strings attached.
+No, the entire package is completely and absolutely free. [[OneBody]] is not a so-called "lite" version. You get it all in one package, no strings attached.
 
 h2. OK, so it's free, but what about hosting?
 
-That's up to you. The software is free, but your church will still need to pay a web host or set up a server inside your building to make it run.
+That's up to you. The software is free, but your community will still need to pay for a web host or set up a server inside your building to make it run.
 
 h2. Do you provide a hosted service?
 
-*We're working on it.* Once ready, your church will be able to sign up for an account at "beonebody.com":http://beonebody.com.
+*We're working on it.* Once ready, your community will be able to sign up for an account at "beonebody.com":http://beonebody.com.
 
 h2. Can you recommend a web hosting company where [[OneBody]] will run smoothly?
 
@@ -30,7 +36,7 @@ h2. Who created [[OneBody]]?
 
 h2. What happens if something breaks? Do you support your product?
 
-If by support, you mean do we log into your server and fix what's broke, then the answer is _No_. If you mean, however, that we do our best to provide timely updates and bug fixes and help for common problems, then _Yes_. Being an open-source project means there are no secrets in how the software works (or doesn't work). Consequently, we expect the community of users will be able to help each other and the project as a whole by identifying bugs, suggesting (and possibly creating) enhancements, and working on the knowledge base of issues and their resolutions. We'll see.
+If by support, you mean do we log into your server and fix what's broke, then the answer is _No_. But, by all means, we do our best to provide timely updates and bug fixes and help for common problems.
 
 h2. When will OneBody be _done_?
 
@@ -43,3 +49,7 @@ h2. Is it stable?
 h2. When will [[OneBody]] be ready for me to install with one click?
 
 Probably never, since OneBody relies on so many things being just right. However, if you [[DeployWithCapistrano]] on Ubuntu, you will most likely find installation to be easier than you think.
+
+<hr/>
+
+*More questions and answers "here":http://digital.leadnet.org/2007/12/onebody-new-app.html.*
