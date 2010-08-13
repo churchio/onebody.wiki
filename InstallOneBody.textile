@@ -53,6 +53,8 @@ Next steps:
 # [[UpdateAgent]]
 # Customize your site's [[Settings]]
 
+It's also to know about the OneBody [[RakeTasks]].
+
 h2. Upgrade
 
 *Fist, BACKUP your database in case a migration goes berserk! No one is responsible for destroying your data except yourself.* [[DatabaseBackups]]
