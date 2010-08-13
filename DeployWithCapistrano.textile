@@ -7,7 +7,8 @@ visudo # add deploy to sudoers file</code></pre>
 You may wish to also copy your public key into the deploy user's <code>.ssh/authorized_keys</code> file so you don't have type your password so much.
 
 On the local computer:
-<pre class="console"><code>cd onebody
+<pre class="console"><code>sudo gem install capistrano # if you do not have capistrano or have an older version (1.x)
+cd onebody
 cp config/deploy.rb.example config/deploy.rb
 # edit deploy.rb appropriately and save
 cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
