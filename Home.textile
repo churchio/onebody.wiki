@@ -4,8 +4,6 @@ Get more information and view screenshots at "beonebody.com":http://beonebody.co
 
 *[[HowToContribute]]* | [[BuiltWith]] | "Bugs":http://github.com/seven1m/onebody/issues | [[FrequentlyAskedQuestions]] | "Blog":http://onebodyapp.wordpress.com | "Google Group":http://groups.google.com/group/onebodyapp
 
-<br clear="left"/>
-
 h2. Open Source
 
 This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[GeneralPublicLicense]]. Its development is supported by paid hosting service at "beonebody.com":http://beonebody.com.
