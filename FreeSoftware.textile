@@ -1,4 +1,4 @@
-[[OneBody]] is "Free Software":/seven1m/onebody/wikis/Wikipedia:Free_software.
+[[OneBody]] is "Free Software":http://en.wikipedia.org/wiki/Free_software.
 
 h2. Costs Nothing
 
