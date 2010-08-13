@@ -28,9 +28,52 @@ git remote add official git://github.com/seven1m/onebody.git</code></pre>
 
 h2. Setup the Database
 
+Choose your database...
+
+h3. SQLite (easiest)
+
 <pre class="console"><code>rake db:migrate
-rake onebody:load_sample_data
-ruby script/server # run local web server on port 3000</code></pre>
+rake onebody:load_sample_data</code></pre>
+
+h3. MySQL (harder)
+
+You'll need to install "MySQL"http://mysql.org (easy as @sudo aptitude install mysql-server@ on Ubuntu). Then:
+
+<pre class="console"><code>$ mysql -uroot
+mysql> create database onebody_dev;
+mysql> create database onebody_test;
+mysql> grant all on onebody_dev.* to onebody@localhost identified by onebody;
+mysql> grant all on onebody_test.* to onebody@localhost identified by onebody;
+mysql> exit
+Bye</code></pre>
+
+Now edit config/database.yml to look like this:
+
+<pre><code>--- 
+development: 
+  adapter: mysql
+  database: onebody_dev
+  host: localhost
+  username: onebody
+  password: onebody
+test: 
+  adapter: mysql
+  database: onebody_test
+  host: localhost
+  username: onebody
+  password: onebody
+</code></pre>
+
+Now, migrate and load the sample data:
+
+<pre class="console"><code>rake db:migrate
+rake onebody:load_sample_data</code></pre>
+
+h2. Start the Development Server
+
+<pre class="console"><code>ruby script/server</code></pre>
+
+Now, browse to "http://localhost:3000":http://localhost:3000
 
 h2. Add [Your Awesome Feature] or Fix [Bug You Found]
 
