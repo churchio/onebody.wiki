@@ -1,4 +1,4 @@
-This document contains (roughly) the commands needed to deploy [[OneBody]] with "Capistrano":http://www.capify.org/. Use in conjunction with [[InstallOneBody]].
+"Capistrano":http://capify.org/ is a tool for automating tasks on one or more remote servers. We use it to install and configure OneBody on fresh Ubuntu servers:
 
 On the server:
 <pre class="console"><code>sudo adduser deploy
