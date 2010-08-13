@@ -1,0 +1,4 @@
+# Download the OVF "here":http://download.beonebody.org/OneBodyOVF-1.0.0.tar
+# Import into VMWare or VirtualBox, and run.
+
+Username is @root@ and password is @onebody@ (you should change that immediately upon starting up).
