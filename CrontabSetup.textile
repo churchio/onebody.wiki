@@ -4,7 +4,7 @@ First, do some [[EmailSetup]].
 
 Second, check that you don't already have anything in your crontab. If you do, you may wish to edit it manually instead of performing the steps below. *Because it will be overwritten.*
 
-<pre class="console"><code>crontab -e</code></pre>
+<pre class="console"><code>crontab -e # check for existing crontab entries</code></pre>
 
 You'll need the "whenever" gem from Javan Makhmali installed first:
 
