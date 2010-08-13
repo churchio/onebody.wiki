@@ -1,0 +1,21 @@
+See [[InstallViaAptitude]] for installation instructions.
+
+This page documents some of the logic behind the process used to package OneBody as a Debian (deb) package, how the directories are layed out, etc.
+
+h2. Directory Layout
+
+|_. Path |_. Description |
+| /usr/lib/onebody | main application files of OneBody |
+| /var/lib/onebody | database files, e.g. email attachments, picture files, etc. |
+| /var/log/onebody | logs |
+| /var/cache/onebody | cache files |
+| /etc/onebody | configuration files |
+| /usr/bin/setup-onebody | script used to setup external software for use by OneBody, e.g. Postfix, MySQL, etc. |
+
+h2. Creating the Deb File
+
+Use the @onebody:deb@ rake task to build a deb file.
+
+To change the version prior to building the package, modify the @VERSION@ file in the root of the OneBody directory.
+
+<pre class="console"><code>rake onebody:deb</code></pre>
