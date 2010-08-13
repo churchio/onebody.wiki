@@ -1,4 +1,4 @@
-There are several ways to download OneBody, starting with the easiest:
+There are several ways to download OneBody, starting with the easiest method at the top of the list:
 
 * Download our [[VirtualAppliance]] to run in VMWare or VirtualBox.
 * [[InstallViaAptitude]], e.g. @sudo aptitude install onebody@
