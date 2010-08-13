@@ -6,7 +6,9 @@ h2. Getting Started
 
 Install [[OneBodyPrerequisites]], then download "the tarball":http://github.com/seven1m/onebody/tarball/master and expand it.
 <pre class="console"><code>[sudo] rake gems:install
-ruby script/server -e setup
+rake db:migrate
+rake onebody:newuser # or rake onebody:load_sample_data
+script/server
 # browse to http://localhost:3000</code></pre>
 
 * [[HowItWorks]]
