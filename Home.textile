@@ -14,9 +14,14 @@ Features:
 
 [[FrequentlyAskedQuestions]] | [[HowItWorks]] | "Blog":http://onebodyapp.wordpress.com | *[[HowToContribute]]*
 
+h2. Download
+
+* "Tarball":http://github.com/seven1m/onebody/tarball/master
+* With Git: <code>git clone git://github.com/seven1m/onebody.git</code>
+
 h2. Getting Started
 
-Install [[OneBodyPrerequisites]], then download "the tarball":http://github.com/seven1m/onebody/tarball/master and expand it.
+First install the [[OneBodyPrerequisites]], then:
 <pre class="console"><code>[sudo] rake gems:install
 rake db:migrate
 rake onebody:newuser # or rake onebody:load_sample_data
