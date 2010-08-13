@@ -1,7 +1,6 @@
-# Download the OVF:
-#* *"Release 1.1.0":http://download.beonebody.org/OneBodyOVF-1.1.0-2.tgz* (note this was url has been updated; see "here":http://groups.google.com/group/onebodyapp/browse_thread/thread/767c9e8e166cd369 for more details)
-#* "Release 1.0.0":http://download.beonebody.org/OneBodyOVF-1.0.0.tar (previous version)
+# Download the OVF - "Release 1.1.0":http://download.beonebody.org/OneBodyOVF-1.1.0-2.tgz ("previous releases":http://download.beonebody.org)
 # Import into "VMWare":http://www.vmware.com/products/server/ or "VirtualBox":http://www.virtualbox.org/, and run.
+# You may need to adjust the network interfaces -- "see here":http://groups.google.com/group/onebodyapp/msg/ddf6eae8d46a0472?&q=network%2Finterfaces.
 
 Username is @root@ and password is @onebody@ (you should change that immediately upon starting up by running @passwd@).
 
