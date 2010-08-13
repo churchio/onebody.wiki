@@ -13,9 +13,11 @@ h2. Prerequisites
 If you prefer to run MySQL instead of SQLite:
 <pre><code>sudo aptitude install mysql-server libmysql-ruby1.8</code></pre>
 
-h2. Installation
+h2. Download
 
-To install [[OneBody]], you must download the latest code from our development repository using "git":http://git.or.cz/.
+h3. Via Git
+
+The preferred method is to download via "git":http://git.or.cz/.
 
 * Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
 * Install git on Linux: <code>sudo aptitude install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
@@ -25,13 +27,17 @@ To install [[OneBody]], you must download the latest code from our development r
 cd /var/www/apps
 git clone git://github.com/seven1m/onebody.git</code></pre>
 
+h3. Via Tarball
+
+Alternatively, you may download [[OneBody]] as a tarball "here":http://github.com/seven1m/onebody/tarball/master.
+
+h2. Setup
+
 Optionally, you may [[DeployWithCapistrano]].
 
 <pre><code>ruby script/server -e setup</code></pre>
 
 Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up.
-
-h2. Setup
 
 Next, do these:
 
