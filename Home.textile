@@ -1,10 +1,8 @@
-<a href="http://seven1m.github.com/onebody/images/profile.png"><img src="http://seven1m.github.com/onebody/images/profile.350.png" style="float:left;margin:0 15px 15px 0;"/></a>
+<a href="http://seven1m.github.com/onebody/images/profile.png"><img src="http://seven1m.github.com/onebody/images/profile.350.png" style="float:left;margin:0 10px 15px 0;"/></a>
 
 OneBody is web-based software that connects community members, especially churches, on the web.
 
-<a href="http://beonebody.com/images/directory.png"><img src="http://beonebody.com/images/directory_thumb.png" alt="Online Directory"/></a> 
-<a href="http://beonebody.com/images/group.png"><img src="http://beonebody.com/images/group_thumb.png" alt="Groups"/></a> 
-<a href="http://beonebody.com/images/verse.png"><img src="http://beonebody.com/images/verse_thumb.png" alt="Bible Verse Sharing"/></a>
+<a href="http://beonebody.com/images/directory.png"><img src="http://beonebody.com/images/directory_thumb.png" alt="Online Directory"/></a> <a href="http://beonebody.com/images/group.png"><img src="http://beonebody.com/images/group_thumb.png" alt="Groups"/></a>  <a href="http://beonebody.com/images/verse.png"><img src="http://beonebody.com/images/verse_thumb.png" alt="Bible Verse Sharing"/></a>
 
 Social Network, Church Management System, Online Directory -- call it what you will; OneBody is a tool to help connect real physical communities online when they're not connecting in real life.
 
