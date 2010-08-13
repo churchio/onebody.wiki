@@ -1,4 +1,4 @@
-All instructions assume you'll be installing on "Ubuntu":http://ubuntu.com Linux.
+All instructions assume you'll be installing on "Ubuntu":http://ubuntu.com Linux. Other distributions of Linux should work, but the commands (especially for installing prerequisites) will be different.
 
 You can either install [[OneBody]] on your own in-house server, on a server you control somewhere else, or on a virtual private server (VPS). See our [[RecommendedWebHosts]].
 
