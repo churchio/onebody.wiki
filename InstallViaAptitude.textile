@@ -6,7 +6,8 @@ First, edit your @/etc/apt/sources.list@ file and add the following on a line of
 
 Then, run the following at the terminal:
 
-<pre class="console"><code>cd /tmp; wget http://timmorgan.org/public_key.asc
+<pre class="console"><code>cd /tmp
+wget http://timmorgan.org/public_key.asc
 sudo apt-key add public_key.asc
 rm public_key.asc
 sudo aptitude update
