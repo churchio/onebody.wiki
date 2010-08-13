@@ -8,3 +8,9 @@ To display a map on individual profile pages, you must obtain and enter a Yahoo 
 
 # Fill out the form at "https://developer.yahoo.com/wsregapp/index.php":https://developer.yahoo.com/wsregapp/index.php
 # Enter the key into OneBody "Global Settings" tab in [[SetupMode]].
+
+If you don't want to run [[SetupMode]], you can adjust the setting directly in your database. Example below assumes MySQL:
+
+<pre class="console"><code>mysql -uroot -p onebody
+> update settings set value='yourapikeyhere' where name='Yahoo' and section='Services';
+> quit</code></pre>
