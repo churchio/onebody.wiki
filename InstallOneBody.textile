@@ -15,6 +15,10 @@ If you prefer to run MySQL instead of SQLite:
 
 h2. Download
 
+<div style="border:1px solid #ccc;background-color:#ffc;padding:5px;">
+Check out the [[DeployWithCapistrano]] docs for a more maintainable way of installing OneBody.
+</div>
+
 h3. Via Git
 
 The preferred method is to download via "git":http://git.or.cz/.
@@ -32,8 +36,6 @@ h3. Via Tarball
 Alternatively, you may download [[OneBody]] as a tarball "here":http://github.com/seven1m/onebody/tarball/master.
 
 h2. Setup
-
-Optionally, you may [[DeployWithCapistrano]].
 
 <pre><code>ruby script/server -e setup</code></pre>
 
