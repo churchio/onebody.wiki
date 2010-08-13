@@ -5,5 +5,6 @@ These are some notes for myself...
 #* Update CHANGELOG.markdown (use git log PREVTAG..HEAD to get list of changes between releases)
 #* Make commit message: "Release x.y.z"
 # Tag release: "x.y.z"
+# Push to GitHub.
 # Make post on "blog.beonebody.com":http://blog.beonebody.com
 # Post message to "Twitter account":http://twitter.com/onebody
