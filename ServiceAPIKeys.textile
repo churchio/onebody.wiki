@@ -7,4 +7,4 @@ h2. Yahoo Maps
 To display a map on individual profile pages, you must obtain and enter a Yahoo Developer Network API key.
 
 # Fill out the form at "https://developer.yahoo.com/wsregapp/index.php":https://developer.yahoo.com/wsregapp/index.php
-# Enter the key into OneBody "Global Settings" tab in SetupMode.
+# Enter the key into OneBody "Global Settings" tab in [[SetupMode]].
