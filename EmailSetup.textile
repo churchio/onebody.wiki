@@ -12,5 +12,5 @@ To set up [[OneBody]] to accept email on your domain, set up your favorite email
 
 # Create a catch-all address/mailbox for your domain (this will be different for every mail server). You'll also need a username and password capable of logging into this mailbox via POP and downloading the email.
 # Make sure the Global Setting (editable in [[SetupMode]]) Email->Host, and the site settings Email->Username and Email->Password are set.
-# <strike>Set [[OneBody]] to check for email every minute by making a copy of the @db/tasks/minutely/email_downloader.example@ (or just remove ".example") and edit appropriately.</strike> For versions *after* 0.7.0, this task is in the database, but disabled. Until there is an interface to enable it, you will need to enable the task using SQL and the command line tool of your choice. We're working on it.
+# <strike>Set [[OneBody]] to check for email every minute by making a copy of the @db/tasks/minutely/email_downloader.example@ (or just remove ".example") and edit appropriately.</strike> For versions *after* 0.7.0, this task can be enabled in Admin->Scheduled Tasks.
 # Make sure "Scheduler":/seven1m/onebody/wikis/SchedulerSetup is running.
