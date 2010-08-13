@@ -35,7 +35,7 @@ rake onebody:newuser # or rake onebody:load_sample_data
 script/server
 # browse to http://localhost:3000</code></pre>
 
-h2. Installation with Capistrano
+h2. Deployment
 
 Create a "deploy" user with sudo powers, make a copy of <code>config/deploy.rb.example</code> and tweak, then:
 <pre class="console"><code>cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
@@ -44,9 +44,7 @@ cap deploy:cold</code></pre>
 
 See [[DeployWithCapistrano]] for more details.
 
-h2. Manual Installation
-
-See [[InstallOneBody]].
+Of course, you can install everything manually if you want; See [[InstallOneBody]].
 
 * [[RecommendedWebHosts]]
 * [[OneBodyThemes]]
