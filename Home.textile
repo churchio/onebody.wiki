@@ -42,7 +42,6 @@ h2. Manual Installation
 See [[InstallOneBody]].
 
 * [[RecommendedWebHosts]]
-* [[UpgradeOneBody]]
 * [[OneBodyThemes]]
 
 h2. More Information
