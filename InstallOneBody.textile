@@ -47,9 +47,9 @@ Browse to http://server:3000 (replace "server" with the name or IP of your serve
 
 Next steps:
 
-# [[WebServerConfiguration]]
+# Set up your web server (we recommend "Phusion Passenger":http://www.modrails.com on "Apache":http://httpd.apache.org)
 # [[EmailSetup]]
-# <strike>[[SchedulerSetup]]</strike> [[CrontabSetup]]
+# [[CrontabSetup]]
 # [[UpdateAgent]]
 # Customize your site's [[Settings]]
 
