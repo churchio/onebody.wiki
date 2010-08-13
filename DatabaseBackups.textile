@@ -1,4 +1,4 @@
-This might not be the absolute best way to backup, but it is fairly fool-proof.
+This might not be the absolute best way to backup, but it is fairly fool-proof. (This assumes you "DeployedWithCapistrano":/seven1m/onebody/deploywithcapistrano. If you didn't, you'll need to adjust the first command line below.)
 
 <pre class="console"><code>cd /var/www/apps/onebody/shared/db
 mysqldump -uroot -pyourpassword onebody > onebody.sql
