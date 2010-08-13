@@ -9,7 +9,7 @@ If you want to ensure the greatest chance for getting your modifications merged 
   <pre class="console"><code>git clone git@github.com:yourusername/onebody.git
 cd onebody
 git remote add official git://github.com/seven1m/onebody.git</code></pre>
-# Install [[OneBodyPrerequisites]] and [[DevelopOneBody]].
+# Install [[Prerequisites]] and [[DevelopOneBody]].
 # Push your changes to your GitHub repo:
   <pre class="console"><code>git push</code></pre>
 # Do a "pull request" so we can merge your code.
