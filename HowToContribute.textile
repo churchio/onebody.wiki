@@ -17,9 +17,11 @@ Below is a fairly good resource for getting you started.
 <a name="install-git"></a>
 h2. Install Git
 
-* Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#macosx)
-* Install git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#linux)
-* Install git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
+"Git":http://git-scm.com is an open source, distributed version control system. We use Git and GitHub to collaborate on the development of OneBody.
+
+* Install Git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#macosx)
+* Install Git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#linux)
+* Install Git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
 
 <a name="install-prerequisites"></a>
 h2. Install Prerequisites
