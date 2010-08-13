@@ -48,7 +48,7 @@ Browse to http://server:3000 (replace "server" with the name or IP of your serve
 Next, do these:
 
 # [[WebServerConfiguration]]
-# [[SchedulerSetup]]
+# <strike>[[SchedulerSetup]]</strike> [[CrontabSetup]]
 # <strike>[[OneBodyConnector]]</strike> [[UpdateAgent]]
 # [[EmailSetup]]
 # [[ChangeSettings]]
