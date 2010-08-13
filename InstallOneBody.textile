@@ -4,10 +4,10 @@ You can either install [[OneBody]] on your own in-house server, on a server you 
 
 h2. Prerequisites
 
-<pre class="console"><code>sudo aptitude install ruby1.8 libgems-ruby1.8 imagemagick libsqlite3-ruby1.8</code></pre>
+<pre class="console"><code>sudo aptitude install ruby1.8 libgems-ruby1.8 imagemagick mysql-server libmysql-ruby1.8</code></pre>
 
-If you prefer to run MySQL instead of SQLite:
-<pre class="console"><code>sudo aptitude install mysql-server libmysql-ruby1.8</code></pre>
+If you prefer to use SQLite for your database instead of MySQL:
+<pre class="console"><code>sudo aptitude install libsqlite3-ruby1.8</code></pre>
 
 h2. Download
 
@@ -20,7 +20,7 @@ h3. Via Git
 The preferred method is to download via "git":http://git.or.cz/.
 
 * Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
-* Install git on Linux: <code>sudo aptitude install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
+* Install git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
 * [[InstallGitOnWindows]]
 
 <pre class="console"><code>mkdir -p /var/www/apps
@@ -41,6 +41,7 @@ h2. Setup
 
 Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up. Things to do:
 
+# Configure your database.
 # Enter [[ServiceAPIKeys]]
 
 Next, do these:
