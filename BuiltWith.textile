@@ -1,3 +1,5 @@
+!http://seven1m.github.com/onebody/images/ruby_logo.gif!
+
 [[OneBody]] was built with some pretty amazing open-source software.
 
 * "Ruby":http://www.ruby-lang.org programming language
