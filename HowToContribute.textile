@@ -1,4 +1,7 @@
+<div style="border:1px solid #ccc;background-color:#ffc;padding:5px;">
 If you'd like to make OneBody better, make it do something *you need.*
+</div>
+
 
 If you want to ensure the greatest chance for getting your modifications merged in, check out [[UsingGit]]. In a nutshell, it looks something like this:
 
