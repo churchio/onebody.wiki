@@ -30,7 +30,9 @@ See [[EmailSetup]] and [[CrontabSetup]] for the final pieces. In short, you coul
 
 h2. Upgrades
 
-First, update your local copy in case the deployment recipes have changed, then:
+*Fist, BACKUP your database!*
+
+Second, update your local copy in case the deployment recipes have changed, then:
 <pre class="console"><code>cap deploy:cold</code></pre>
 
-(The deploy:cold recipe has been reconfigured from the Capistrano default in order to upgrade Rails and install/upgrade the gem dependencies.)
+(The deploy:cold recipe has been reconfigured from the Capistrano default in order to upgrade Rails and install/upgrade the gem dependencies. Database migrations are also run.)
