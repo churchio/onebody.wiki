@@ -1,0 +1,21 @@
+There is a special authentication resource available at @/authentications@.
+
+h2. Curl Example
+
+<pre class="console"><code>curl -u superuser@example.com:APIKEY http://example.com/authentications -F authentication[email]=user@example.com -F authentication[password]=password</code></pre>
+
+h2. ActiveResource Example
+
+<pre><code>require 'rubygems'
+require 'active_resource'
+
+class Authentication < ActiveResource::Base
+  self.site = 'http://example.com'
+  self.user = 'superuser@example.com'
+  self.password = 'APIKEY'
+end
+
+auth = Authentication.new
+auth.email = 'user@example.com'
+auth.password = 'password'
+auth.save
