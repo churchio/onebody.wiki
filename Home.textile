@@ -5,7 +5,8 @@ You can find a more broad overview of the project at "beonebody.org":http://beon
 h2. Getting Started
 
 Install [[OneBodyPrerequisites]], then download "the tarball":http://github.com/seven1m/onebody/tarball/master and expand it.
-<pre class="console"><code>ruby script/server -e setup # then browse to http://localhost:3000</code></pre>
+<pre class="console"><code>ruby script/server -e setup
+# browse to http://localhost:3000</code></pre>
 
 * [[HowItWorks]]
 * [[FeatureList]]
