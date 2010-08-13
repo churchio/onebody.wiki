@@ -1,13 +1,11 @@
-h2. General Upgrade Strategy
-
-h3. Virtual Appliance or Via Aptitude
+h2. Virtual Appliance or Via Aptitude
 
 If you originally downloaded the [[VirtualAppliance]] and want to upgrade your copy, or if you installed on Ubuntu "via Aptitude":/seven1m/onebody/installviaaptitude, do this:
 
 <pre class="console"><code>aptitude update
 aptitude install onebody</code></pre>
 
-h3. Capistrano
+h2. Capistrano
 
 If you originally deployed using Capistrano, do this:
 
@@ -19,7 +17,7 @@ You may also need to upgrade your install of rake and/or passenger on the server
 <pre class="console"><code>sudo gem install passenger rake
 sudo passenger-install-apache2-module # (and follow directions)</code></pre>
 
-h3. Zip/Tarball
+h2. Zip/Tarball
 
 If you originally installed OneBody by downloading a tarball or zip file, do this:
 
@@ -30,7 +28,7 @@ If you originally installed OneBody by downloading a tarball or zip file, do thi
 # Run @sudo rake gems:install@
 # Run @sudo rake db:migrate@
 
-h3. Git
+h2. Git
 
 If you originally installed OneBody via Git, do this:
 
