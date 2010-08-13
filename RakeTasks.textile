@@ -1,0 +1,100 @@
+h2. Sites
+
+OneBody is capable of hosting multiple sites (aka communities) from a single running instance of the software. By default, this feature is disabled.
+
+h3. rake onebody:sites:on
+
+Enable multiple sites. You must restart OneBody for this command to take effect.
+
+_No additional arguments._
+
+h3. rake onebody:sites:off
+
+Disable multiple sites. You must restart OneBody for this command to take effect.
+
+_No additional arguments._
+
+h3. rake onebody:sites:activate
+
+Activate a site.
+
+Arguments:
+* NAME, e.g. NAME="One Church"
+
+h3. rake onebody:sites:deactivate
+
+Deactivate a site.
+
+Arguments:
+* NAME, e.g. NAME="One Church"
+
+h3. rake onebody:sites:add
+
+Add a site.
+
+Arguments:
+* NAME, e.g. NAME="One Church"
+* HOST, e.g. HOST="onechurch.beonebody.com"
+
+h3. rake onebody:sites:modify
+
+Modify a site.
+
+Arguments:
+* NAME, e.g. NAME="One Church"
+* NEW_NAME (optional), e.g. NEW_NAME="One Church Family"
+* HOST, e.g. HOST="onechurch.beonebody.com"
+
+h3. rake onebody:sites:delete
+
+Delete a site.
+
+Arguments:
+* NAME, e.g. NAME="One Church"
+
+You will be prompted to confirm you want to delete the site.
+
+h2. API
+
+h3. rake onebody:api:key
+
+Display a super user API key.
+
+Arguments:
+* EMAIL
+* SITE (required if multiple sites are enabled)
+
+The user must already be a Super Admin.
+
+h2. Data
+
+h3. rake onebody:load_sample_data
+
+Load sample data into the database.
+
+_No additional arguments._
+
+h3. rake onebody:export:people:csv
+
+Export OneBody people data as CSV file
+
+Arguments:
+* FILE, path to file to write
+* SITE (required if multiple sites are enabled)
+
+h3. rake onebody:export:people:xml
+
+Export OneBody people data as XML file
+
+Arguments:
+* FILE, path to file to write
+* SITE (required if multiple sites are enabled)
+
+h2. Users
+
+h3. rake onebody:new_user
+
+Create a new Super Admin user. The person should not already exist in the database.
+
+Arguments:
+* SITE (required if multiple sites are enabled)
