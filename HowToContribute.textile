@@ -16,6 +16,7 @@ git remote add official git://github.com/seven1m/onebody.git</code></pre>
 
 To get up-to-date with the official repo:
 <pre class="console"><code>git pull --rebase official master
+# you may want to do a "git log" and clean up a bit
 git push</code></pre>
 
 See [[UsingGit]] and [[DevelopOneBody]] for more help.
