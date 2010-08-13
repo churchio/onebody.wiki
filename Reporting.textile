@@ -1,0 +1,18 @@
+In [[Edge]] exists new reporting functionality. The final product is targeted for the next major release of OneBody.
+
+To utilize:
+
+# Install and run an instance of "MongoDB":http://www.mongodb.org (version 1.2.0 or higher).
+# Launch the console (bin/mongo) and type the following: <pre class="console"><code>db.system.js.save({_id: "select", value:
+  function(arr, fun){
+    var matched=[];
+    for(var i=0; i<arr.length; i++) {
+      if(fun(arr[i])) matched.push(arr[i]);
+    };
+    return matched;
+  }
+});</code></pre>
+# Add the following to you config/database.yml:<pre><code>mongo:
+  host: localhost
+  database: onebody</code></pre>
+# Visit @/admin/reports@ and get started!
