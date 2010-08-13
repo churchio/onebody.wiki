@@ -40,13 +40,13 @@ h2. Groups
 
 Creation of new groups requires approval by an admin. This section of the admin screen displays pending groups.
 
-h2. Log
-
-The log is where activity on the site is kept in case review is needed. Suspicious activity is flagged for review by trained staff. This is done to protect people from harassment, and especially to protect children from predators or other harmful Internet activity.
-
 h2. Group Memberships
 
 Users can optionally (per group) be required to request to join a group. These requests are sent to group admins and can also be approved by an overall site admin. This section of the admin screen displays pending group memberships.
+
+h2. Log
+
+The log is where activity on the site is kept in case review is needed. Suspicious activity is flagged for review by trained staff. This is done to protect people from harassment, and especially to protect children from predators or other harmful Internet activity.
 
 h2. Import Data
 
