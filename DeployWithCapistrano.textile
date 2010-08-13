@@ -21,7 +21,7 @@ On the local computer:
 
 Try to hit http://localhost:8000
 
-Now "configure your web server":/seven1m/onebody/wikis/Web[[ServerConfiguration]].
+Now "configure your web server":/seven1m/onebody/wikis/WebServerConfiguration.
 
 h2. Subsequent Updates
 
