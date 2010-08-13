@@ -3,7 +3,7 @@ These are some notes for myself...
 # Make a final commit before release.
 #* Update VERSION file.
 #* Update CHANGELOG.markdown (use git log PREVTAG..HEAD to get list of changes between releases)
-#* Make commit message: "Release x.x.x"
-# Tag release: "x.x.x"
+#* Make commit message: "Release x.y.z"
+# Tag release: "x.y.z"
 # Make post on "blog.beonebody.com":http://blog.beonebody.com
 # Post message to "Twitter account":http://twitter.com/onebody
