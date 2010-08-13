@@ -11,6 +11,15 @@ h2. Prerequisites
 If you prefer to use SQLite for your database instead of MySQL:
 <pre class="console"><code>sudo aptitude install libsqlite3-ruby1.8</code></pre>
 
+The version of RubyGems shipped with Ubuntu is broken. It's best to download and install from source:
+<pre class="console"><code>cd /tmp
+wget http://rubyforge.org/frs/download.php/60718/rubygems-1.3.5.tgz
+tar xzvf rubygems-1.3.5.tgz
+cd rubygems
+sudo ruby setup.rb
+sudo ln -sf /usr/bin/gem1.8 /usr/bin/gem
+gem -v # should output 1.3.5</code></pre>
+
 h2. Download
 
 h3. Via Git
