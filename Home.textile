@@ -1,5 +1,7 @@
 OneBody is free, open-source, volunteer-built software that connects churchgoers on the web. Our development on this project is completely open, and "you can contribute":/seven1m/onebody/wikis/HowToContribute!
 
+You can find a more broad overview of the project here: "beonebody.org":http://beonebody.org
+
 h2. Getting Started
 
 * [[HowItWorks]]
