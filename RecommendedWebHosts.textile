@@ -1,3 +1,5 @@
 If you choose to host [[OneBody]] outside your church, you'll need to find a good web hosting company. Here are some community-recommended ones.
 
 * "SliceHost":http://slicehost.com
+
+If you choose SliceHost, we'd love if you would use "our referral link":https://manage.slicehost.com/customers/new?referrer=198350528.
