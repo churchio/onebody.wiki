@@ -4,7 +4,7 @@ You can either install [[OneBody]] on your own in-house server, on a server you 
 
 h2. Prerequisites
 
-<pre class="console"><code>sudo aptitude install ruby1.8 libgems-ruby1.8 imagemagick mysql-server libmysql-ruby1.8</code></pre>
+<pre class="console"><code>sudo aptitude install -y build-essential imagemagick apache2 apache2-dev apache2-mpm-worker apache2-threaded-dev git-core rsync libxml2-dev libxslt-dev libcurl4-gnutls-dev</code></pre>
 
 If you prefer to use SQLite for your database instead of MySQL:
 <pre class="console"><code>sudo aptitude install libsqlite3-ruby1.8</code></pre>
