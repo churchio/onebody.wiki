@@ -23,3 +23,7 @@ Once the installation is complete, you'll need to run:
 <pre class="console"><code>sudo /usr/bin/setup-onebody</code></pre>
 
 ...and answer the questions.
+
+h2. More Information
+
+See [[DebianPackage]] for more information about how the files are structured and how to run commands.
