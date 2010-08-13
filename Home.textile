@@ -8,32 +8,6 @@ h2. Open Source
 
 This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[GeneralPublicLicense]]. Its development is supported by paid hosting service at "beonebody.com":http://beonebody.com.
 
-h2. Features
-
-* Online Directory
-** ajax live search
-** save as pdf
-** business directory
-* Groups
-** full email lists (incoming and outgoing emai)
-** pictures
-** prayer requests, attendance tracking
-* Social Networking
-** friends
-** messaging
-** favorites
-** wall
-* Membership Management
-** sync with external source
-** import, export
-** basic church management system with add, edit, delete
-** unlimited custom fields
-* Content Management System
-** visitor-facing website hosting
-** custom theme and logo
-
-...and more.
-
 h2. Download
 
 There are several ways to download OneBody, starting with the easiest:
