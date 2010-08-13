@@ -4,4 +4,4 @@ ruby script/server -e setup</code></pre>
 
 With your web browser, visit http://localhost:3000.
 
-In [[SetupMode]], you can start the setup mode server with @cap onebody:setup:start@.
+If you are "deploying with Capistrano":/seven1m/onebody/wikis/deploywithcapistrano, you can start the setup mode server with @cap onebody:setup:start@.
