@@ -4,7 +4,7 @@ Using your membership management software, reporting solution, database utility,
 
 Duplicate family data should be present for each member of the same family.
 
-The first row of the file is the attribute headings, and must exactly match the attributes available, e.g. see "person.rb":/seven1m/onebody/tree/master/app/models/person.rb and "family.rb":/seven1m/onebody/tree/master/app/models/family.rb (prefixed with "family" and an underscore). Not all attributes are required (use as few as needed).
+The first row of the file is the attribute headings, and must exactly match the attributes available, e.g. see "person.rb":/seven1m/onebody/tree/master/app/models/person.rb and "family.rb":/seven1m/onebody/tree/master/app/models/family.rb (prefixed with "family" and an underscore).
 
 Or, you can run @rake onebody:export:people:csv@ to export current OneBody data (if you have any records in the OneBody database) as a starting point.
 
