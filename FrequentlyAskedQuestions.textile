@@ -1,78 +1,89 @@
 Take a look at "this article":http://digital.leadnet.org/2007/12/onebody-new-app.html.
 
- What is [[OneBody]]?::
-   Software that runs on a server, either a server inside your church
-   or a paid web host somewhere else, that provides a secure online
-   application for use by church members/attenders (and other people
-   you give access) as a communication medium and social networking
-   tool.
+h2. What is [[OneBody]]?
 
- What kind of church is it for?::
-   Any kind we suppose. While it was written specifically for a medium
-   independent protestant Christian church, we think it could work
-   for just about any kind of church. And for that matter, with a bit
-   of work, [[OneBody]] might make a decent online community type site
-   for just about any group of people, religious or not (but we haven't
-   tried that yet).
+Software that runs on a server, either a server inside your church
+or a paid web host somewhere else, that provides a secure online
+application for use by church members/attenders (and other people
+you give access) as a communication medium and social networking
+tool.
 
- Is it completely free, or do you mean the "lite" version is free?::
-   No, the entire package is completely and absolutely free. [[OneBody]]
-   is not a so-called "lite" version with just the basic features.
-   There is no big-brother version with the rest of the goods. You
-   get it all in one package, no strings attached.
+h2. What kind of church is it for?
 
- OK, so it's free, but what about hosting?::
-   That's up to you. The software is free, but your church will still
-   need to pay a web host or set up a server inside your building to
-   make it run.
+Any kind we suppose. While it was written specifically for a medium
+independent protestant Christian church, we think it could work
+for just about any kind of church. And for that matter, with a bit
+of work, [[OneBody]] might make a decent online community type site
+for just about any group of people, religious or not (but we haven't
+tried that yet).
 
- Do you provide a hosted service?::
-   Not at this time. We might in the future, especially if we get lots
-   of requests for it. At this point, we're just trying to make
-   the software the best it can be without having to worry about
-   supporting hundreds or thousands of customers.
+h2. Is it completely free, or do you mean the "lite" version is free?
 
- Can you recommend a web hosting company where [[OneBody]] will run smoothly?::
-   We recommend a VPS (virtual private server) type of hosting company,
-   where you get your very own virtual server and you have full control.
-   "SliceHost":http://slicehost.com is the best we think. See
-   [[RecommendedWebHosts]] for a list of community recommended hosts.
+No, the entire package is completely and absolutely free. [[OneBody]]
+is not a so-called "lite" version with just the basic features.
+There is no big-brother version with the rest of the goods. You
+get it all in one package, no strings attached.
 
- Who created [[OneBody]]?::
-   [[TimMorgan]] created the software originally
-   for "Cedar Ridge Christian Church":http://cedarridgecc.com as a replacement
-   for its aging online directory. The project grew from there with
-   help from other "contributors":/seven1m/onebody/wikis/One[[BodyContributors]].
+h2. OK, so it's free, but what about hosting?
 
- What happens if something breaks? Do you support your product?::
-   If by support, you mean do we log into your server and fix what's broke,
-   then the answer is _No_. If you mean, however, that we do our best to
-   provide timely updates and bug fixes and help for common problems, then
-   _Yes_. Being an open-source project means there are no secrets in how
-   the software works (or doesn't work). Consequently, we expect the community
-   of users will be able to help each other and the project as a whole
-   by identifying bugs, suggesting (and possibly creating) enhancements,
-   and working on the knowledge base of issues and their resolutions.
-   We'll see.
+That's up to you. The software is free, but your church will still
+need to pay a web host or set up a server inside your building to
+make it run.
 
- When will onebody be available for distribution?::
-   Good question. The project has just gone public, so it all depends on
-   how much support and help we get from the community. We're shooting for
-   a real "release" of the software in the next few weeks, but depending
-   on the membership management software you use,
-   some additional programming may be needed to get it running on your
-   side. (See [[HowItWorks]] and [[OneBodyConnector]] for more info.)
+h2. Do you provide a hosted service?
 
- Is it stable?::
-   "Cedar Ridge":http://cedarridgecc.com has been using the software for
-   over a year now, so we believe it to be production ready. If you have the
-   ability to write a [[OneBodyConnector]] for your membership management software,
-   then you don't have to wait for an official release -- our complete
-   project is available for download from Tim's "public git repository":http://github.com/seven1m/onebody/tree/master right
-   now.
+Not at this time. We might in the future, especially if we get lots
+of requests for it. At this point, we're just trying to make
+the software the best it can be without having to worry about
+supporting hundreds or thousands of customers.
 
- I'm not a programmer. When will [[OneBody]] be ready for me to install with one click?::
-   If you're a sysadmin type and don't feel like jumping into some fun Ruby
-   programming, then you may want to wait until we get 1) an easy installation
-   procedure going and 2) a [[OneBodyConnector]] written for your environment.
-   #1 is less than a month away (we hope), while #2 will all depend on your environment.
+h2. Can you recommend a web hosting company where [[OneBody]] will run smoothly?
+
+We recommend a VPS (virtual private server) type of hosting company,
+where you get your very own virtual server and you have full control.
+"SliceHost":http://slicehost.com is the best we think. See
+[[RecommendedWebHosts]] for a list of community recommended hosts.
+
+h2. Who created [[OneBody]]?
+
+[[TimMorgan]] created the software originally
+for "Cedar Ridge Christian Church":http://cedarridgecc.com as a replacement
+for its aging online directory. The project grew from there with
+help from other "contributors":/seven1m/onebody/wikis/One[[BodyContributors]].
+
+h2. What happens if something breaks? Do you support your product?
+
+If by support, you mean do we log into your server and fix what's broke,
+then the answer is _No_. If you mean, however, that we do our best to
+provide timely updates and bug fixes and help for common problems, then
+_Yes_. Being an open-source project means there are no secrets in how
+the software works (or doesn't work). Consequently, we expect the community
+of users will be able to help each other and the project as a whole
+by identifying bugs, suggesting (and possibly creating) enhancements,
+and working on the knowledge base of issues and their resolutions.
+We'll see.
+
+h2. When will onebody be available for distribution?
+
+Good question. The project has just gone public, so it all depends on
+how much support and help we get from the community. We're shooting for
+a real "release" of the software in the next few weeks, but depending
+on the membership management software you use,
+some additional programming may be needed to get it running on your
+side. (See [[HowItWorks]] and [[OneBodyConnector]] for more info.)
+
+h2. Is it stable?
+
+"Cedar Ridge":http://cedarridgecc.com has been using the software for
+over a year now, so we believe it to be production ready. If you have the
+ability to write a [[OneBodyConnector]] for your membership management software,
+then you don't have to wait for an official release -- our complete
+project is available for download from Tim's "public git repository":http://github.com/seven1m/onebody/tree/master right
+now.
+
+h2. I'm not a programmer. When will [[OneBody]] be ready for me to install with one click?
+
+If you're a sysadmin type and don't feel like jumping into some fun Ruby
+programming, then you may want to wait until we get 1) an easy installation
+procedure going and 2) a [[OneBodyConnector]] written for your environment.
+#1 is less than a month away (we hope), while #2 will all depend on your environment.
