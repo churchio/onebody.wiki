@@ -25,15 +25,12 @@ h2. Email and Crontab
 
 See [[EmailSetup]] and [[CrontabSetup]] for the final pieces. In short, you could do the following:
 
-# Edit the @config/email.yml@ file on the server to point to your smtp and pop server(s).
-# Then, run the following command from your local computer (*warning:* this will overwrite your entire user crontab file; make sure there isn't anything there first):
-
-<pre class="console"><code>cap deploy:crontab</code></pre>
+# Edit the @config/email.yml@ file at @/var/www/apps/onebody/shared/config@ to point to your smtp and pop server(s).
+# Since the email config file wasn't there when you first deployed the app, you'll need to do another deploy: @cap deploy@. Subsequent upgrades/deploys will automatically update your crontab.
 
 h2. Upgrades
 
 First, update your local copy in case the deployment recipes have changed, then:
-<pre class="console"><code>cap deploy:migrations</code></pre>
+<pre class="console"><code>cap deploy:cold</code></pre>
 
-Occasionally, you'll need to upgrade the dependencies:
-<pre class="console"><code>cap deploy:install:dependencies</code></pre>
+(The deploy:cold recipe has been reconfigured from the Capistrano default in order to upgrade Rails and install/upgrade the gem dependencies.)
