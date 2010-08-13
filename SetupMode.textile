@@ -1,0 +1,7 @@
+*This is in a major state of flux and under heavy development, so beware. You'll need to be running with the latest development code for this to work (it's not yet in the official release).*
+
+To start up "setup mode" enter the following at a terminal:
+<pre><code>cd /path/to/onebody
+ruby script/server -e setup</code></pre>
+
+With your web browser, visit http://localhost:3000.
