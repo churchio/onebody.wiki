@@ -29,10 +29,8 @@ First, update your local copy in case the deployment recipes have changed, then:
 h2. Setup Mode
 
 You can run [[OneBody]] in [[SetupMode]] with the following command:
-<pre><code>
-  cap onebody:setup:start
-  cap onebody:setup:secret # if you need the secret to log in
-</code></pre>
+<pre><code>cap onebody:setup:start
+cap onebody:setup:secret # if you need the secret to log in</code></pre>
 
 Browse to http://yourserver:7999.
 
