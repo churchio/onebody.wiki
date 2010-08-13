@@ -1,12 +1,15 @@
 *First, install the [[OneBodyPrerequisites]].*
 
 h2. From The Command Line
+
 @rake db:migrate db:fixtures:load@
 
 h2. Via Setup Mode
+
 @ruby script/server -e setup@ and browse to http://localhost:3000. Switch the "environment" in the top-right to "development."
 
 h2. Run [[OneBody]]
+
 @ruby script/server@ and log in at http://localhost:3000 with @admin@example.com@ and password "secret".
 
 You can log in as any of the people in @test/fixtures/people.yml@, e.g. @user@example.com@ is a non-admin.
