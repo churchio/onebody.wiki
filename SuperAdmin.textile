@@ -1,0 +1,10 @@
+OneBody has the concept of a "Super Admin" as a way to specify one (or more than one) user who is sort of a "root" user, with all privileges and the ability to update the core [[OneBodySettings]] that affect the way the system runs.
+
+It is recommended that you only make one or maybe two people super admins, and only people you absolutely trust not to break the system. The rest of your admins can be created via the interface in the Admin section.
+
+If you find yourself in a situation where you need to add a new Super Admin (i.e. you just set up [[OneBody]] and filled the database), you can do so with the following command:
+
+<pre><code>cd /var/www/onebody
+rake db:add_super_admin RAILS_ENV=production EMAIL=your@address.com</code></pre>
+
+Then, restart your server for the new setting to take effect.
