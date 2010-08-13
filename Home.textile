@@ -17,7 +17,7 @@ script/server
 h2. Installation (with Capistrano)
 
 Create a "deploy" user with sudo powers, make a copy of <code>config/deploy.rb.example</code> and tweak, then:
-<pre class="console"><code>cap deploy:install # installs all software (Ubuntu only)
+<pre class="console"><code>cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
 cap deploy:setup
 cap deploy:cold</code></pre>
 
