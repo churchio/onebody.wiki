@@ -25,7 +25,7 @@ Also, you'll need to tell Rails which environment to work in, which will almost 
 So, putting it all together, the @onebody:settings@ rake task (see [[RakeTasks]]) would be executed like so:
 
 <pre class="console"><code>cd /usr/lib/onebody
-sudo -u onebody rake onebody:sites RAILS_ENV=production</code></pre>
+sudo -u onebody rake onebody:settings RAILS_ENV=production</code></pre>
 
 The console can be run with this command (RAILS_ENV isn't needed for this script -- just pass the environment as the last arg):
 
