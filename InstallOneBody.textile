@@ -47,7 +47,9 @@ h2. Setup
 
 <pre class="console"><code>ruby script/server -e setup</code></pre>
 
-Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up.
+Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up. Things to do:
+
+# Enter [[ServiceAPIKeys]]
 
 Next, do these:
 
