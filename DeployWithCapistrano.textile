@@ -28,6 +28,8 @@ h2. Subsequent Updates
 First, update your local copy in case the deployment recipes have changed, then:
 <pre><code>cap deploy</code></pre>
 
+You may also need to run @cap deploy:migrate@ from time to time, if new database migrations are added to [[OneBody]].
+
 h2. Setup Mode
 
 You can run [[OneBody]] in [[SetupMode]] with the following command:
