@@ -5,14 +5,36 @@ OneBody is web-based software that connects community members, especially church
 <a href="http://beonebody.com/images/profile.png"><img src="http://beonebody.com/images/profile_thumb.png" alt="Social Networking Profile"/></a> &nbsp;&nbsp;
 <a href="http://beonebody.com/images/verse.png"><img src="http://beonebody.com/images/verse_thumb.png" alt="Bible Verse Sharing"/></a>
 
-Features:
-* Online Directory
-* Groups (with email list management, attendance tracking, and more)
-* Social Network
-* Basic Church Management System (ChMS)
-* Content Management System
+[[FrequentlyAskedQuestions]] | [[BuiltWith]] | "Blog":http://onebodyapp.wordpress.com | "Google Group":http://groups.google.com/group/onebodyapp | [[HowToContribute]]
 
-[[FrequentlyAskedQuestions]] | "Blog":http://onebodyapp.wordpress.com | [[HowToContribute]]
+h2. Open Source
+
+This project is completely [[OpenSource]] and [[FreeSoftware]]. Its development is supported by paid hosting service at "beonebody.com":http://beonebody.com.
+
+h2. Features
+
+* Online Directory
+** ajax live search
+** save as pdf
+** business directory
+* Groups
+** full email lists (incoming and outgoing emai)
+** pictures
+** prayer requests, attendance tracking
+* Social Networking
+** friends
+** messaging
+** favorites
+** wall
+* Membership Management
+** sync with external source
+** import, export
+** basic church management system with add, edit, delete
+* Content Management System
+** visitor-facing website hosting
+** custom theme
+
+...and more.
 
 h2. Download
 
@@ -26,7 +48,7 @@ h3. With Git
 cd onebody
 git checkout stable # optional -- skip this if you want bleeding edge</code></pre>
 
-h2. Getting Started
+h2. Test Drive
 
 First install the [[OneBodyPrerequisites]], then:
 <pre class="console"><code>[sudo] rake gems:install
@@ -45,13 +67,3 @@ cap deploy:cold</code></pre>
 See [[DeployWithCapistrano]] for more details.
 
 Of course, you can install everything manually if you want; See [[InstallOneBody]].
-
-* [[RecommendedWebHosts]]
-* [[OneBodyThemes]]
-
-h2. More Information
-
-* "Mailing List":http://groups.google.com/group/onebodyapp
-* OneBody is offered as a paid service at "beonebody.com":http://beonebody.com.
-* [[BuiltWith]]
-* [[OneBodyContributors]]
