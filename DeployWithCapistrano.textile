@@ -16,6 +16,8 @@ cap deploy:cold</code></pre>
 
 Now set up a virtual host in Apache pointing to <code>/var/www/apps/onebody/current/public</code>. Check out "Passenger":http://modrails.com/ for more info.
 
+Note: At this time, you will need to manually configure Postfix to create a catchall address. See [[EmailSetup]].
+
 h2. Scheduler
 
 The Scheduler is a separate process that must be started in order for email and other periodic processing to work.
