@@ -24,7 +24,7 @@ h2. Installation
 
 h2. More Information
 
-* [[OneBodyBugs]]
+* "Bugs":http://onebody.lighthouseapp.com/projects/9168-onebody/tickets
 * [[OneBodyRoadmap]]
 * "Commits":/seven1m/onebody/commits/master
 * [[BuiltWith]]
