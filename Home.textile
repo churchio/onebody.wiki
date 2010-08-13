@@ -44,7 +44,7 @@ h3. Tarball
 
 h3. With Git
 
-<pre><code>git clone git://github.com/seven1m/onebody.git
+<pre class="console"><code>git clone git://github.com/seven1m/onebody.git
 cd onebody
 git checkout stable # optional -- skip this if you want bleeding edge</code></pre>
 
