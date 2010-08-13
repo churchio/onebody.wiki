@@ -7,6 +7,8 @@ h2. Web
 
 The virtual machine is configured with Apache and Passenger, which serves up OneBody web on port 80.
 
+Type @ifconfig@ to find out what your VM's ip address is. Then type that address into your web browser on your client machine. See below if you can't find the ip address.
+
 h2. Email
 
 Postfix is installed to handle email. You'll need to modify @/etc/postfix/main.cf@ to accept email for your domain, and of course set up the proper MX records and other DNS records to properly accept email for your domain.
