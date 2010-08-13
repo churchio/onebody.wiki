@@ -70,7 +70,7 @@ rake onebody:load_sample_data</code></pre>
 
 h3. MySQL (harder)
 
-You'll need to install "MySQL"http://mysql.org (easy as @sudo aptitude install mysql-server@ on Ubuntu). Then:
+You'll need to install "MySQL":http://mysql.org (easy as @sudo aptitude install mysql-server@ on Ubuntu). Then:
 
 <pre class="console"><code>$ mysql -uroot
 mysql> create database onebody_dev;
