@@ -5,7 +5,8 @@ Our development on this project is completely open, and "you can contribute":/se
 h2. Getting Started
 
 Install [[OneBodyPrerequisites]], then download "the tarball":http://github.com/seven1m/onebody/tarball/master and expand it.
-<pre class="console"><code>ruby script/server -e setup
+<pre class="console"><code>[sudo] rake gems:install
+ruby script/server -e setup
 # browse to http://localhost:3000</code></pre>
 
 * [[HowItWorks]]
