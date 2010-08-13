@@ -4,8 +4,8 @@ If you'd like to make OneBody better, fix a bug or make it do something *you nee
 
 If you want to ensure the greatest chance for getting your modifications merged in, check out [[UsingGit]]. In a nutshell, it looks something like this:
 
-# Fork [[OneBody]] on "GitHub":http://github.com.
-# Get a local copy and connect it to the official repo:
+# Fork "OneBody on GitHub":http://github.com/seven1m/onebody
+# Clone your repo locally and connect it to the official (seven1m) repo:
   <pre class="console"><code>git clone git@github.com:yourusername/onebody.git
 cd onebody
 git remote add official git://github.com/seven1m/onebody.git</code></pre>
@@ -14,6 +14,6 @@ git remote add official git://github.com/seven1m/onebody.git</code></pre>
   <pre class="console"><code>git push</code></pre>
 # Do a "pull request" so we can merge your code.
 
-Once your code is merged in, you will probably want to bring your fork to the same point as the official repo. See "UsingGit#pull":/seven1m/onebody/wikis/usinggit#pull for help.
+Later, your repo will get out of sync with the official repo. To get your fork to the same point as the official repo, see "UsingGit#pull":/seven1m/onebody/wikis/usinggit#pull.
 
-See [[UsingGit]] and [[DevelopOneBody]] for more help.
+The wiki pages [[UsingGit]] and [[DevelopOneBody]] have tons more help, too.
