@@ -2,44 +2,23 @@ This document contains (roughly) the commands needed to deploy [[OneBody]] with 
 
 On the server:
 <pre><code>sudo adduser deploy
-sudo mkdir -p /var/www/apps
-sudo chown deploy:deploy /var/www/apps
-mysql -uroot -p
-mysql> create database onebody;
-mysql> grant all on onebody.* to onebody@localhost identified by 'onebody';</code></pre>
+visudo # add deploy to sudoers file</code></pre>
 
 On the local computer:
 <pre><code>cd onebody
 cp config/deploy.rb.example config/deploy.rb
 # edit deploy.rb appropriately
-cap deploy:setup</code></pre>
+cap deploy:install
+cap deploy:setup
+cap deploy:cold</code></pre>
 
-On the server, edit <code>shared/config/database.yml</code> to match your database settings (if different than defaults).
-
-On the local computer:
-<pre><code>cap deploy:cold</code></pre>
-
-Try to hit http://localhost:8000
-
-Now "configure your web server":/seven1m/onebody/wikis/WebServerConfiguration.
+Now set up a virtual host in Apache pointing to <code>/var/www/apps/onebody/current/public</code>. See [[WebServerConfiguration]] for help.
 
 h2. Scheduler
 
-The Scheduler is a separate process that must be started in order for email and other periodic processing to work. To start the Scheduler, run @script/scheduler start@ on the server or @cap onebody:scheduler:start@ on the client.
+The Scheduler is a separate process that must be started in order for email and other periodic processing to work. To start the Scheduler, run @script/scheduler start@ on the server or @cap deploy:scheduler:start@ on the client.
 
-h2. Subsequent Updates
+h2. Upgrades
 
 First, update your local copy in case the deployment recipes have changed, then:
-<pre><code>cap onebody:scheduler:stop deploy:migrations onebody:scheduler:start</code></pre>
-
-Note, at this time the [[TwitterBot]] does not have any recipes, so you'll have to manually stop and start the TwitterBot daemon.
-
-h2. Setup Mode
-
-You can run [[OneBody]] in [[SetupMode]] with the following command:
-<pre><code>cap onebody:setup:start
-cap onebody:setup:secret # if you need the secret to log in</code></pre>
-
-Browse to http://yourserver:7999.
-
-<code>cap onebody:setup:stop</code> to stop the setup server.
+<pre><code>cap deploy:migrations deploy:scheduler:restart</code></pre>
