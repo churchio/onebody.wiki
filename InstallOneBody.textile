@@ -49,7 +49,7 @@ Next, do these:
 
 # [[WebServerConfiguration]]
 # <strike>[[SchedulerSetup]]</strike> [[CrontabSetup]]
-# <strike>[[OneBodyConnector]]</strike> [[UpdateAgent]]
+# [[UpdateAgent]]
 # [[EmailSetup]]
 # [[ChangeSettings]]
 
