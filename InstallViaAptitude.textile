@@ -4,13 +4,16 @@ First, edit your @/etc/apt/sources.list@ file and add the following on a line of
 
 <pre><code>deb http://apt.beonebody.org hardy main</code></pre>
 
-Then, run the following at the terminal:
+Then, you'll need to add my public key so apt will trust the download:
 
 <pre class="console"><code>cd /tmp
 wget http://timmorgan.org/public_key.asc
 sudo apt-key add public_key.asc
-rm public_key.asc
-sudo aptitude update
+rm public_key.asc</code></pre>
+
+Then:
+
+<pre class="console"><code>sudo aptitude update
 sudo aptitude install onebody</code></pre>
 
 There are lots of dependencies for OneBody -- install them all.
