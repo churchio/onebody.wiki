@@ -25,11 +25,12 @@ The preferred method is to download via "git":http://git.or.cz/.
 
 <pre class="console"><code>mkdir -p /var/www/apps
 cd /var/www/apps
-git clone git://github.com/seven1m/onebody.git</code></pre>
+git clone git://github.com/seven1m/onebody.git
+git checkout stable</code></pre>
 
 h3. Via Tarball
 
-Alternatively, you may download [[OneBody]] as a tarball "here":http://github.com/seven1m/onebody/tarball/master.
+Alternatively, you may download [[OneBody]] as a tarball "here":http://github.com/seven1m/onebody/tarball/stable.
 
 h2. Dependencies
 
