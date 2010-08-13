@@ -1,2 +1,24 @@
+OneBody provides a basic API for many operations, especially remote updating of people and family data.
+
+h2. Authentication
+
+Every call to the API requires http basic authentication:
+* Username is the email address of a user with super admin privileges.
+* Password is their API key
+
+You can specify basic auth with @curl@ with the switch @-u@, like so:
+
+<pre class="console"><code>curl -u admin@example.com:APIKEYHERE ...</code></pre>
+
+To retrieve your API key, run the following rake task from your OneBody instance:
+
+<pre class="console"><code>rake onebody:api:key EMAIL=admin@example.com</code></pre>
+
+If you have multi-site enabled, you must specify the site name, like this:
+
+<pre class="console"><code>rake onebody:api:key EMAIL=admin@example.com SITE="Site Name"</code></pre>
+
+h2. Methods
+
 [[HashifyPeople]]
 [[HashifyFamilies]]
