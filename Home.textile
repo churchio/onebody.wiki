@@ -59,7 +59,7 @@ script/server
 # admin user: admin@example.com and password "secret"
 # normal user: user@example.com and password "secret"</code></pre>
 
-See [InstallOneBody](http://wiki.github.com/seven1m/onebody/installonebody) for the full installation instructions.
+See [[InstallOneBody]] for the full installation instructions.
 
 h2. Deployment
 
