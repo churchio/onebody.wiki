@@ -51,7 +51,7 @@ Next steps:
 # [[EmailSetup]]
 # <strike>[[SchedulerSetup]]</strike> [[CrontabSetup]]
 # [[UpdateAgent]]
-# [[ChangeSettings]]
+# Customize your site on the [[SettingsScreen]]
 
 h2. Upgrade
 
