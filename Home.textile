@@ -12,7 +12,7 @@ Features:
 * Basic Church Management System (ChMS)
 * Content Management System
 
-[[FrequentlyAskedQuestions]] | [[HowItWorks]] | "Blog":http://onebodyapp.wordpress.com | *[[HowToContribute]]*
+[[FrequentlyAskedQuestions]] | "Blog":http://onebodyapp.wordpress.com | [[HowToContribute]]
 
 h2. Download
 
