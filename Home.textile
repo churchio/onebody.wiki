@@ -1,10 +1,10 @@
 OneBody is web-based software that connects community members, especially churches, on the web.
 
 Features:
-* Basic Church Management System (ChMS)
 * Online Directory
 * Groups (with email list management, attendance tracking, and more)
 * Social Network
+* Basic Church Management System (ChMS)
 * Content Management System
 
 [[FrequentlyAskedQuestions]] | [[HowItWorks]] | "Blog":http://onebodyapp.wordpress.com | *[[HowToContribute]]*
