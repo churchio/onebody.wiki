@@ -2,3 +2,5 @@
 
 # Copy @config/email.yml.example@ to @config/email.yml@.
 # Edit appropriately.
+
+You will probably need to update your [[CrontabSetup]] following changes to this file.
