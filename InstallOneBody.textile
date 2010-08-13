@@ -39,18 +39,9 @@ h2. Dependencies
 
 h2. Setup
 
-h3. Via "Setup Mode"
+The old "setup mode" plugin is no longer installed by default. If you need it, check out the "onebody-setup project":http://github.com/seven1m/onebody-setup.
 
-<pre class="console"><code>ruby script/server -e setup</code></pre>
-
-Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up. Things to do:
-
-# Configure your database.
-# Enter [[ServiceAPIKeys]]
-
-h3. Via Command Line
-
-If you're unable to run setup mode, you can setup your database with this command:
+OneBody uses sqlite database by default, but you can switch to MySQL by editing the @config/database.yml@ file. Migrate the database with the command:
 
 <pre class="console"><code>rake db:migrate RAILS_ENV=production</code></pre>
 
@@ -66,7 +57,7 @@ It's also good to know about the OneBody [[RakeTasks]].
 
 h2. Upgrade
 
-*Fist, BACKUP your database in case a migration goes berserk! No one is responsible for destroying your data except yourself.* [[DatabaseBackups]]
+*First, BACKUP your database in case a migration goes berserk! No one is responsible for destroying your data except yourself.* [[DatabaseBackups]]
 
 Be sure to check the "CHANGELOG":http://github.com/seven1m/onebody/blob/master/CHANGELOG.markdown for any release-specific notes/instructions. _If upgrading from an 0.7.x version to 0.8.x, you first need to upgrade to 0.7.8 and run all the migrations._
 
