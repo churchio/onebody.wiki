@@ -47,4 +47,4 @@ There are several ways to download OneBody, starting with the easiest:
 cd onebody
 git checkout stable # optional -- skip this if you want bleeding edge</code></pre>
 
-For either of the last two options, you'll need to see [[InstallFromSource]].
+For either of the last two options, you'll need to see [[InstallOneBody]].
