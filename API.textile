@@ -6,7 +6,7 @@ Every call to the API requires http basic authentication:
 * Username is the email address of a user with super admin privileges.
 * Password is their API key
 
-You can specify basic auth with @curl@ with the switch @-u@, like so:
+You can specify basic auth with "cURL":http://en.wikipedia.org/wiki/CURL with the switch @-u@, like so:
 
 <pre class="console"><code>curl -u admin@example.com:APIKEYHERE ...</code></pre>
 
