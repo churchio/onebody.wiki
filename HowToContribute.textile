@@ -2,6 +2,17 @@ If you'd like to make OneBody better, make it do something *you need.*
 
 If you want to ensure the greatest chance for getting your modifications merged in, check out [[UsingGit]]. In a nutshell, it looks something like this:
 
-# Fork the "OneBody tree":http://github.com/seven1m/onebody/tree/master on GitHub.
-# [[DevelopOneBody]] (also see [[UsingGit]])
-# Commit and push your changes to GitHub and do a "pull request."
+# Fork [[OneBody]] on "GitHub":http://github.com.
+# Get a local copy and connect it to the official repo:
+  <pre><code>git clone git@github.com:yourusername/onebody.git
+git remote add official git://github.com/seven1m/onebody.git</code></pre>
+# Install [[OneBodyPrerequisites]] and [[DevelopOneBody]].
+# Push your changes to your GitHub repo:
+  <pre><code>git push</code></pre>
+# Do a "pull request" so we can merge your code.
+
+To get up-to-date with the official repo:
+<pre><code>git pull official master
+git push</code></pre>
+
+See [[UsingGit]] and [[DevelopOneBody]] for more help.
