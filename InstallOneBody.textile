@@ -12,10 +12,10 @@ You can either install [[OneBody]] on your own in-house server, on a server you 
 
 h2. Prerequisites
 
-<pre class="console">sudo <span class="command">aptitude</span> install ruby1.8 libgems-ruby1.8 imagemagick libsqlite3-ruby1.8</pre>
+<pre class="console"><code>sudo aptitude install ruby1.8 libgems-ruby1.8 imagemagick libsqlite3-ruby1.8</code></pre>
 
 If you prefer to run MySQL instead of SQLite:
-<pre><code>sudo aptitude install mysql-server libmysql-ruby1.8</code></pre>
+<pre class="console"><code>sudo aptitude install mysql-server libmysql-ruby1.8</code></pre>
 
 h2. Download
 
@@ -31,7 +31,7 @@ The preferred method is to download via "git":http://git.or.cz/.
 * Install git on Linux: <code>sudo aptitude install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
 * [[InstallGitOnWindows]]
 
-<pre><code>mkdir -p /var/www/apps
+<pre class="console"><code>mkdir -p /var/www/apps
 cd /var/www/apps
 git clone git://github.com/seven1m/onebody.git</code></pre>
 
@@ -41,7 +41,7 @@ Alternatively, you may download [[OneBody]] as a tarball "here":http://github.co
 
 h2. Setup
 
-<pre><code>ruby script/server -e setup</code></pre>
+<pre class="console"><code>ruby script/server -e setup</code></pre>
 
 Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up.
 
