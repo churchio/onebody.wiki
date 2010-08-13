@@ -44,11 +44,7 @@ h2. Features
 
 h2. Download
 
-h3. Tarball
-
-"http://github.com/seven1m/onebody/downloads":http://github.com/seven1m/onebody/downloads
-
-h3. With Git
+Download the latest stable release "here":http://github.com/seven1m/onebody/downloads, or use "git":http://git-scm.com:
 
 <pre class="console"><code>git clone git://github.com/seven1m/onebody.git
 cd onebody
