@@ -9,9 +9,9 @@ These are some notes for myself...
 # Build deb package and upload to GitHub.
 # Add deb package to apt repo: @cd /var/www/apt.beonebody.org; sudo reprepro includedeb hardy /path/to/deb@
 # Upgrade VM and upload to download.beonebody.org.
-# Make post on "blog.beonebody.com":http://blog.beonebody.com
-# Post message to "Twitter account":http://twitter.com/onebody
-# Post to "Google Group":http://groups.google.com/group/onebodyapp
+# Post message on "Blog":http://blog.beonebody.com
+# Post message on "Twitter account":http://twitter.com/onebody
+# Post message on "Google Group":http://groups.google.com/group/onebodyapp
 
 h2. VM Stuff
 
