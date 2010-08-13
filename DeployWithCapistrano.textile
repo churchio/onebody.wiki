@@ -23,6 +23,10 @@ Try to hit http://localhost:8000
 
 Now "configure your web server":/seven1m/onebody/wikis/WebServerConfiguration.
 
+h2. Scheduler
+
+The Scheduler is a separate process that must be started in order for email and other periodic processing to work. To start the Scheduler, run @script/scheduler start@ on the server or @cap onebody:scheduler:start@ on the client.
+
 h2. Subsequent Updates
 
 First, update your local copy in case the deployment recipes have changed, then:
