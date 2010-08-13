@@ -17,6 +17,11 @@ cap deploy:cold</code></pre>
 
 Now set up a virtual host in Apache pointing to <code>/var/www/apps/onebody/current/public</code>. Check out "Passenger":http://modrails.com/ for more info.
 
+If you are able to access the application but the stylesheets do not appear to be working, or you see errors in your apache error.log referencing "Invalid command 'RewriteEngine''" you may need enable mod_rewrite for apache.
+
+On the server:
+<pre class="console"><code>sudo a2enmod rewrite</code></pre>
+
 Note: At this time, you will need to manually configure Postfix to create a catchall address. See [[EmailSetup]].
 
 h2. Scheduler
