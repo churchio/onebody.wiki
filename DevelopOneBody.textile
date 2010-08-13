@@ -2,7 +2,7 @@
 
 h2. Environment Setup
 
-<pre class="console"><code>rake db:migrate db:fixtures:load</code></pre>
+<pre class="console"><code>rake db:migrate onebody:load_sample_data</code></pre>
 
 ...or...
 
