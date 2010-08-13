@@ -11,6 +11,7 @@ These are some notes for myself...
 # Upgrade VM and upload to download.beonebody.org.
 # Make post on "blog.beonebody.com":http://blog.beonebody.com
 # Post message to "Twitter account":http://twitter.com/onebody
+# Post to "Google Group":http://groups.google.com/group/onebodyapp
 
 h2. VM Stuff
 
