@@ -52,9 +52,10 @@ h2. Test Drive
 
 You can run OneBody on SQLite and load the sample data for testing...
 
-You'll first need [Ruby on Rails](http://rubyonrails.org/download),
-[ImageMagick](http://www.imagemagick.org/script/index.php),
-and the sqlite3-ruby gem (`sudo gem install sqlite3-ruby`). See [[OneBodyPrerequisites]] for more help. Then:
+You'll first need "Ruby on Rails":http://rubyonrails.org/download, "ImageMagick":http://www.imagemagick.org/script/index.php,
+and the sqlite3-ruby gem (@sudo gem install sqlite3-ruby@). See [[OneBodyPrerequisites]] for more help.
+
+Then:
 
 <pre class="console"><code>sudo rake gems:install
 rake db:migrate onebody:load_sample_data
