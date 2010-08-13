@@ -1,4 +1,4 @@
-h2. From 1.0.0 to 1.1.0
+h2. General Upgrade Strategy
 
 h3. Virtual Appliance or Via Aptitude
 
