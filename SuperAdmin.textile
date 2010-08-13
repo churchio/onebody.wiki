@@ -4,7 +4,7 @@ It is recommended that you only make one or maybe two people super admins, and o
 
 h2. Add a Super Admin From the Command Line
 
-**You can only do this if you host OneBody yourself. Otherwise, you'll need to contact your host.**
+**You can only do this if you run your own OneBody server. Otherwise, you'll need to contact your host administrator.**
 
 If you find yourself in a situation where you need to add a new Super Admin (i.e. you just set up [[OneBody]] and filled the database), you can do so with the following command:
 
