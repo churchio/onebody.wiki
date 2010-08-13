@@ -18,17 +18,15 @@ That's up to you. The software is free, but your church will still need to pay a
 
 h2. Do you provide a hosted service?
 
-Not at this time. We might in the future, especially if we get lots of requests for it. At this point, we're just trying to make the software the best it can be without having to worry about supporting hundreds or thousands of customers.
+*We're working on it.* Once ready, your church will be able to sign up for an account at "beonebody.com":http://beonebody.com.
 
 h2. Can you recommend a web hosting company where [[OneBody]] will run smoothly?
 
-We recommend a VPS (virtual private server) type of hosting company, where you get your very own virtual server and you have full control. "SliceHost":http://slicehost.com is the best we think. See [[RecommendedWebHosts]] for a list of community recommended hosts.
-
-If you choose SliceHost, we'd love if you would use "our referral link":https://manage.slicehost.com/customers/new?referrer=198350528.
+We recommend a VPS (virtual private server) type of hosting company, where you get your very own virtual server and you have full control. "SliceHost":https://manage.slicehost.com/customers/new?referrer=198350528 is the best we think.
 
 h2. Who created [[OneBody]]?
 
-[[TimMorgan]] created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as a replacement for its aging online directory. The project grew from there with help from other "contributors":/seven1m/onebody/wikis/OneBodyContributors.
+[[TimMorgan]] created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as an online directory.
 
 h2. What happens if something breaks? Do you support your product?
 
@@ -40,8 +38,8 @@ At this point, OneBody is perpetually "beta" like all good software.
 
 h2. Is it stable?
 
-"Cedar Ridge":http://cedarridgecc.com has been using the software for over a year now, so we believe it to be production ready. If you have the ability to write a [[OneBodyConnector]] for your membership management software, then you don't have to wait for an official release -- our complete project is available for download from Tim's "public git repository":http://github.com/seven1m/onebody/tree/master right now.
+"Cedar Ridge":http://cedarridgecc.com has been using the software for nearly two years now, so we believe it to be production ready.
 
-h2. I'm not a programmer. When will [[OneBody]] be ready for me to install with one click?
+h2. When will [[OneBody]] be ready for me to install with one click?
 
-If you're a sysadmin type and don't feel like jumping into some fun Ruby then you may want to wait until we get 1) an easy installation going and 2) a [[OneBodyConnector]] written for your environment.
+Probably never, since OneBody relies on so many things being just right. However, if you [[DeployWithCapistrano]] on Ubuntu, you will most likely find installation to be easier than you think.
