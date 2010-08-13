@@ -1,4 +1,4 @@
-Take a look at "this article":http://digital.leadnet.org/2007/12/onebody-new-app.html.
+*More questions and answers "here":http://digital.leadnet.org/2007/12/onebody-new-app.html.*
 
 h2. What is [[OneBody]]?
 
