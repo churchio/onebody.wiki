@@ -2,3 +2,11 @@
 # Import into "VMWare":http://www.vmware.com/products/server/ or "VirtualBox":http://www.virtualbox.org/, and run.
 
 Username is @root@ and password is @onebody@ (you should change that immediately upon starting up by running @passwd@).
+
+h2. Web
+
+The virtual machine is configured with Apache and Passenger, which serves up OneBody web on port 80.
+
+h2. Email
+
+Postfix is installed to handle email. You'll need to modify @/etc/postfix/main.cf@ to accept email for your domain, and of course set up the proper MX records and other DNS records to properly accept email for your domain.
