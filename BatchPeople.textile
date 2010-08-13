@@ -1,0 +1,14 @@
+*POST to /people/batch.xml*
+
+h2. Example
+
+<pre class="console"><code>curl -u admin@example.com:APIKEYHERE -d="<?xml version='1.0' encoding='UTF-8'?><records type='array'><person><legacy-id>1806</legacy-id><first-name>Jim</first-name><last-name>Morgan</last-name></person></records>" -H "Content-Type: text/xml" http://yoursite.com/people/batch.xml</code></pre>
+
+<pre><code><?xml version="1.0" encoding="UTF-8"?>
+<records type="array">
+  <record>
+    <status>saved</status>
+    <id type="integer">27942</id>
+    <legacy-id type="integer">1806</legacy-id>
+  </record>
+</records></code></pre>
