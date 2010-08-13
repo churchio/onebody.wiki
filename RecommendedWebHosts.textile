@@ -1,5 +1,3 @@
-If you choose to host [[OneBody]] outside your church, you'll need to find a good web hosting company. Here are some community-recommended ones.
+If you choose to install and maintain OneBody yourself, we recommend "SliceHost":https://manage.slicehost.com/customers/new?referrer=198350528 as an excellent VPS host.
 
-* "SliceHost":http://slicehost.com
-
-If you choose SliceHost, we'd love if you would use "our referral link":https://manage.slicehost.com/customers/new?referrer=198350528.
+OneBody is also offered as a paid service at "beonebody.com":http://beonebody.com, with free accounts for small communities.
