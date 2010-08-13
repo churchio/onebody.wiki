@@ -1,9 +1,9 @@
 OneBody is web-based software that connects community members, especially churches, on the web.
 
-<img src="http://beonebody.com/images/directory_thumb.png" alt="Online Directory"/> &nbsp;&nbsp;
-<img src="http://beonebody.com/images/group_thumb.png" alt="Groups"/> &nbsp;&nbsp;
-<img src="http://beonebody.com/images/profile_thumb.png" alt="Social Networking Profile"/> &nbsp;&nbsp;
-<img src="http://beonebody.com/images/verse_thumb.png" alt="Bible Verse Sharing"/>
+<a href="http://beonebody.com/images/directory.png"><img src="http://beonebody.com/images/directory_thumb.png" alt="Online Directory"/></a> &nbsp;&nbsp;
+<a href="http://beonebody.com/images/group.png"><img src="http://beonebody.com/images/group_thumb.png" alt="Groups"/></a> &nbsp;&nbsp;
+<a href="http://beonebody.com/images/profile.png"><img src="http://beonebody.com/images/profile_thumb.png" alt="Social Networking Profile"/></a> &nbsp;&nbsp;
+<a href="http://beonebody.com/images/verse.png"><img src="http://beonebody.com/images/verse_thumb.png" alt="Bible Verse Sharing"/></a>
 
 Features:
 * Online Directory
