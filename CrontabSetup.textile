@@ -2,7 +2,7 @@ OneBody has a handful of tasks that run on a scheduled basis. We use plain ol' c
 
 First, do some [[EmailSetup]].
 
-Second, check that you don't already have anything in your crontab. If you do, you may wish to edit manually.
+Second, check that you don't already have anything in your crontab. If you do, you may wish to edit it manually instead of performing the steps below.
 
 <pre class="console"><code>crontab -e</code></pre>
 
@@ -16,7 +16,7 @@ See what entries will be added:
 <pre class="console"><code>cd path/to/onebody
 whenever</code></pre>
 
-You should something like the following:
+You should see something like the following:
 
 <pre>
 * * * * * /home/tim/Projects/onebody/script/inbox -e production "localhost" "onebody" "onebody"
