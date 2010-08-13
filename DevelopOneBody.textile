@@ -22,6 +22,4 @@ Setup Mode was created to eliminate some of the manual commands listed above, bu
 h2. Run OneBody
 
 <pre class="console"><code>ruby script/server</code></pre>
-...and log in at http://localhost:3000 with @admin@example.com@ and password "secret".
-
-You can log in as any of the people in @test/fixtures/people.yml@, e.g. @user@example.com@ is a non-admin.
+...and log in at http://localhost:3000 with the user you created, or with a sample user such as @admin@example.com@ (password "secret").
