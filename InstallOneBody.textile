@@ -3,7 +3,7 @@
 </div>
 
 <div style="border:1px solid #ccc;background-color:#eee;padding:5px;margin-top:10px;">
-For the *impatient*: Install [[OneBodyPrerequisites]], download the "tarball":http://github.com/seven1m/onebody/tarball/master, unzip and run @script/server -e setup@.
+For the *impatient*: Install [[OneBodyPrerequisites]], download the "tarball":http://github.com/seven1m/onebody/tarball/master, expand and run @script/server -e setup@.
 </div>
 
 All instructions assume you'll be installing on *Linux* or another flavor of Unix. The commands we provide apply to "Ubuntu":http://ubuntu.com, but should be adaptable to run on other major distributions. We don't recommend installing [[OneBody]] on Windows for real, though you can "DevelopOnWindows":/seven1m/onebody/wikis/DevelopOneBody.
