@@ -6,24 +6,14 @@ A traditional shared web host will probably not give you the control needed to g
 
 h2. Prerequisites
 
-<pre class="console"><code>sudo aptitude install -y build-essential imagemagick apache2 apache2-dev apache2-mpm-worker apache2-threaded-dev git-core rsync libxml2-dev libxslt-dev libcurl4-gnutls-dev</code></pre>
+<pre class="console"><code>sudo aptitude install ruby irb1.8 rake rdoc1.8 ruby1.8-dev mysql-server postfix courier-pop libmysql-ruby1.8 build-essential imagemagick apache2 apache2-threaded-dev apache2-mpm-worker apache2-threaded-dev libxml2-dev libxslt1-dev libcurl4-gnutls-dev libhttp-access2-ruby1.8 rsync</code></pre>
 
 If you prefer to use SQLite for your database instead of MySQL:
 <pre class="console"><code>sudo aptitude install libsqlite3-ruby1.8</code></pre>
 
 h2. Download
 
-<div style="border:1px solid #ccc;background-color:#ffc;padding:5px;">
-Check out the [[DeployWithCapistrano]] docs for a more maintainable way of installing OneBody.
-</div>
-
 h3. Via Git
-
-The preferred method is to download via "git":http://git-scm.com
-
-* Install Git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#macosx)
-* Install Git on Linux: <code>sudo aptitude install git-core</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key#linux)
-* Install Git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
 
 <pre class="console"><code>mkdir -p /var/www/apps
 cd /var/www/apps
