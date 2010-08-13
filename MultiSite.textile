@@ -10,17 +10,17 @@ h2. Enable/Disable
 
 To enable or disable multisite operation:
 <pre><code>cd /path/to/instance
-rake multisite:on
+rake onebody:sites:on
 # or
-rake multisite:off</code></pre>
+rake onebody:sites:off</code></pre>
 
 h2. Commands
 
 To see a list of commands, run this:
-<pre><code>rake --describe multisite</code></pre>
+<pre><code>rake --describe onebody:sites</code></pre>
 
 Some commands require additional arguments, i.e. the <code>add</code> command requires <code>NAME</code> and <code>HOST</code> arguments:
-<pre><code>rake multisite:add NAME="My Other Site" HOST="somedomain.com"</code></pre>
+<pre><code>rake onebody:sites:add NAME="My Other Site" HOST="somedomain.com"</code></pre>
 
 h2. About Hosts
 
@@ -33,11 +33,9 @@ The <code>host</code> (specified as <code>HOST</code> on the command line) prope
 # *Incoming and Outgoing Email*
     All outgoing email uses the host of the current site to build the dynamic email addresses. For instance,
     an email from Tim Morgan in the "Imaginary Church" site (with <code>host = "imaginaryfamily.com"</code>) has a
-    from address of "timmorgan at imaginaryfamily.com" (obfuscated because Trac hides email addresses). Also, incoming email is matched with the appropriate site
+    from address of timmorgan@imaginaryfamily.com. Also, incoming email is matched with the appropriate site
     based on the host.
 
 h2. No WWW Please
 
-Do *not* put a <code>www.</code> on the front of the host when creating/editing your sites. It will not work.
-
-Similarly, you will need to redirect requests to <code>www.imaginaryfamily.com</code> to just simply <code>imaginaryfamily.com</code> for the [[MultiSite]] feature to properly recognize the host.
+Do *not* put a <code>www.</code> on the front of the host when creating/editing your sites.
