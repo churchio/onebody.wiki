@@ -1,0 +1,6 @@
+Users can have their external feeds imported automatically. The following external sources are supported:
+
+* Facebook
+* Twitter
+* Flickr
+* Any RSS/Atom Feed
