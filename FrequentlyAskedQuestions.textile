@@ -40,7 +40,7 @@ At this point, OneBody is perpetually "beta" like all good software.
 
 h2. Is it stable?
 
-"Cedar Ridge":http://cedarridgecc.com has been using the software for nearly three years now, so we believe it to be production ready.
+"Cedar Ridge":http://cedarridgecc.com has been using the software successfully since late 2006, so we believe it to be production ready.
 
 h2. How hard is it to install?
 
