@@ -9,7 +9,7 @@ You can easily manage your sites using [[SetupMode]]. @script/server -e setup@
 h2. Enable/Disable
 
 To enable or disable multisite operation:
-<pre><code>cd /path/to/instance
+<pre class="console"><code>cd /path/to/instance
 rake onebody:sites:on
 # or
 rake onebody:sites:off</code></pre>
@@ -17,10 +17,10 @@ rake onebody:sites:off</code></pre>
 h2. Commands
 
 To see a list of commands, run this:
-<pre><code>rake --describe onebody:sites</code></pre>
+<pre class="console"><code>rake --describe onebody:sites</code></pre>
 
 Some commands require additional arguments, i.e. the <code>add</code> command requires <code>NAME</code> and <code>HOST</code> arguments:
-<pre><code>rake onebody:sites:add NAME="My Other Site" HOST="somedomain.com"</code></pre>
+<pre class="console"><code>rake onebody:sites:add NAME="My Other Site" HOST="somedomain.com"</code></pre>
 
 h2. About Hosts
 
@@ -29,7 +29,6 @@ The <code>host</code> (specified as <code>HOST</code> on the command line) prope
 # *Web Server Site Selection*
     When someone visits somedomain.com (and you have requests forwarded through your web server to [[OneBody]]),
     the host is looked up in the list of Sites. If it matches, that is the site that is served to the visitor.
-
 # *Incoming and Outgoing Email*
     All outgoing email uses the host of the current site to build the dynamic email addresses. For instance,
     an email from Tim Morgan in the "Imaginary Church" site (with <code>host = "imaginaryfamily.com"</code>) has a
