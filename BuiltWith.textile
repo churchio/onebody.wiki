@@ -1,17 +1,7 @@
 [[OneBody]] was built with some pretty amazing open-source software.
 
 * "Ruby":http://www.ruby-lang.org programming language
-   Libraries:
-** "RMagick":http://rmagick.rubyforge.org/
-** "HighLine":http://highline.rubyforge.org/
-** "Ruby/Amazon":http://www.caliban.org/ruby/ruby-amazon.shtml
-** "PDF::Writer":http://ruby-pdf.rubyforge.org/pdf-writer/
 * "Ruby on Rails":http://www.rubyonrails.com web application framework
-   Plugins:
-** "annotate_models":http://repo.pragprog.com/svn/Public/plugins/annotate_models/
-** "calendar_helper":http://topfunky.net/svn/plugins/calendar_helper/
-** "day_questions":http://svn.pluginaweek.org/trunk/plugins/ruby/time/day_questions/
-** "exception_notification":http://svn.rubyonrails.org/rails/plugins/exception_notification/
-** "white_list":http://svn.techno-weenie.net/projects/plugins/white_list/
-* "MySQL":http://www.mysql.org
-* "SQLite":http://sqlite.org
+* "MySQL":http://www.mysql.org relational database management system
+
+...and numerous other contributions to the open source world.
