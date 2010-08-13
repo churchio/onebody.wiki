@@ -1,6 +1,6 @@
 OneBody utilizes third-party services (APIs) to provide a few of its features.
 
-Run OneBody in SetupMode, and click on the "Global Settings" tab to enter your API key(s).
+Run OneBody in [[SetupMode]], and click on the "Global Settings" tab to enter your API key(s).
 
 h2. Yahoo Maps
 
