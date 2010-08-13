@@ -1,6 +1,8 @@
 All instructions assume you'll be installing on "Ubuntu":http://ubuntu.com Linux.
 
-You can either install [[OneBody]] on your own in-house server, on a server you control somewhere else, or on a virtual private server (VPS). A traditional shared web host will probably not give you the control needed to get [[OneBody]] up and running. See our [[RecommendedWebHosts]].
+You can either install [[OneBody]] on your own in-house server, on a server you control somewhere else, or on a virtual private server (VPS). See our [[RecommendedWebHosts]].
+
+A traditional shared web host will probably not give you the control needed to get [[OneBody]] up and running, but "some have had success":http://groups.google.com/group/onebodyapp/browse_thread/thread/6e4d1cc4f7f8bc1.
 
 h2. Prerequisites
 
