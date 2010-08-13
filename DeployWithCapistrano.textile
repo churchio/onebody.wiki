@@ -7,8 +7,7 @@ visudo # add deploy to sudoers file</code></pre>
 On the local computer:
 <pre class="console"><code>sudo gem install capistrano
 cd onebody
-cp config/deploy.rb.example config/deploy.rb
-# edit deploy.rb appropriately and save
+cp config/deploy.rb.example config/deploy.rb # edit deploy.rb appropriately and save
 cap deploy:copy_ssh_key # copies your ssh public key (optional)
 cap deploy:install # installs ruby, mysql, apache, passenger, etc. (Ubuntu only)
 cap deploy:setup
