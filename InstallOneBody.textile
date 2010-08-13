@@ -1,0 +1,46 @@
+<div style="border:1px solid #ccc;background-color:#fcc;padding:5px;">
+[[OneBody]] is still <strong>beta software</strong>. While the current version is currently in use by hundreds of people at a real church, installation and maintenance still requires some TLC and patience. [[HowToContribute]].
+</div>
+
+All instructions assume you'll be installing on *Linux* or another flavor of Unix. The commands we provide apply to "Ubuntu":http://ubuntu.com, but should be adaptable to run on other major distributions. We don't recommend installing [[OneBody]] on Windows for real, though you can "DevelopOnWindows":/seven1m/onebody/wikis/DevelopOneBody.
+
+You can either install [[OneBody]] on your own in-house server, on a server you control somewhere else, or on a virtual private server (VPS). _A traditional shared web host will probably not give you the control needed to get [[OneBody]] up and running. See our [[RecommendedWebHosts]]._
+
+h2. Prerequisites
+
+<pre><code>sudo aptitude install ruby1.8 libgems-ruby1.8 imagemagick libsqlite3-ruby1.8</code></pre>
+
+If you prefer to run MySQL instead of SQLite:
+<pre><code>sudo aptitude install mysql-server libmysql-ruby1.8</code></pre>
+
+h2. Installation
+
+To install [[OneBody]], you must download the latest code from our development repository using "git":http://git.or.cz/.
+
+* Install git on Mac (with "MacPorts":http://macports.com): <code>sudo port install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
+* Install git on Linux: <code>sudo aptitude install git</code> (and "setup your ssh key":http://github.com/guides/providing-your-ssh-key)
+* [[InstallGitOnWindows]]
+
+<pre><code>mkdir -p /var/www/apps
+cd /var/www/apps
+git clone git://github.com/seven1m/onebody.git</code></pre>
+
+Optionally, you may [[DeployWithCapistrano]].
+
+<pre><code>ruby script/server -e setup</code></pre>
+
+Browse to http://server:3000 (replace "server" with the name or IP of your server) to finish getting everything set up.
+
+h2. Setup
+
+Next, do these:
+
+# [[WebServerConfiguration]]
+# [[SchedulerSetup]]
+# [[OneBodyConnector]]
+# [[EmailSetup]]
+# [[ChangeSettings]]
+
+h2. Upgrading
+
+See [[UpgradeOneBody]].
