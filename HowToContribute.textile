@@ -2,6 +2,9 @@
 
 Below is a fairly good resource for getting you started.
 
+<div style="border:1px solid #ccc;background-color:#eee;padding:10px;">
+<div style="border-bottom:1px solid #ccc;margin-bottom:5px;"><strong>Contents</strong></div>
+
 * <a href="#install-git">Install Git</a>
 * <a href="#install-prerequisites">Install Prerequisites</a>
 * <a href="#first-time-setup">First Time Setup</a>
@@ -13,6 +16,8 @@ Below is a fairly good resource for getting you started.
 * <a href="#do-work">Add [Your Awesome Feature] or Fix [Bug You Found]</a>
 * <a href="#commit-and-push">Commit and Push Your Changes</a>
 * <a href="#sync-up">Getting Caught Up</a>
+
+</div>
 
 <a name="install-git"></a>
 h2. Install Git
