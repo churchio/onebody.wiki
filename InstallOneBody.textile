@@ -51,7 +51,3 @@ Next, do these:
 # [[OneBodyConnector]]
 # [[EmailSetup]]
 # [[ChangeSettings]]
-
-h2. Upgrading
-
-See [[UpgradeOneBody]].
