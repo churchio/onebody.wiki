@@ -7,4 +7,5 @@ To utilize:
 # Add the following to your config/database.yml:<pre><code>mongo:
   host: localhost
   database: onebody</code></pre>
+# Enable the Features.Reporting global setting using the @onebody:settings@ "RakeTask":/seven1m/onebody/wikis/raketasks
 # Visit @/admin/reports@ and get started!
