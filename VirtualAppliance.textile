@@ -14,3 +14,7 @@ Postfix is installed to handle email. You'll need to modify @/etc/postfix/main.c
 h2. Running Commands
 
 See [[DebianPackage]] for information about the directory layout of the OneBody files and how to run commands.
+
+h2. Network Troubleshooting
+
+See "here":http://groups.google.com/group/onebodyapp/browse_thread/thread/e2f9e3f091416063 for some tips if your network interfaces aren't working.
