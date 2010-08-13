@@ -52,3 +52,10 @@ Next, do these:
 # [[OneBodyConnector]]
 # [[EmailSetup]]
 # [[ChangeSettings]]
+
+h2. Upgrade
+
+If you downloaded via Git:
+<pre class="console"><code>git fetch --tags && git co stable</code></pre>
+
+If you downloaded via tarball, you'll need to download the "latest version":http://github.com/seven1m/onebody/tarball/stable and update your local files.
