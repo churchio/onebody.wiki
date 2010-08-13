@@ -2,6 +2,8 @@
 First, install the [[OneBodyPrerequisites]].
 </div>
 
+...then, choose one of the following two ways to get your environment ready:
+
 h2. From The Command Line
 
 <pre class="console"><code>rake db:migrate db:fixtures:load</code></pre>
@@ -11,7 +13,7 @@ h2. Via Setup Mode
 <pre class="console"><code>ruby script/server -e setup</code></pre>
 ...and browse to http://localhost:3000. Switch the "environment" in the top-right to "development."
 
-h2. Run OneBody
+h1. Run OneBody
 
 <pre class="console"><code>ruby script/server</code></pre>
 ...and log in at http://localhost:3000 with @admin@example.com@ and password "secret".
