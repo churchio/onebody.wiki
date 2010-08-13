@@ -20,6 +20,7 @@ Below is a fairly good resource for getting you started.
 </div>
 
 <a name="install-git"></a>
+
 h2. Install Git
 
 "Git":http://git-scm.com is an open source, distributed version control system. We use Git and GitHub to collaborate on the development of OneBody.
@@ -29,11 +30,13 @@ h2. Install Git
 * Install Git on Windows: "instructions here":http://github.com/guides/providing-your-ssh-key#msysGit and "screencast here":http://gitcasts.com/posts/git-on-windows
 
 <a name="install-prerequisites"></a>
+
 h2. Install Prerequisites
 
 See [[Prerequisites]].
 
 <a name="first-time-setup"></a>
+
 h2. First Time Setup
 
 First, you need to set up Git to know who you are and set a few other settings as well:
@@ -42,6 +45,7 @@ git config --global user.name "John Doe"
 git config --global apply.whitespace nowarn</code></pre>
 
 <a name="get-code"></a>
+
 h2. Grab the Code
 
 Fork "OneBody on GitHub":http://github.com/seven1m/onebody. Then: 
@@ -50,17 +54,20 @@ cd onebody
 git remote add official git://github.com/seven1m/onebody.git</code></pre>
 
 <a name="setup-database"></a>
+
 h2. Setup the Database
 
 Choose your database...
 
 <a name="setup-database-sqlite"></a>
+
 h3. SQLite (easiest)
 
 <pre class="console"><code>rake db:migrate
 rake onebody:load_sample_data</code></pre>
 
 <a name="setup-database-mysql"></a>
+
 h3. MySQL (harder)
 
 You'll need to install "MySQL"http://mysql.org (easy as @sudo aptitude install mysql-server@ on Ubuntu). Then:
@@ -96,6 +103,7 @@ Now, migrate and load the sample data:
 rake onebody:load_sample_data</code></pre>
 
 <a name="start-server"></a>
+
 h2. Start the Development Server
 
 <pre class="console"><code>ruby script/server</code></pre>
@@ -103,11 +111,13 @@ h2. Start the Development Server
 Now, browse to "http://localhost:3000":http://localhost:3000
 
 <a name="do-work"></a>
+
 h2. Add [Your Awesome Feature] or Fix [Bug You Found]
 
 If you're new to Ruby and Rails, check out the Rails "documentation page":http://rubyonrails.org/documentation.
 
 <a name="commit-and-push"></a>
+
 h2. Commit and Push Your Changes
 
 After you add your killer feature or kill that featured bug, you'll need to "commit" your changes and "push" them up to GitHub:
