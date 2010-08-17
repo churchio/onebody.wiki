@@ -35,4 +35,4 @@ If you originally installed OneBody via Git, do this:
 # "Backup your database.":/seven1m/onebody/databasebackups
 # Run @git fetch --tags && git co stable@
 # Run @sudo rake gems:install@
-# Run @sudo rake db:migrate@
+# Run @rake db:migrate@
