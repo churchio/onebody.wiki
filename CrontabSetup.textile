@@ -8,16 +8,20 @@ Second, check that you don't already have anything in your crontab. If you do, y
 
 You'll need the "whenever" gem from Javan Makhmali installed first:
 
-<pre class="console"><code>gem install chronic
-gem install javan-whenever -s http://gems.github.com</code></pre>
+<pre class="console"><code>sudo gem install whenever</code></pre>
 
 See what entries will be added:
 
 <pre class="console"><code>cd path/to/onebody
 whenever</code></pre>
 
-You should see something resembling a crontab file. If you don't see a line with @script/inbox@ in it, then your config/email.yml file couldn't be found.
+You should see something like the following:
 
-Now, to update your user crontab (this does _not_ change /etc/crontab), issue the following command (*warning*: this will overwrite your entire user crontab):
+<pre>
+* * * * * /home/tim/Projects/onebody/script/inbox -e production "localhost" "onebody" "onebody"
+19 * * * * /home/tim/Projects/onebody/script/runner -e production "Group.update_memberships; NewsItem.update_from_feed; LogItem.flag_suspicious_activity"
+</pre>
+
+Now, to update your user crontab (not /etc/crontab), issue the following command (*warning*: this will overwrite your entire user crontab):
 
 <pre class="console"><code>whenever -w</code></pre>
