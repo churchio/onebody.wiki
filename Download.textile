@@ -1,10 +1,10 @@
 There are several ways to download OneBody. This list is sorted by difficulty (easiest at the top).
 
-* Download our [[VirtualAppliance]] to run in VMWare or VirtualBox.
 * [[InstallViaAptitude]], e.g. @sudo aptitude install onebody@
 * [[DeployWithCapistrano]]
 * "Download a tarball":http://github.com/seven1m/onebody/tarball/stable and [[InstallOneBody]]
 * Use git: @git clone git://github.com/seven1m/onebody.git@ and [[InstallOneBody]]
+* --Download our [[VirtualAppliance]] to run in VMWare or VirtualBox.--
 
 See our list of [[RecommendedWebHosts]] for help in selecting a service. We **do not** recommend running OneBody on a shared host; you'll need full shell access to a Unix/Linux server.
 
