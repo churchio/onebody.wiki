@@ -1,6 +1,6 @@
 **I have removed this download temporarily due to excessive bandwidth charges on my server. If you know of another way to host these fairly large files, please "let me know":mailto:tim@timmorgan.org.**
 
-# --Download the OVF - "Release 1.1.0":http://download.beonebody.org/OneBodyOVF-1.1.0-2.tgz ("previous releases":http://download.beonebody.org)--
+# -Download the OVF - "Release 1.1.0":http://download.beonebody.org/OneBodyOVF-1.1.0-2.tgz ("previous releases":http://download.beonebody.org)-
 # Import into "VMWare":http://www.vmware.com/products/server/ or "VirtualBox":http://www.virtualbox.org/, and run.
 # You may need to adjust the network interfaces -- "see here":http://groups.google.com/group/onebodyapp/msg/ddf6eae8d46a0472?&q=network%2Finterfaces.
 
