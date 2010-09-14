@@ -1,3 +1,5 @@
+*This was taken from an email conversation with a user -- please adjust as you see fit.*
+
 Here's the simplest way I know of to do a catch-all address with OneBody:
 
 <pre class="console"><code>sudo aptitude install postfix courier-pop
