@@ -29,7 +29,7 @@ Now, send a message to test@yourdomain.com.
 cd
 ls Maildir/new</code></pre>
 
-Check that something is there. A new file should appear in this directory every time you send a test message. If not, then something isn't configured right. Don't go past this step until you can verify emails is appearing in that directory.
+Check that something is there. A new file should appear in this directory every time you send a test message. If not, then something isn't configured right. Don't go past this step until you can verify emails are appearing in that directory.
 
 Test that OneBody can authenticate with pop to your mailbox:
 
