@@ -1,6 +1,6 @@
 [[OneBody]] must have access to an email server to send and receive email.
 
-[[PostfixEmailSetup]]
+Tim's [[PostfixEmailSetup]] may be of some help to you.
 
 # Copy @config/email.yml.example@ to @config/email.yml@.
 # Edit appropriately.
