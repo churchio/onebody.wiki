@@ -1,6 +1,6 @@
 [[OneBody]] must have access to an email server to send and receive email.
 
-Tim's [[PostfixEmailSetup]] may be of some help to you.
+Setting up a mail server to handle incoming and outgoing mail is sort of outside the scope of this documentation, but Tim's [[PostfixEmailSetup]] may be of some help to you.
 
 # Copy @config/email.yml.example@ to @config/email.yml@.
 # Edit appropriately.
