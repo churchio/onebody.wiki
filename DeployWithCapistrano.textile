@@ -29,7 +29,7 @@ See [[EmailSetup]] and [[CrontabSetup]] for the final pieces. In short, you coul
 
 h2. Upgrades
 
-*Fist, BACKUP your database in case a migration goes berserk! No one is responsible for destroying your data except yourself.* [[DatabaseBackups]] 
+*Fist, BACKUP your database!*
 
 Second, update your local copy in case the deployment recipes have changed, then:
 <pre class="console"><code>cap deploy:cold</code></pre>
