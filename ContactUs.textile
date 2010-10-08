@@ -1,2 +1,2 @@
-* @support at beonebody dot com@
+* "support@beonebody.com":mailto:support@beonebody.com
 * "http://groups.google.com/group/onebodyapp":http://groups.google.com/group/onebodyapp
