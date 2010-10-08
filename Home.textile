@@ -13,3 +13,9 @@ This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under th
 h2. Commercially Supported
 
 Development of OneBody is supported by paid hosting service at "beonebody.com":http://beonebody.com. Take a look there if you're not interested in running your own server.
+
+h2. Where to Get Help
+
+* Check out the wiki "page index":http://github.com/seven1m/onebody/wiki/_pages
+* Read the "Readme":http://github.com/seven1m/onebody/blob/master/README.md
+* View the "Help Pages":http://beonebody.com/help at beonebody.com (our commercial site) for a growing user guide
