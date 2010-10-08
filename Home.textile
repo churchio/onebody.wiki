@@ -8,7 +8,7 @@ Please see the "Readme":http://github.com/seven1m/onebody/blob/master/README.md 
 
 h2. Open Source and Free
 
-This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[GeneralPublicLicense]].
+This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[AGPL]].
 
 h2. Commercially Supported
 
