@@ -1,0 +1,1 @@
+OneBody is license under the terms of the GNU Affero General Public License, available "here":http://github.com/seven1m/onebody/blob/master/LICENSE.
