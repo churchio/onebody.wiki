@@ -2,7 +2,9 @@
 
 <a href="http://beonebody.com"><img src="http://timmorgan.org/images/onebody.png" alt="OneBody"/></a>
 
-*[[Download]]* | [[Upgrade]] | "Contribute":http://wiki.github.com/seven1m/onebody/howtocontribute | [[Features]] | "Bugs":http://github.com/seven1m/onebody/issues | [[BuiltWith]] | "FAQs":http://wiki.github.com/seven1m/onebody/frequentlyaskedquestions | "Blog":http://blog.beonebody.com | "Google Group":http://groups.google.com/group/onebodyapp
+"Contribute":http://wiki.github.com/seven1m/onebody/howtocontribute | [[Features]] | "Bugs":http://github.com/seven1m/onebody/issues | [[BuiltWith]] | "FAQs":http://wiki.github.com/seven1m/onebody/frequentlyaskedquestions | "Blog":http://blog.beonebody.com | "Google Group":http://groups.google.com/group/onebodyapp
+
+Please see the "Readme":http://github.com/seven1m/onebody/blob/master/README.md file for download and installation instructions
 
 h2. Open Source and Free
 
