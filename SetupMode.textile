@@ -1,1 +1,0 @@
-The "setup mode" plugin is no longer installed by default. If you still need it, you can install it yourself from "here":http://github.com/seven1m/onebody-setup.
