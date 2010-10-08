@@ -6,21 +6,6 @@ These are some notes for myself...
 #* Make commit message: "Release x.y.z"
 # Tag release: "x.y.z"
 # Push to GitHub.
-# Build deb package and upload to GitHub.
-# Add deb package to apt repo: @cd /var/www/apt.beonebody.org; sudo reprepro includedeb hardy /path/to/deb@
-# Upgrade VM and upload to download.beonebody.org.
 # Post message on "Blog":http://blog.beonebody.com
 # Post message on "Twitter account":http://twitter.com/onebody
 # Post message on "Google Group":http://groups.google.com/group/onebodyapp
-
-h2. VM Stuff
-
-pre. sudo -u onebody mkdir -p /var/lib/onebody/photos/{pictures,people,families,groups,recipes}
-sudo rm /var/log/onebody/production.log
-sudo dd if=/dev/zero of=/zerofile; sudo rm /zerofile
-exit
-# login
-rm .bash_history
-shutdown -h now
-VBoxManage modifyvdi /home/tim/.VirtualBox/VDI/onebody.vdi compact
-# export
