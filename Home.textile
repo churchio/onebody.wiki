@@ -6,6 +6,8 @@
 
 Please see the "Readme":http://github.com/seven1m/onebody/blob/master/README.md file for download and installation instructions
 
+For a demonstration of how to deploy using the instructions in the README, check out "this screencast":http://www.vimeo.com/17821986.
+
 h2. Open Source and Free
 
 This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[AGPL]].
