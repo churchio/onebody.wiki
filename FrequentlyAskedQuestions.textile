@@ -38,11 +38,9 @@ h2. Is it stable?
 
 Yes. "Cedar Ridge":http://cedarridgecc.com (our pilot church) has been using the software successfully since late 2006. Other churches around the world use OneBody on a daily basis.
 
-We recently released version 1.0 which represents the most stable and production-ready version of OneBody yet. Of course, we will continue to add new features, but stability is a primary goal going forward.
-
 h2. How hard is it to install?
 
-Easy! By far, the easiest way to install OneBody is to download our [[VirtualAppliance]] and fire it up in VMWare or VirtualBox. Once downloaded, you'll be up and running in only minutes.
+You'll need someone who is familiar with a Linux server to do the install. We've tried to streamline the process as much as possible, but OneBody is still fairly complicated software with a lot of requirements.
 
 h2. How do users sign up?
 
@@ -50,6 +48,6 @@ See [[HowLoginsWork]] for an explanation.
 
 h2. How do I add people to the database?
 
-To add individuals one-at-a-time, click the Directory tab, then click "Add Family." Once saved, you can add people to the family.
+To add individuals one-at-a-time, hover over the Profile tab, then click "Add Family." Once saved, you can add people to the family.
 
 To bulk import, click on "Import" from within the [[AdminScreen]], or use the [[UpdateAgent]].
