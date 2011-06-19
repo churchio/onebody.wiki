@@ -7,7 +7,6 @@ This not an exhaustive list -- just a place to link to a few pages.
 * [[MultiSite]]
 * [[OnlineDirectory]]
 * [[RakeTasks]]
-* [[Reporting]]
 * [[ServiceAPIKeys]]
 * [[SidebarGroups]]
 * [[SuperAdmin]]
