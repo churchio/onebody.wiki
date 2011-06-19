@@ -11,7 +11,5 @@ This not an exhaustive list -- just a place to link to a few pages.
 * [[ServiceAPIKeys]]
 * [[SidebarGroups]]
 * [[SuperAdmin]]
-* [[Themes]]
-* <strike>[[TwitterIntegration]]</strike>
 * [[UpdateAgent]]
 * [[WebBased]]
