@@ -13,6 +13,7 @@ Now edit @/etc/postfix/main.cf@ to include the following (just add below any exi
 home_mailbox = Maildir/
 smtp_discard_ehlo_keywords=pipelining,discard
 message_size_limit = 25600000
+local_recipient_maps =
 luser_relay = onebodymail</pre>
 
 (If that last line doesn't work, you may need to put onebodymail@yourdomain.com instead of just onebodymail -- I don't use this technique exactly, so I'm not sure which one will work.)
