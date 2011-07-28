@@ -25,3 +25,7 @@ You should see something like the following:
 Now, to update your user crontab (not /etc/crontab), issue the following command (*warning*: this will overwrite your entire user crontab):
 
 <pre class="console"><code>whenever -w</code></pre>
+
+h2. RVM
+
+If you're having trouble with cron and you're using RVM, read "this":http://groups.google.com/group/onebodyapp/msg/1ebc4855bce777af.
