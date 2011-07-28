@@ -1,7 +1,5 @@
 **OneBody is a social network and online directory for your church.**
 
-<a href="http://beonebody.com"><img src="http://seven1m.github.com/onebody/images/profile.350.png" alt="OneBody" style="border:3px solid #ccc;"/></a>
-
 [[Features]] | "Bugs":http://github.com/seven1m/onebody/issues | [[BuiltWith]] | "FAQs":http://wiki.github.com/seven1m/onebody/frequentlyaskedquestions | "Blog":http://blog.beonebody.com | "Google Group":http://groups.google.com/group/onebodyapp
 
 Please see the "Readme":http://github.com/seven1m/onebody/blob/master/README.md file for download and installation instructions
