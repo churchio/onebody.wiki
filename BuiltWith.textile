@@ -5,4 +5,4 @@
 * "Ruby":http://www.ruby-lang.org programming language
 * "Ruby on Rails":http://www.rubyonrails.com web application framework
 * "MySQL":http://www.mysql.org relational database management system
-* Many Ruby "gems":http://github.com/seven1m/onebody/blob/master/config/environment.rb#L21-L34 and Rails "plugins":http://github.com/seven1m/onebody/tree/master/vendor/plugins
+* Many Ruby "gems":http://github.com/seven1m/onebody/blob/master/Gemfile and Rails "plugins":http://github.com/seven1m/onebody/tree/master/vendor/plugins
