@@ -24,19 +24,7 @@ That's up to you. The software is free, but your community will still need to pa
 
 h2. Do you provide a hosted service?
 
-Yes. Your can sign up for an account at "beonebody.com":http://beonebody.com.
-
-h2. Who created OneBody?
-
-"Tim Morgan":http://timmorgan.org created the software originally for "Cedar Ridge Christian Church":http://cedarridgecc.com as an online directory. Since then other [[Contributors]] have helped out.
-
-h2. What happens if something breaks? Do you support your product?
-
-If by support, you mean do we log into your server and fix what's broke, then the answer is _No_. But, by all means, we do our best to provide timely updates and bug fixes and help for common problems.
-
-h2. Is it stable?
-
-Yes. "Cedar Ridge":http://cedarridgecc.com (our pilot church) has been using the software successfully since late 2006. Other churches around the world use OneBody on a daily basis.
+No.
 
 h2. How hard is it to install?
 
