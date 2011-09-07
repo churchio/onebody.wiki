@@ -2,4 +2,3 @@ OneBody is web-based software that connects community members, especially church
 
 * See "this wiki":http://github.com/seven1m/onebody/wikis for help setting up, getting involved, etc.
 * See the GitHub "source code repository":http://github.com/seven1m/onebody/tree/master to view the source.
-* See "the blog":http://onebodyapp.wordpress.com for the latest news.
