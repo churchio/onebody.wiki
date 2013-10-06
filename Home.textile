@@ -1,6 +1,6 @@
 **OneBody is a social network and online directory for your church.**
 
-[[Features]] | "Bugs":http://github.com/seven1m/onebody/issues | [[BuiltWith]] | "FAQs":http://wiki.github.com/seven1m/onebody/frequentlyaskedquestions | "Google Group":http://groups.google.com/group/onebodyapp
+[[Features]] | "Bugs":https://github.com/churchio/onebody/issues | [[BuiltWith]] | "FAQs":https://wiki.github.com/churchio/onebody/frequentlyaskedquestions | "Google Group":http://groups.google.com/group/churchio
 
 Please see the "Readme":http://github.com/seven1m/onebody/blob/master/README.md file for download and installation instructions
 
