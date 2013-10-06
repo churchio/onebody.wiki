@@ -2,7 +2,7 @@
 
 [[Features]] | "Bugs":https://github.com/churchio/onebody/issues | [[BuiltWith]] | "FAQs":https://wiki.github.com/churchio/onebody/frequentlyaskedquestions | "Google Group":http://groups.google.com/group/churchio
 
-Please see the "Readme":http://github.com/seven1m/onebody/blob/master/README.md file for download and installation instructions
+Please see the "Readme":http://github.com/churchio/onebody/blob/master/README.md file for download and installation instructions
 
 For a demonstration of how to deploy using the instructions in the README, check out "this screencast":http://www.vimeo.com/17821986.
 
@@ -10,5 +10,5 @@ This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under th
 
 h2. Where to Get Help
 
-* Check out the wiki "page index":http://github.com/seven1m/onebody/wiki/_pages
+* Check out the wiki "page index":http://github.com/churchio/onebody/wiki/_pages
 * Read the "Readme":http://github.com/seven1m/onebody/blob/master/README.md
