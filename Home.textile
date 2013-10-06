@@ -4,8 +4,6 @@
 
 Please see the "Readme":http://github.com/churchio/onebody/blob/master/README.md file for download and installation instructions
 
-For a demonstration of how to deploy using the instructions in the README, check out "this screencast":http://www.vimeo.com/17821986.
-
 This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[AGPL]].
 
 h2. Where to Get Help
