@@ -2,7 +2,6 @@ This not an exhaustive list -- just a place to link to a few pages.
 
 * [[AdminScreen]]
 * [[API]]
-* [[FeedImport]]
 * [[MobileInterface]]
 * [[MultiSite]]
 * [[OnlineDirectory]]
@@ -11,4 +10,3 @@ This not an exhaustive list -- just a place to link to a few pages.
 * [[SidebarGroups]]
 * [[SuperAdmin]]
 * [[UpdateAgent]]
-* [[WebBased]]
