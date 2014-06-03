@@ -9,4 +9,4 @@
 
 TODO:
 
-9. Install Apache + Passenger and point to the app folder.
+9. Install Apache + Passenger and point to `/var/www/onebody/public`.
