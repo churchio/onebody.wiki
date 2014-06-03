@@ -1,4 +1,4 @@
-1. Install Ruby 2.1.1 or higher (we recommend you use [RVM](https://rvm.io/)).
+1. Install Ruby 2.1.1 or higher.
 2. Install MySQL.
 3. `cd /var/www && git clone git://github.com/churchio/onebody.git && cd onebody`
 4. `mysql -u root -e "create database onebody; grant all on onebody.* to onebody@localhost identified by 'onebody';"`
