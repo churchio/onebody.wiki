@@ -1,44 +1,59 @@
-*This was taken from an email conversation with a user -- please adjust as you see fit.*
+This page contains instructions for how to set up a Linux server with Postfix mail server software. By the end, you will have a single catch-all address for OneBody to use.
 
-Here's the simplest way I know of to do a catch-all address with OneBody:
+First, go to your domain registrar/DNS provider and add MX records for your domain name pointing to your server.
 
-<pre class="console"><code>sudo aptitude install postfix courier-pop
-sudo adduser onebodymail</code></pre>
+Then, install Postfix on your server:
+
+```
+sudo aptitude install postfix courier-pop
+sudo adduser onebodymail
+```
 
 (set the password to something you will remember)
 
-Now edit @/etc/postfix/main.cf@ to include the following (just add below any existing config, adjusting for your own domain):
+Now edit `/etc/postfix/main.cf` to include the following (just add below any existing config, adjusting for your own domain):
 
-<pre><code>mydestination = yourdomain.com, localhost.localdomain, localhost
+```
+mydestination = yourdomain.com, localhost.localdomain, localhost
 home_mailbox = Maildir/
 smtp_discard_ehlo_keywords=pipelining,discard
 message_size_limit = 25600000
 local_recipient_maps =
-luser_relay = onebodymail</pre>
+luser_relay = onebodymail
+```
 
-(If that last line doesn't work, you may need to put onebodymail@yourdomain.com instead of just onebodymail -- I don't use this technique exactly, so I'm not sure which one will work.)
+Make sure you change `yourdomain.com` to your actual domain name.
 
-The smtp_discard thing helped me fix an issue a long time ago and so I always put it in there now. The size limit is to give messages a limit of about 25MB. Increase or decrease to fit your own need.
+If that last line doesn't work, you may need to put `onebodymail@yourdomain.com` instead of just onebodymail.
 
-Now,
-<pre class="console"><code>sudo postfix reload</code></pre>
+The size limit is to give messages a limit of about 25MB. Increase or decrease to fit your own need.
 
-Now, send a message to test@yourdomain.com.
+Then:
 
-<pre class="console"><code>su -l onebodymail
+```
+sudo postfix reload
+```
+
+Now, send a message to test@yourdomain.com. Now, let's check to see if the email arrived...
+
+```
+su -l onebodymail
 (type the password you set before)
 cd
-ls Maildir/new</code></pre>
+ls Maildir/new
+```
 
 Check that something is there. A new file should appear in this directory every time you send a test message. If not, then something isn't configured right. Don't go past this step until you can verify emails are appearing in that directory.
 
 Test that OneBody can authenticate with pop to your mailbox:
 
-<pre class="console"><code>exit
+```
+exit
 (get back to your normal login)
 cd /path/to/onebody
-script/inbox -e production localhost onebodymail password
-(replace the password with the one you chose earlier)</code></pre>
+vim config/email.yml (set the username and password in the "pop" section appropriately)
+script/inbox -e production
+```
 
 This script should produce no output. If the test email was to a valid OneBody address and from a recognizable email (from a user within OneBody), then you should either get a reply or the message should send on. The easiest way to test is to:
 
@@ -53,8 +68,8 @@ If that works, you should:
 
 If all that worked, then there's only one more thing to do...
 
-Edit your onebody config/email.yml file to include the username and password of the mail user ("onebodymail" and the password you chose earlier), and then run:
-
-<pre class="console"><code>whenever -w</code></pre>
+```
+whenever -w
+```
 
 This will set your user's crontab so that it runs script/inbox once a minute.
