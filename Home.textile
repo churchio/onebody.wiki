@@ -1,13 +1,12 @@
 **OneBody is a social network and online directory for your church.**
 
-* [[Features]]
-* [[BuiltWith]]
-* "Bugs":https://github.com/churchio/onebody/issues
-* "FAQs":https://wiki.github.com/churchio/onebody/frequentlyaskedquestions
+## Setup Instructions
 
-Please see the "Readme":http://github.com/churchio/onebody/blob/master/README.md file for download and installation instructions
+Please see the "Readme":http://github.com/churchio/onebody/blob/master/README.md file for download and installation instructions.
 
-This project is completely [[OpenSource]] and [[FreeSoftware]] licensed under the [[AGPL]].
+* [[PostfixEmailSetup]]
+* [[MailgunEmailSetup]]
+
 
 h2. Where to Get Help
 
