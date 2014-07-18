@@ -57,14 +57,14 @@ script/inbox -e production
 
 This script should produce no output. If the test email was to a valid OneBody address and from a recognizable email (from a user within OneBody), then you should either get a reply or the message should send on. The easiest way to test is to:
 
-# Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
-# Create a test group with one person in it (you), and give it an email address.
-# Send a test message to that email address.
-# Run script/inbox to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
+1. Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
+2. Create a test group with one person in it (you), and give it an email address.
+3. Send a test message to that email address.
+4. Run script/inbox to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
 
 If that works, you should:
-# See the message when you view the group via the web.
-# Get the email sent back to you as a member of the group.
+1. See the message when you view the group via the web.
+2. Get the email sent back to you as a member of the group.
 
 If all that worked, then there's only one more thing to do...
 
