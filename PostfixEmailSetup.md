@@ -50,7 +50,7 @@ Test that OneBody can authenticate with pop to your mailbox:
 ```
 exit
 (get back to your normal login)
-cd /path/to/onebody
+cd /var/www/onebody
 vim config/email.yml (set the username and password in the "pop" section appropriately)
 script/inbox -e production
 ```
@@ -60,7 +60,7 @@ This script should produce no output. If the test email was to a valid OneBody a
 1. Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
 2. Create a test group with one person in it (you), and give it an email address.
 3. Send a test message to that email address.
-4. Run script/inbox to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
+4. Run `script/inbox -e production` to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
 
 If that works, you should:
 
