@@ -63,6 +63,7 @@ This script should produce no output. If the test email was to a valid OneBody a
 4. Run script/inbox to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
 
 If that works, you should:
+
 1. See the message when you view the group via the web.
 2. Get the email sent back to you as a member of the group.
 
