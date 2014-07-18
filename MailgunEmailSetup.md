@@ -1,4 +1,4 @@
-Following are instructions for setting up a Mailgun account for incoming and outgoing email with OneBody.
+Following are instructions for setting up a [Mailgun](http://www.mailgun.com) account for incoming and outgoing email with OneBody. Mailgun offers a free tier for up to 10,000 email messages per month.
 
 *For the instructions below, we're going to assume your OneBody domain is members.mychurch.com. Just replace that with your own domain everywhere below.*
 
