@@ -1,4 +1,4 @@
-1. Create a new Droplet with at least 1 GB memory, using the "Dokku" one-click application installer. Take note of the IP address of your new host, and then:
+First, create a new Droplet with at least 1 GB memory, using the "Dokku" one-click application installer. Take note of the IP address of your new host, and then:
 
 ```
 ssh root@IP_ADDRESS_OF_YOUR_HOST
