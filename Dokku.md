@@ -15,4 +15,5 @@ cd onebody
 git remote add deploy dokku@localhost:onebody
 git push deploy master
 dokku run onebody rake db:migrate
+dokku config:set onebody SERVE_ASSETS=true
 ```
