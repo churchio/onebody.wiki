@@ -2,6 +2,7 @@ First, create a new Droplet with at least 1 GB memory, using the "Dokku" one-cli
 
 ```
 ssh root@IP_ADDRESS_OF_YOUR_HOST
+echo members.mychurch.org > /home/dokku/VHOST (change the domain name for your own)
 docker pull base
 ssh-keygen (enter defaults)
 cat ~/.ssh/id_rsa.pub | sshcommand acl-add dokku root
