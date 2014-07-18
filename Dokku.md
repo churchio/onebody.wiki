@@ -1,0 +1,18 @@
+1. Create a new Droplet with at least 1 GB memory, using the "Dokku" one-click application installer. Take note of the IP address of your new host, and then:
+
+```
+ssh root@IP_ADDRESS_OF_YOUR_HOST
+docker pull base
+ssh-keygen (enter defaults)
+cat ~/.ssh/id_rsa.pub | sshcommand acl-add dokku root
+cd /var/lib/dokku/plugins
+git clone https://github.com/Kloadut/dokku-md-plugin mariadb
+dokku plugins-install
+dokku mariadb:create onebody
+cd
+git clone git://github.com/churchio/onebody.git
+cd onebody
+git remote add deploy dokku@localhost:onebody
+git push deploy master
+dokku run onebody rake db:migrate
+```
