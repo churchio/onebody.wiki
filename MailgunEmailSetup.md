@@ -1,0 +1,23 @@
+Following are instructions for setting up a Mailgun account for incoming and outgoing email with OneBody.
+
+*For the instructions below, we're going to assume your OneBody domain is members.mychurch.com. Just replace that with your own domain everywhere below.*
+
+In the Mailgun web interface:
+
+1. Create a domain. Make sure it matches exactly the domain you use for your OneBody website, e.g. if your OneBody site is members.mychurch.com, then your Mailgun email domain should also be members.mychurch.com. If you want to live dangerously, you can set it differently, but you'll need to [set your OneBody email_host](https://github.com/churchio/onebody/commit/6f531e1cd1301d1f26cab281de5402b71a97382f) to match.
+2. Create a priority 0 "catchall" route in Mailgun that forwards to `http://members.mychurch.com/emails.mime`. The final route should look like this:
+    0 	catch_all() 	forward("http://members.mychurch.com/emails.mime")
+3. Under the "Domain information" section, take note of your SMTP Login and Password information.
+
+Finally, on your OneBody server:
+
+1. Edit your `config/email.yml` file to look like this (replace `YOUR_SMTP_USERNAME` and `YOUR_SMTP_PASSWORD` below with the details you got in step 3 above; also remember to change the "members.mychurch.com" to your own domain name):
+    development:
+    test:
+    production:
+      smtp:
+        address: "smtp.mailgun.org"
+        domain: "members.mychurch.com"
+        port: 587
+        user_name: "YOUR_SMTP_USERNAME"
+        password: "YOUR_SMTP_PASSWORD"
