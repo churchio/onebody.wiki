@@ -8,12 +8,12 @@ cat ~/.ssh/id_rsa.pub | sshcommand acl-add dokku root
 cd /var/lib/dokku/plugins
 git clone https://github.com/Kloadut/dokku-md-plugin mariadb
 dokku plugins-install
-dokku mariadb:create onebody
 cd
 git clone git://github.com/churchio/onebody.git
 cd onebody
 git remote add deploy dokku@localhost:onebody
 git push deploy master
+dokku mariadb:create onebody
 dokku run onebody rake db:migrate
 dokku config:set onebody SERVE_ASSETS=true
 ```
