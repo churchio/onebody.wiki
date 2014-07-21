@@ -12,9 +12,9 @@ dokku plugins-install
 cd
 git clone git://github.com/churchio/onebody.git
 cd onebody
-dokku mariadb:create onebody
 git remote add deploy dokku@localhost:onebody
 git push deploy master (if you get an error saying "gzip: stdin: unexpected end of file", then run this command again)
+dokku mariadb:create onebody
 dokku run onebody rake db:migrate
 dokku config:set onebody SECRET_TOKEN=change-me-or-you-will-suffer SERVE_ASSETS=true
 ```
