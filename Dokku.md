@@ -12,9 +12,9 @@ git clone git://github.com/churchio/onebody.git
 cd onebody
 git remote add deploy dokku@localhost:members.mychurch.org
 git push deploy master
-dokku mariadb:create onebody
-dokku run onebody rake db:migrate
-dokku config:set onebody SECRET_TOKEN=change-me-or-you-will-suffer SERVE_ASSETS=true
+dokku mariadb:create members.mychurch.org
+dokku run members.mychurch.org rake db:migrate
+dokku config:set members.mychurch.org SECRET_TOKEN=change-me-or-you-will-suffer SERVE_ASSETS=true
 ```
 
 **Be sure to change the part that says `change-me-or-you-will-suffer`!**
