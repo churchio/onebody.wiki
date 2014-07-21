@@ -2,8 +2,7 @@ First, create a new Droplet with at least 1 GB memory, using the "Dokku" one-cli
 
 ```
 ssh root@IP_ADDRESS_OF_YOUR_HOST
-docker pull base
-ssh-keygen (enter defaults)
+ssh-keygen
 cat ~/.ssh/id_rsa.pub | sshcommand acl-add dokku root
 cd /var/lib/dokku/plugins
 git clone https://github.com/Kloadut/dokku-md-plugin mariadb
@@ -11,8 +10,8 @@ dokku plugins-install
 cd
 git clone git://github.com/churchio/onebody.git
 cd onebody
-git remote add deploy dokku@localhost:onebody
-git push deploy master (if you get an error saying "gzip: stdin: unexpected end of file", then run this command again)
+git remote add deploy dokku@localhost:members.mychurch.org
+git push deploy master
 dokku mariadb:create onebody
 dokku run onebody rake db:migrate
 dokku config:set onebody SECRET_TOKEN=change-me-or-you-will-suffer SERVE_ASSETS=true
