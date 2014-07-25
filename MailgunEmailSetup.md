@@ -25,3 +25,14 @@ Finally, on your OneBody server:
             port: 587
             user_name: "YOUR_SMTP_USERNAME"
             password: "YOUR_SMTP_PASSWORD"
+
+2. Restart your server.
+
+    For Apache and Passenger, run `touch tmp/restart.txt`.
+
+    For Docker:
+
+        docker build -t onebody .
+        docker stop server
+        docker rm server
+        docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
