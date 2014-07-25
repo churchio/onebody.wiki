@@ -1,6 +1,8 @@
 I've (Tim) had a few people ask about offering commercial hosted SaaS solutions for OneBody, and to that I say, YES a million times YES!!!
 
-So, I just ask that you follow these rules:
+I am super excited that churches without a strong technical person could sign up for your service, click a few buttons, and get their own OneBody site in a few minutes. That makes me happy!
+
+So, yes do it! I just ask that you follow these rules:
 
 1. **Honor the license.** AGPL in a nutshell means you must open-source any changes you make. Configuration files don't matter, but any code changes should land on your GitHub account, and preferablly make their way back to [churchio/onebody](https://github.com/churchio/onebody) as a Pull Request.
 
