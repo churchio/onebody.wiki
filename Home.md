@@ -2,7 +2,7 @@
 
 ## Setup Instructions
 
-Please see the [[Installation]] page.
+**Please see the [[Installation]] page.**
 
 Also, there are some instructions for **setting up email** (pick one):
 
