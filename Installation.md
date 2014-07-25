@@ -58,7 +58,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 4. `cd /var/www`, then type `git clone git://github.com/churchio/onebody.git && cd onebody`. This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
-    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.0.0.beta2` (that is the latest version as of the last time Tim remembered to update this readme, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
+    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.0.0` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
 
 5. Make sure Apache will be able to write tmp files and logs and such: `mkdir -p tmp/pids log` and `chmod -R 777 tmp log`.
 
@@ -110,7 +110,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 15. Now enable the xsendfile Apache module: `[sudo] a2enmod xsendfile` and restart Apache: `[sudo] service apache2 restart`.
 
-    Now, if you did all that right, you probably have OneBody running on your host. You will want to map a domain to your host with DNS, but to test it out, type `http://YOUR_IP_HERE` into a browser. If nothing comes up, you'll need to troubleshoot a few things (not in the scope of this readme), such as firewall (iptables), is that the right _public_ IP address, etc. God be with you!
+    Now, if you did all that right, you probably have OneBody running on your host. You will want to map a domain to your host with DNS, but to test it out, type `http://YOUR_IP_HERE` into a browser. If nothing comes up, you'll need to troubleshoot a few things (not in the scope of this document), such as firewall (iptables), is that the right _public_ IP address, etc. God be with you!
 
     Oh, and a few more things:
 
