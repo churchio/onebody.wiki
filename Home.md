@@ -6,8 +6,8 @@ Please see the [[Installation]] page.
 
 Also, there are some instructions for **setting up email** (pick one):
 
-* [[PostfixEmailSetup]]
-* [[MailgunEmailSetup]]
+* [[MailgunEmailSetup]] (easiest method using commercial service -- some fees may be incurred)
+* [[PostfixEmailSetup]] (more difficult, but also more flexible and no extra cost)
 
 
 ## Where to Get Help
