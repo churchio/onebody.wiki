@@ -1,3 +1,9 @@
+Choose your path:
+
+* [Install with Docker](#install-with-docker)
+* [Install Manually](#install-manually)
+* [Deploy with Capistrano](#deploy-with-capistrano)
+
 ## Install with Docker
 
 Operating System: Linux (Ubuntu recommended)
@@ -30,7 +36,7 @@ Operating System: Linux (Ubuntu recommended)
 4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions.
 
 
-## The Manual Way
+## Install Manually
 
 Operating System: Linux (Debian/Ubuntu recommended)
 
@@ -124,7 +130,7 @@ Whew! We know that was a lot. If you made it this far, and OneBody is running, t
 What's next? Complete the form on the initial Setup screen, then head over to the Settings page in the Admin dashboard, and start customizing!
 
 
-## Deployment with Capistrano
+## Deploy with Capistrano
 
 If you're familiar with Capistrano deployments, you can probably make use of the existing `config/deploy.rb` along with your own `config/deploy/production.rb` that includes your server name and custom config.
 
