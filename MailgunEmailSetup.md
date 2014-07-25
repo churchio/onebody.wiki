@@ -36,3 +36,11 @@ Finally, on your OneBody server:
         docker stop server
         docker rm server
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
+
+3. Send email both ways (from an outside address to a OneBody Group address, and and outgoing message from the website) to test that everything is working.
+
+## Troubleshooting
+
+* Use the Mailgun "Logs" tab to see if there are any error messages.
+* Ensure your `config/email.yml` file is formatted properly. Indentation should use two spaces (no tabs).
+* Make sure to restart your server for the changes to take effect.
