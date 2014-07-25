@@ -1,5 +1,7 @@
 **OneBody is a social network and online directory for your church.**
 
+http://church.io
+
 ## Setup Instructions
 
 **Please see the [[Installation]] page.**
