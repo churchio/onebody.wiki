@@ -4,6 +4,8 @@ Choose your path:
 * [Install Manually](#install-manually)
 * [Deploy with Capistrano](#deploy-with-capistrano)
 
+If you have any trouble, [jump in IRC](https://webchat.freenode.net/?channels=#church.io) and ask for help!
+
 ## Install with Docker
 
 Operating System: Linux (Ubuntu recommended)
