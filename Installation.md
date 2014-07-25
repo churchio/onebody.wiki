@@ -39,6 +39,37 @@ Operating System: Linux (Ubuntu recommended)
 
 4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions.
 
+   For Mailgun, first create the `config/email.yml` file as directed, then run the following to rebuild your server:
+
+        docker build -t onebody .
+        docker stop server
+        docker rm server
+        docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
+
+### Backing Up
+
+All the data is stored in `/var/data/onebody`. Backing up that folder should be sufficient, though a real database dump to SQL would be a bit safer. For that:
+
+```
+docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
+> mysqldump -h DB_PORT_3306_TCP_ADDR -u DB_ENV_USER -p DB_ENV_PASS onebody > /data/onebody.sql
+> exit
+```
+
+### Upgrading OneBody
+
+```
+cd onebody
+git pull
+docker build -t onebody .
+docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
+docker stop server
+docker rm server
+docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
+docker stop worker
+docker rm worker
+docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+```
 
 ## Install Manually
 
