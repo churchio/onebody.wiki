@@ -8,6 +8,6 @@ So, yes do it! I just ask that you follow these rules:
 
 2. Do **NOT** use the "Church.IO" name in your promotion. You are welcome to use the name "OneBody" however you like, but you are **not** to use "Church.IO" to sell the product, as it is a trademark of our federation of developers, and I don't want it to be confused with your company.
 
-3. You must provide your own support. If you don't have an experience Rails developer on staff and a support person who can field questions from churches, don't bother. And certainly do not send **any** support inquires to me directly.
+3. You must provide your own support. If you don't have an experienced Rails developer on staff and a support person who can field questions from churches, don't bother. And certainly do not send **any** support inquires to me directly.
 
 4. If a support question results in a found bug, please fix the bug and submit a Pull Request. If you absolutely don't know where to start, then chat me and ask for some advice, but not before you do some digging yourself.
