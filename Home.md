@@ -2,7 +2,7 @@
 
 ## Setup Instructions
 
-Please see the [README](https://github.com/churchio/onebody/blob/master/README.md) file for download and installation instructions.
+Please see the [[Installation]] page.
 
 Also, there are some instructions for **setting up email** (pick one):
 
