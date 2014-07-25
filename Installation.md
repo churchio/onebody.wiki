@@ -10,6 +10,8 @@ Operating System: Linux (Ubuntu recommended)
 
 **This technique is experimental** (Actually, Docker is stable production quality software, however my (Tim's) understanding of it isn't quite), so your mileage may vary.
 
+**There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).**
+
 1. Get a dedicated server or Virtual Private Server (VPS) running Ubuntu Linux and install Docker on it. The absolute easiest and quickest is to sign up at [DigitalOcean](https://www.digitalocean.com/?refcode=10392bfe8401) (link contains Tim's referral code) and use their one-click Docker install option.
 
 2. `ssh root@IP_OF_YOUR_HOST`, then type this:
