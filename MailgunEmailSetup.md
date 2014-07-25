@@ -37,7 +37,7 @@ Finally, on your OneBody server:
         docker rm server
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
 
-3. Send email both ways (from an outside address to a OneBody Group address, and and outgoing message from the website) to test that everything is working.
+3. Send email both ways (an incoming message from an outside address to a OneBody Group address; and an outgoing message from the website) to test that everything is working.
 
 ## Troubleshooting
 
