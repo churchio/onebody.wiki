@@ -41,6 +41,20 @@ Operating System: Linux (Ubuntu recommended)
 
 4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions.
 
+### Restart Issues
+
+For some reason, Docker isn't restarting the containers on boot of the host machine :-(
+
+To start them back up:
+
+```
+docker start onebody-data
+docker start server
+docker start worker
+```
+
+Hopefully this will be fixed soon...
+
 ### Backing Up
 
 All the data is stored in `/var/data/onebody`. Backing up that folder should be sufficient, though a real database dump to SQL would be a bit safer. For that:
