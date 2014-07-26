@@ -43,7 +43,7 @@ Operating System: Linux (Ubuntu recommended)
 
 ### Restart Issues
 
-For some reason, Docker isn't restarting the containers on boot of the host machine :-(
+Docker 1.1.1 isn't restarting the containers on boot of the host machine due to a bug :-(
 
 To start them back up:
 
@@ -53,7 +53,7 @@ docker start server
 docker start worker
 ```
 
-Hopefully this will be fixed soon...
+This should be fixed once Digital Ocean upgrades to Docker 1.1.2.
 
 ### Backing Up
 
