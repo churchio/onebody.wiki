@@ -14,7 +14,7 @@ In the Mailgun web interface:
 
 Finally, on your OneBody server:
 
-1. Edit your `config/email.yml` file to look like this (replace `YOUR_SMTP_USERNAME` and `YOUR_SMTP_PASSWORD` below with the details you got in step 3 above; also remember to change the "members.mychurch.com" to your own domain name):
+1. Edit your `onebody/config/email.yml` file to look like this (replace `YOUR_SMTP_USERNAME` and `YOUR_SMTP_PASSWORD` below with the details you got in step 3 above; also remember to change the "members.mychurch.com" to your own domain name):
 
         development:
         test:
