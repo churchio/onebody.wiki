@@ -61,7 +61,7 @@ All the data is stored in `/var/data/onebody`. Backing up that folder should be 
 
 ```
 docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
-> mysqldump -h DB_PORT_3306_TCP_ADDR -u DB_ENV_USER -p DB_ENV_PASS onebody > /data/onebody.sql
+> mysqldump -h "$DB_PORT_3306_TCP_ADDR" -u "$DB_ENV_USER" -p "$DB_ENV_PASS" onebody > /data/onebody.sql
 > exit
 ```
 
