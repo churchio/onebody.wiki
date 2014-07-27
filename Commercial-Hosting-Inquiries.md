@@ -18,7 +18,7 @@ So, yes do it! I just ask that you follow these rules:
 
 I intend to create a page on http://church.io pointing people to hosting options. If your hosting option isn't crappy, then I'll link to it.
 
-If there are more than one commercial option, I will do my best not to choose favorites, but cannot make any guarantees.
+If there are more than one commercial option, I will do my best not to choose favorites.
 
 ## Is OneBody Multi-Tenant?
 
