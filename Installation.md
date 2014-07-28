@@ -70,7 +70,8 @@ docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data on
 
 ```
 cd onebody
-git pull
+git fetch origin
+git checkout NEW_VERSION_NUMBER
 docker build -t onebody .
 docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
 docker stop server
