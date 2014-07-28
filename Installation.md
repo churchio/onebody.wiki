@@ -22,6 +22,7 @@ Operating System: Linux (Ubuntu recommended)
 
         apt-get install -y ruby
         git clone git://github.com/churchio/onebody.git && cd onebody
+        git checkout 3.0.0
         script/docker/bootstrap
 
     The bootstrap command does roughly the following (in case you want/need to run the commands yourself):
