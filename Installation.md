@@ -68,6 +68,7 @@ docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data on
 
 ### Upgrading OneBody
 
+Replace `NEW_VERSION_NUMBER` below with the latest version number from the [Releases page](https://github.com/churchio/onebody/releases).
 ```
 cd onebody
 git fetch origin
