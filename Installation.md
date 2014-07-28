@@ -69,10 +69,18 @@ docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data on
 ### Upgrading OneBody
 
 Replace `NEW_VERSION_NUMBER` below with the latest version number from the [Releases page](https://github.com/churchio/onebody/releases).
+
 ```
 cd onebody
 git fetch origin
 git checkout NEW_VERSION_NUMBER
+```
+
+If upgrading from version 3.0.0 to 3.1.0, you'll need to add `secret_key_base` to your `secrets.yml` file. See `secrets.yml.example`.
+
+Then:
+
+```
 docker build -t onebody .
 docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
 docker stop server
