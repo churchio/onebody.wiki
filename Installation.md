@@ -127,7 +127,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     If you used something other than "onebody" for your MySQL password, then change it appropriately in this file using vim or nano or another text editor.
 
-8. `bundle install`
+8. `bundle install --deployment`
 
     Do not continue if you get an error saying something could not be downloaded/compiled/installed. There may be other development packages that need to be installed here, like "libxml", so read the errors carefully, install the needed stuff, then come back and run this command again.
 
