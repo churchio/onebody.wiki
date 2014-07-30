@@ -17,6 +17,7 @@ With that caveat, here goes.
 * Pastoral Care
 * Onboarding/Membership
 * Feeding the Hungry (Community meals)
+* Prayer Event Sign-up (pick a slot for continuous prayer)
 
 * Book a meeting with someone in the church staff.
 * Group Emails (self/group/administrator in origin)
