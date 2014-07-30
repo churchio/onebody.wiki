@@ -22,6 +22,7 @@ With that caveat, here goes.
 
 To be added to master listing (or binned)
 * Record Service Statistics (eg. for CCLI tracking)
+* Add the Apocrypha
 
 **From the HackerNews post:**
 * Highlight Service Times
