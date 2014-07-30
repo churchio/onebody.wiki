@@ -29,7 +29,7 @@ To be added to master listing (or binned)
 * Statistics Gathering (monitor which events people go to, to see which ones lead to the most conversions, then optimise these)
 
 
-## What are our people saying?
+### What are our people saying?
 We've been getting a ton of feedback since @seven1m talked on Hackernews.
 This part of the page documents things we've picked up along the way.
 
