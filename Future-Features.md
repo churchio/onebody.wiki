@@ -20,7 +20,7 @@ With that caveat, here goes.
 * Handle authentication through facebook/twitter (OAuth)
 * Room Bookings (maybe)
 
-To be incorporated into the above list:
+To be added to master listing (or binned)
 * Record Service Statistics (eg. for CCLI tracking)
 
 **From the HackerNews post:**
@@ -29,13 +29,11 @@ To be incorporated into the above list:
 * Statistics Gathering (monitor which events people go to, to see which ones lead to the most conversions, then optimise these)
 
 
-
 ## What are our people saying?
 We've been getting a ton of feedback since @seven1m talked on Hackernews.
 This part of the page documents things we've picked up along the way.
 
 * "[We were looking for] mostly a way for groups inside the church to coordinate with each other instead of email] and also a shared directory"
-
 
 ## Things We Won't Do
 
