@@ -14,7 +14,7 @@ Operating System: Linux (Ubuntu recommended)
 
 **There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).**
 
-1. Get a dedicated server or Virtual Private Server (VPS) running Ubuntu Linux and install Docker on it. Make sure it has at least **1 GB of RAM** (I haven't seen 512 MB option work yet, though it may be possible).
+1. Get a dedicated server or Virtual Private Server (VPS) running 64-bit Ubuntu Linux and install Docker on it. Make sure it has at least **1 GB of RAM** (I haven't seen 512 MB option work yet, though it may be possible).
 
     The absolute easiest and quickest is to sign up at [DigitalOcean](https://www.digitalocean.com/?refcode=10392bfe8401) (FYI that link contains Tim's referral code) and use their one-click Docker install option.
 
