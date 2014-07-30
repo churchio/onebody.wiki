@@ -18,7 +18,6 @@ With that caveat, here goes.
 * Onboarding/Membership
 * Feeding the Hungry (Community meals)
 * Prayer Event Sign-up (pick a slot for continuous prayer)
-
 * Book a meeting with someone in the church staff.
 * Group Emails (self/group/administrator in origin)
 * Manage Post Sunday Content and Engagement
