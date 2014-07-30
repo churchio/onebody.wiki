@@ -17,7 +17,7 @@ With that caveat, here goes.
 * Book a meeting with someone in the church staff.
 * Manage Post Sunday Content and Engagement
 * Bulk Communications to specific groups (and a record of those communications) (need to clarify)
-* Handle authentication through facebook/twitter (Oauth 1.0)
+* Handle authentication through facebook/twitter (OAuth)
 * Room Bookings (maybe)
 
 To be incorporated into the above list:
