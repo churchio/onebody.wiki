@@ -139,9 +139,11 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Watch the output! Don't move on if you see an error on the screen.
 
-11. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation), then:
+11. `rake assets:precompile` to prepare all the CSS and JavaScript files.
 
-12. `[sudo] gem install passenger` then `[sudo] passenger-install-apache2-module`.
+12. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation), then:
+
+    `[sudo] gem install passenger` then `[sudo] passenger-install-apache2-module`.
 
     Read the screens! If there are other dependencies you need, the Passenger install will tell you here. Don't move on until you see this process complete successfully.
 
