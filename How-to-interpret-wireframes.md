@@ -10,10 +10,11 @@ If you've landed at this page, you've probably got questions like:
 6. What are they not designed for?
 
 ***
-### So, what's a wireframe then?
-A: A wireframe is a representation of how a page or series of pages might look in OneBody, when they are finished. Its like a quick sketch on the back of a serviette, and is designed to convey *just* enough information to get your message across.
+### 1. So, what's a wireframe then?
+A wireframe is a representation of how a page or series of pages might look in OneBody, when they are finished. Its like a quick sketch on the back of a serviette, and is designed to convey *just* enough information to get your message across.
 
-2. 
+### 2. How do I read them?
 
 ### What are they not designed for?
-A: To be a [fait accompli](http://en.wiktionary.org/wiki/fait_accompli). Their main point is to create dialog and facilitate iteration in a consultative way.
+* To be a [fait accompli](http://en.wiktionary.org/wiki/fait_accompli). Their main point is to create dialog and facilitate iteration in a consultative way.
+* To be *overloaded* with detail.
