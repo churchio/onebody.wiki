@@ -1,3 +1,5 @@
+**This page may be deprecated.  See [[Installation]]**
+
 1. Install Ruby 2.1.1 or higher.
 2. Install MySQL.
 3. `cd /var/www && git clone git://github.com/churchio/onebody.git && cd onebody`
@@ -10,3 +12,13 @@
 TODO:
 
 9. Install Apache + Passenger and point to `/var/www/onebody/public`.
+
+RELATED PAGES:
+
+[[CrontabSetup]]
+
+[[EmailSetup]]
+
+[[MailgunEmailSetup]]
+
+[[PostfixEmailSetup]]
