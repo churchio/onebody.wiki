@@ -29,3 +29,5 @@ Now, to update your user crontab (not /etc/crontab), issue the following command
 h2. RVM
 
 If you're having trouble with cron and you're using RVM, read "this":http://groups.google.com/group/onebodyapp/msg/1ebc4855bce777af.
+
+TODO: http://groups.google.com/group/onebodyapp/msg/1ebc4855bce777af is a dead link.
