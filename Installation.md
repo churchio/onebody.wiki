@@ -139,7 +139,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Watch the output! Don't move on if you see an error on the screen.
 
-11. `rake assets:precompile` to prepare all the CSS and JavaScript files.
+11. `RAILS_ENV=production rake assets:precompile` to prepare all the CSS and JavaScript files.
 
 12. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation), then:
 
