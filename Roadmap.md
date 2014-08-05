@@ -1,12 +1,13 @@
-This page is intended to  
+This page is intended to outline a map for future features of OneBody.
 
 It is really a scratch page to support dialog about what might be useful to develop in the future, and it does not represent a commitment by anybody to do anything to OneBody, at any time, at all :)
+
 With that caveat, here goes.
 
 ***
-1. Kids Check-in
-2. Custom Fields
-3. Reporting
+1. Kids Check-in - We're [developing](https://github.com/churchio/onebody/tree/checkin-kiosk). 
+2. Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
+3. Reporting - [Issue Created.](https://github.com/churchio/onebody/issues/187)
 4. Calendaring (possibly integrate with Google Calendar)
 5. Rostering (eg Kids Church)
 6. Giving electronically
