@@ -49,7 +49,7 @@ b) an administrator, who reconciles the online payment
 6. Payment Processor Recieves Request - Approves or Declines
 7. Payment Processor sends result back to OneBody
 
-### Administrator reconciles the Online Payment
+#### Administrator reconciles the Online Payment
 
 This process reconciles payments recieved from the payment processor to OneBody, and optionally, to the church bank account. Process normally occurs on the next business day, as most payment provider cutoffs are late in the evening (10/11pm)
 
