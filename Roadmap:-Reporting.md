@@ -1,6 +1,4 @@
-# Reporting
-
-Reporting is something we've been dialoguing about, and this page is the result of those discussions. Comments, questions and ideas are most welcome.
+Reporting is something we've been dialoguing about, and this page is a place to have those discussions. Comments, questions and ideas are most welcome.
 
 ***
 ## User Personas
