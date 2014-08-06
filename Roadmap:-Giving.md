@@ -1,14 +1,16 @@
-Different churches have different approaches and emphases on giving.
+We're dialoguing about the best way to incorporate giving functionality into OneBody, and this page records those discussions. Comments, ideas and contributions welcome.
 
 ***
 ## Basic Requirements
 * OneBody's host needs to support SSL to accept online payments.
 * The solution needs to support mobile devices
 
+Different churches have different approaches and emphases on giving.
+
 ### Payment Processors
 We need to support different payment methods in different countries. Probably the best way to do this is to recommend that a church signs up with a payment provider.
 
-We know OneBody has been downloaded for use in the following countries
+We know OneBody has been downloaded for use in the following countries (languages):
 * United States
 * Spanish
 * Portugal
@@ -69,4 +71,4 @@ Outside of the reconciliation process per se, the following functions have been 
 * Guest access to make a donation?
 * Funds (eg. I'd like to donate to the building fund) - maybe this is just a field
 * Pledge(s)
-* Would we support cash donations into the Giving Certificates (ie would we use OneBody to hold all giving for an individual, or would we just process the online piece ?)
+* Would we support cash donations into the Giving Certificates (ie would we use OneBody to hold all giving for an individual (, or would we just process the online piece ?) - perhaps in later phases?
