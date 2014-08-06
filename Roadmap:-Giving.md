@@ -18,7 +18,7 @@ We know OneBody has been downloaded for use in the following countries (language
 
 Some of the more common payment providers for these countries are: 
 Processor | Fee
----------- | ----------
+------------ | -------------
 simpledonation.com | $44 per month 
 paypal.com | 3.4% + 45c per transaction
 stripe.com | 2.9% + 30c per transaction (and there's a gem)
