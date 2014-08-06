@@ -39,14 +39,13 @@ b) an administrator, who reconciles the online payment
 3. OneBody retrieves merchant detail and  tithe number to link payments to account
 4. User chooses amount and frequency(?)
 5. OneBody sends request to payment processor with the following details:
-* Card Type
-* Card Number
-* Expiration Month
-* Expiration Year
-* CVV details
-* Name on Card
-* Any reference fields that might be required....
-
+  * Card Type
+  * Card Number
+  * Expiration Month
+  * Expiration Year
+  * CVV details
+  * Name on Card
+  * Any reference fields that might be required
 6. Payment Processor Recieves Request - Approves or Declines
 7. Payment Processor sends result back to OneBody
 
