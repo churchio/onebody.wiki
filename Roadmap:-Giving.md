@@ -17,6 +17,7 @@ We know OneBody has been downloaded for use in the following countries (language
 * Romania
 
 Some of the more common payment providers for these countries are: 
+
 Processor | Fee
 ------------ | -------------
 simpledonation.com | $44 per month 
