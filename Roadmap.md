@@ -10,7 +10,7 @@ With that caveat, here goes.
 3. [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
 4. Calendaring (possibly integrate with Google Calendar)
 5. Rostering (eg Kids Church)
-6. Giving electronically
+6. [Giving] (https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
 7. Pastoral Care
 8. Onboarding/Membership
 9. Feeding the Hungry (Community meals)
