@@ -63,7 +63,7 @@ A potential flow might be:
 6. Errors get resolved
 7. Various transaction listing reports can then run, if required (I need some more detail on what happens with these reports)
 
-Outside of the reconciliation process per se, the following functions have been identified
+Outside of the reconciliation process per se, the following functions have been identified:
 * Refunding - Using the administration page, you can also initiate a refund. (Process: To be Documented.)
 * Giving Certificates - Create a tax-authority approved "certificate" (printed record of donations) for each giving period (eg quarterly/yearly). OneBody should also keep a copy of the data that was used to create the certificate.
 
