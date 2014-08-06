@@ -25,6 +25,9 @@ To be added to master listing (or binned)
 * Record Service Statistics (eg. for CCLI tracking)
 * Add the Apocrypha
 * Add invite functionality (invite people to join the community)
+* A forum type function (maybe that's just an extension of a group?)
+* Add a campus field (custom fields?)
+
 
 **From the HackerNews post:**
 * Highlight Service Times
