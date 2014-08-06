@@ -57,7 +57,7 @@ A potential flow might be:
 1. Create a row in a request table when a request is initiated by the user (step 2)
 2. Hit that table with the result from the payment processor
 3. Each day, an adminstrator (or automated process) retrieves a reconciliation file with details for the previous day
-4. The reconciliation file is loaded to OneBody 
+4. The reconciliation file is loaded to OneBody
 5. A process is run to "auto-match" transactions
 6. Errors get resolved
 7. Various transaction listing reports can then run, if required (I need some more detail on what happens with these reports)
