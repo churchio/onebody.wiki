@@ -44,7 +44,7 @@ Tool | A brief description | Last Activity
 
 
 ## An approach to OneBody reporting
-Phase I | A brief description | Status 
+Phase | A brief description | Status 
 ------------- | ------------- |  -------------
 One |  Provide some bulk-standard reports that *most* congregations would find useful (like printed directory, maybe attendance tracking, kids check in type listing). We'd use a pre-existing report generation tool for this. | Underway as [#189](https://github.com/churchio/onebody/issues/189)
 Two | Implement something to allow reporting and filtering for simple report creation. | To be considered
