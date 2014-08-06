@@ -54,6 +54,7 @@ b) an administrator, who reconciles the online payment
 This process reconciles payments recieved from the payment processor to OneBody, and optionally, to the church bank account. Process normally occurs on the next business day, as most payment provider cutoffs are late in the evening (10/11pm)
 
 A potential flow might be:
+
 1. Create a row in a request table when a request is initiated by the user (step 2)
 2. Hit that table with the result from the payment processor
 3. Each day, an adminstrator (or automated process) retrieves a reconciliation file with details for the previous day
