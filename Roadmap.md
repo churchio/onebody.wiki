@@ -7,7 +7,7 @@ With that caveat, here goes.
 ***
 1. Kids Check-in - We're [developing](https://github.com/churchio/onebody/tree/checkin-kiosk). 
 2. Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
-3. Reporting - [Issue](https://github.com/churchio/onebody/issues/187) Created.
+3. [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
 4. Calendaring (possibly integrate with Google Calendar)
 5. Rostering (eg Kids Church)
 6. Giving electronically
