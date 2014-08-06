@@ -53,14 +53,14 @@ b) an administrator, who reconciles the online payment
 
 This process reconciles payments recieved from the payment processor to OneBody, and optionally, to the church bank account. Process normally occurs on the next business day, as most payment provider cutoffs are late in the evening (10/11pm)
 
-How its normally done is to 
-* Create a row in a request table when a request is initiated by the user (step 2)
-* Hit that table with the result from the payment processor
-* Each day, an adminstrator (or automated process) retrieves a reconciliation file with details for the previous day
-* The reconciliation file is loaded to OneBody 
-* A process is run to "auto-match" transactions
-* Errors get resolved
-* Various transaction listing reports can then run, if required (I need some more detail on what happens with these reports)
+A potential flow might be:
+1. Create a row in a request table when a request is initiated by the user (step 2)
+2. Hit that table with the result from the payment processor
+3. Each day, an adminstrator (or automated process) retrieves a reconciliation file with details for the previous day
+4. The reconciliation file is loaded to OneBody 
+5. A process is run to "auto-match" transactions
+6. Errors get resolved
+7. Various transaction listing reports can then run, if required (I need some more detail on what happens with these reports)
 
 Outside of the reconciliation process per se, the following functions have been identified
 * Refunding - Using the administration page, you can also initiate a refund. (Process: To be Documented.)
@@ -71,4 +71,4 @@ Outside of the reconciliation process per se, the following functions have been 
 * Guest access to make a donation?
 * Funds (eg. I'd like to donate to the building fund) - maybe this is just a field
 * Pledge(s)
-* Would we support cash donations into the Giving Certificates (ie would we use OneBody to hold all giving for an individual (, or would we just process the online piece ?) - perhaps in later phases?
+* Would we support cash donations into the Giving Certificates (ie would we use OneBody to hold all giving for an individual (or would we just process the online piece ?) - perhaps in later phases?
