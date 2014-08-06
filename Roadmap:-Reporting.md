@@ -47,9 +47,9 @@ Tool | A brief description | Last Activity
 Phase I | A brief description | Status 
 ------------- | ------------- |  -------------
 One |  Provide some bulk-standard reports that *most* congregations would find useful (like printed directory, maybe attendance tracking, kids check in type listing). We'd use a pre-existing report generation tool for this. | Underway as #189
-Two Implement something to allow reporting and filtering for simple report creation.
-Three | For those that require database level access, recommend a SQL tool that can be acquired separately to OneBody |
-Four | Do something about "complex end user reporting |
+Two | Implement something to allow reporting and filtering for simple report creation. | To be considered
+Three | For those that require database level access, recommend a SQL tool that can be acquired separately to OneBody | To be considered
+Four | Do something about "complex end user reporting | To be considered
 
 ### For the future
 * Poll OneBody user base to see what custom reports they might have created
