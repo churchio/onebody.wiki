@@ -28,7 +28,6 @@ To be added to master listing (or binned)
 * A forum type function (maybe that's just an extension of a group?)
 * Add a campus field (custom fields?)
 * Move email from foreground to background processing(?)
-* Look at implementing more granular roles to control user access and to segregate off certain system functions -  Perhaps through [pundit] (https://github.com/elabs/pundit), or [cancancan] (https://github.com/CanCanCommunity) or some other 3rd party mechanism
 
 
 **From the HackerNews post:**
