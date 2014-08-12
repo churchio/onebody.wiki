@@ -141,7 +141,9 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 11. `RAILS_ENV=production rake assets:precompile` to prepare all the CSS and JavaScript files.
 
-12. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation), then:
+12. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation).
+
+    Do *not* install using `apt-get` as it will install an older version of Ruby. Do this:
 
     `[sudo] gem install passenger` then `[sudo] passenger-install-apache2-module`.
 
