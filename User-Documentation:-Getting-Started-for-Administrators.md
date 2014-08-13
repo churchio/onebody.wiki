@@ -10,9 +10,7 @@ The first time you fire up OneBody, you'll be asked to configure your domain, an
 
 Field | Description
 ------------ | -------------
-
 Domain Name |  Enter your domain name, without any leading "http://www", like so: "example.com" or "members.mychurch.com"
-
 Admin Account | Enter your admin account details and save. 
 
 We'll be using these in the next few steps.
