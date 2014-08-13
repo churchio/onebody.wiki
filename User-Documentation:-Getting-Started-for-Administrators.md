@@ -1,25 +1,25 @@
-1. First Time Setup
-2. The Admin Dashboard
+Welcome! This page covers items of concern for administrators setting up OneBody for the first time. In this wiki, we cover: 
 
+* First Time Setup
+* The Admin Dashboard
 
 ## First Time Setup
 The first time you fire up OneBody, you'll be asked to configure your domain, and add an admin account. This account will be used to configure your administrative settings, which we'll cover in more detail below.
 
-![First Time Setup](http://i.imgur.com/mc7qjK5)
+![First Time Setup](http://i.imgur.com/mc7qjK5.png)
 
-Domain Name
-Enter your domain name, without any leading "http://www", like so: "example.com" or "members.mychurch.com"
+Field | Description
+------------ | -------------
 
-Admin Account
-Enter your admin account details and save. We'll be using them in the next step.
+Domain Name |  Enter your domain name, without any leading "http://www", like so: "example.com" or "members.mychurch.com"
 
-## Review the Homepage
+Admin Account | Enter your admin account details and save. 
 
-ToDo: More Details
+We'll be using these in the next few steps.
 
 ## The Admin Dashboard
 
-![Admin Dashboard](http://i.imgur.com/acPgCiy)
+![Admin Dashboard](http://i.imgur.com/acPgCiy.png)
 
 The administrative settings page is where you can specify additional details about your OneBody installation. This area contains settings that are used to control your OneBody application, so tread with caution :).
 
@@ -27,7 +27,7 @@ Select the Settings button in the Customization section to access the Site Setti
 
 ### Name Tab
 
-![Name Tab](http://i.imgur.com/KXsPtGu)
+![Name Tab](http://i.imgur.com/KXsPtGu.png)
 
 Field | Description
 ------------ | -------------
@@ -39,7 +39,7 @@ What's the difference between a site and a community?
 TODO: OneBody can support multiple sites (known as multi-tenanting)..
 
 ### Contact Tab
-![Contact Tab](http://i.imgur.com/mAPOAYV)
+![Contact Tab](http://i.imgur.com/mAPOAYV.png)
 
 This tab allows you to specify contact details (both email and physical) that are used throughout your site. You can set these to all the same details or different ones, depending on separation of duties in your community.
 
