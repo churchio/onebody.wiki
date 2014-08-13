@@ -21,7 +21,7 @@ We'll be using these in the next few steps.
 
 The administrative settings page is where you can specify additional details about your OneBody installation. This area contains settings that are used to control your OneBody application, so tread with caution :).
 
-Select the Settings button in the Customization section to access the Site Settings.
+* Select the _Settings_ button in the _Customization_ section to access the _Site Settings_.
 
 ### Name Tab
 
