@@ -1,11 +1,12 @@
-## General Strategy for OneBody
-Thanks for being interested in where we're going. At a 10,000 foot view, here's the types of functionalty that we're going to be looking at:
+## General Strategy
+Thanks for being interested in where we're going. At a 10,000 foot view, here's the broad categories of functionalty that we're going to be looking at:
 
 1. Social (we've mostly got this, but need some improvements)
 2. Office (people database, attendance/check-in, reporting, giving?)
 3. Engagement (connecting volunteers, organizing leadership communication with congregation)
 
 ***
+### The details
 
 We're working with the following priorites at the moment:
 
