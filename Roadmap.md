@@ -1,10 +1,14 @@
-This page is intended to outline a map for future features of OneBody.
+## General Strategy for OneBody
+Thanks for being interested in where we're going. At a 10,000 foot view, here's the types of functionalty that we're going to be looking at:
 
-It is really a scratch page to support dialog about what might be useful to develop in the future, and it does not represent a commitment by anybody to do anything to OneBody, at any time, at all :)
-
-With that caveat, here goes.
+1. Social (we've mostly got this, but need some improvements)
+2. Office (people database, attendance/check-in, reporting, giving?)
+3. Engagement (connecting volunteers, organizing leadership communication with congregation)
 
 ***
+
+We're working with the following priorites at the moment:
+
 1. Kids Check-in - We're [developing](https://github.com/churchio/onebody/tree/checkin-kiosk). 
 2. Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
 3. [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
@@ -46,3 +50,7 @@ This part of the page documents things we've picked up along the way.
 
 * Sunday Service Management (use something like PlanningCenterOnline.com)
 * Change from the [AGPL](https://github.com/churchio/onebody/wiki/AGPL) License.
+
+## Caveats
+This page is intended to outline a map for future features of OneBody. It is really a scratch page to support dialog about what might be useful to develop in the future, and it does not represent a commitment by anybody to do anything to OneBody, at any time, at all :)
+
