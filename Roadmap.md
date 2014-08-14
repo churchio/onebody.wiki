@@ -8,14 +8,14 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 ***
 ### The details
 
-We're working with the following priorites at the moment:
+We're working with the following priorities at the moment:
 
 1. Kids Check-in - We're [developing](https://github.com/churchio/onebody/tree/checkin-kiosk). 
 2. Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
 3. [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
 4. Calendaring (possibly integrate with Google Calendar)
-5. Rostering (eg Kids Church)
-6. [Giving] (https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
+5. Rostering (e.g. Kids Church)
+6. [Giving](https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
 7. Pastoral Care
 8. Onboarding/Membership
 9. Feeding the Hungry (Community meals)
@@ -23,8 +23,7 @@ We're working with the following priorites at the moment:
 11. Book a meeting with someone in the church staff.
 12. Manage Post Sunday Content and Engagement
 13. Bulk Communications to specific groups (and a record of those communications) (need to clarify)
-14. Handle authentication through facebook/twitter (OAuth)
-15. Room Bookings (maybe)
+14. Handle authentication through Facebook/Twitter (OAuth)
 
 To be added to master listing (or binned)
 * Record Service Statistics (eg. for CCLI tracking)
@@ -42,7 +41,8 @@ To be added to master listing (or binned)
 
 
 ### What are our people saying?
-We've been getting a ton of feedback since @seven1m talked on Hackernews.
+
+We've been getting a ton of feedback since @seven1m talked on HackerNews.
 This part of the page documents things we've picked up along the way.
 
 * "[We were looking for] mostly a way for groups inside the church to coordinate with each other instead of email] and also a shared directory"
@@ -51,6 +51,7 @@ This part of the page documents things we've picked up along the way.
 
 * Sunday Service Management (use something like PlanningCenterOnline.com)
 * Change from the [AGPL](https://github.com/churchio/onebody/wiki/AGPL) License.
+* Room/resource reservation.
 
 ## Caveats
 This page is intended to outline a map for future features of OneBody. It is really a scratch page to support dialog about what might be useful to develop in the future, and it does not represent a commitment by anybody to do anything to OneBody, at any time, at all :)
