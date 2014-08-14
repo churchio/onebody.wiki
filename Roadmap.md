@@ -5,14 +5,14 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 2. Office (people database, attendance/check-in, reporting, giving?)
 3. Engagement (connecting volunteers, organizing leadership communication with congregation)
 
-### Social
+### 1. Social
 
 * [Usability Improvements](https://github.com/churchio/onebody/milestones/3.2.0%20-%20Usability%20Improvements)
 * Integration with Twitter and Facebook (at least for login, but maybe more)
 * Kids Check-in - [in progress](https://github.com/churchio/onebody/tree/checkin-kiosk).
 * Add invite functionality (invite people to join the community)
 
-### Office
+### 2. Office
 
 * Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
 * [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
@@ -20,7 +20,7 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 * [Giving](https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
 * Add a campus field (custom fields?)
 
-### Engagement
+### 3. Engagement
 
 * Calendaring (possibly integrate with Google Calendar)
 * Follow-up/Pastoral Care/Shepherding
