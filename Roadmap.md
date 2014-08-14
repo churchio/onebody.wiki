@@ -5,40 +5,38 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 2. Office (people database, attendance/check-in, reporting, giving?)
 3. Engagement (connecting volunteers, organizing leadership communication with congregation)
 
-***
-### The details
+### Social
 
-We're working with the following priorities at the moment:
-
-1. Kids Check-in - We're [developing](https://github.com/churchio/onebody/tree/checkin-kiosk). 
-2. Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
-3. [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
-4. Calendaring (possibly integrate with Google Calendar)
-5. Rostering (e.g. Kids Church)
-6. [Giving](https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
-7. Pastoral Care
-8. Onboarding/Membership
-9. Feeding the Hungry (Community meals)
-10. Prayer Event Sign-up (pick a slot for continuous prayer)
-11. Book a meeting with someone in the church staff.
-12. Manage Post Sunday Content and Engagement
-13. Bulk Communications to specific groups (and a record of those communications) (need to clarify)
-14. Handle authentication through Facebook/Twitter (OAuth)
-
-To be added to master listing (or binned)
-* Record Service Statistics (eg. for CCLI tracking)
-* Add the Apocrypha
+* [Usability Improvements](https://github.com/churchio/onebody/milestones/3.2.0%20-%20Usability%20Improvements)
+* Integration with Twitter and Facebook (at least for login, but maybe more)
+* Kids Check-in - [in progress](https://github.com/churchio/onebody/tree/checkin-kiosk).
 * Add invite functionality (invite people to join the community)
-* A forum type function (maybe that's just an extension of a group?)
+
+### Office
+
+* Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
+* [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting) - Phase One [Issue](https://github.com/churchio/onebody/issues/189) Created.
+* Class rosters (extension of Groups and Attendance)
+* [Giving](https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
 * Add a campus field (custom fields?)
-* Move email from foreground to background processing(?)
 
+### Engagement
 
-**From the HackerNews post:**
+* Calendaring (possibly integrate with Google Calendar)
+* Follow-up/Pastoral Care/Shepherding
+* Onboarding/Membership
+* Prayer Event Sign-up (pick a slot for continuous prayer)
+* Book a meeting with someone in the church staff.
+* Ability for admins to pin a news post to the top of the home page.
+
+## Other ideas to be considered
+
+* Feeding the Hungry (Community meals)
+* Manage Post Sunday Content and Engagement (need example)
+* Add the Apocrypha
+* A forum type function (maybe that's just an extension of a group?)
 * Highlight Service Times
-* Special Privileges to post messages in a prominent way
-* Statistics Gathering (monitor which events people go to, to see which ones lead to the most conversions, then optimise these)
-
+* Statistics Gathering (monitor which events people go to, to see which ones lead to the most conversions, then optimize these)
 
 ### What are our people saying?
 
@@ -50,9 +48,11 @@ This part of the page documents things we've picked up along the way.
 ## Things We Won't Do
 
 * Sunday Service Management (use something like PlanningCenterOnline.com)
+* Record Service Statistics (eg. for CCLI tracking)
 * Change from the [AGPL](https://github.com/churchio/onebody/wiki/AGPL) License.
 * Room/resource reservation.
 
 ## Caveats
+
 This page is intended to outline a map for future features of OneBody. It is really a scratch page to support dialog about what might be useful to develop in the future, and it does not represent a commitment by anybody to do anything to OneBody, at any time, at all :)
 
