@@ -22,7 +22,7 @@ Operating System: Linux (Ubuntu recommended)
 
         apt-get install -y ruby
         git clone git://github.com/churchio/onebody.git && cd onebody
-        git checkout 3.1.0
+        git checkout 3.1.1
         script/docker/bootstrap
 
     The bootstrap command does roughly the following (in case you want/need to run the commands yourself):
@@ -76,7 +76,7 @@ git fetch origin
 git checkout NEW_VERSION_NUMBER
 ```
 
-If upgrading from version 3.0.0 to 3.1.0, you'll need to add `secret_key_base` to your `secrets.yml` file. See `secrets.yml.example`.
+If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See `secrets.yml.example`.
 
 Then:
 
@@ -113,7 +113,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 4. `cd /var/www`, then type `git clone git://github.com/churchio/onebody.git && cd onebody`. This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
-    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.1.0` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
+    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.1.1` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
 
 5. Make sure Apache will be able to write tmp files and logs and such: `mkdir -p tmp/pids log` and `chmod -R 777 tmp log`.
 
