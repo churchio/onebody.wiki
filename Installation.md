@@ -203,6 +203,10 @@ You need to create the `public/system` directory and make sure it is writable:
     sudo mkdir /var/www/onebody/public/system
     sudo chmod -R 777 /var/www/onebody/public/system
 
+Also ensure that ImageMagick is installed:
+
+    sudo apt-get install imagemagick
+
 
 ## Deploy with Capistrano
 
