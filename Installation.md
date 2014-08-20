@@ -198,10 +198,11 @@ Passenger isn't installed properly. Go back to steps 12 and 13 and try again. Yo
 
 **I cannot upload photos.**
 
-You need to create the `public/system` directory and make sure it is writable:
+You need to create the `public/system`, `tmp` and `log` directories and make sure they are writable:
 
-    sudo mkdir /var/www/onebody/public/system
-    sudo chmod -R 777 /var/www/onebody/public/system
+    cd /var/www/onebody
+    mkdir tmp log public/system
+    sudo chmod -R 777 tmp log public/system
 
 Also ensure that ImageMagick is installed:
 
