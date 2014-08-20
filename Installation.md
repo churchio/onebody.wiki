@@ -190,6 +190,19 @@ Whew! We know that was a lot. If you made it this far, and OneBody is running, t
 
 What's next? Complete the form on the initial Setup screen, then head over to the Settings page in the Admin dashboard, and start customizing!
 
+### Troubleshooting
+
+** I only see a directory listing when I visit my site. **
+
+Passenger isn't installed properly. Go back to steps 12 and 13 and try again. You might need to consult the Passenger install docs for further help.
+
+** I cannot upload photos. **
+
+You need to create the `public/system` directory and make sure it is writable:
+
+    sudo mkdir /var/www/onebody/public/system
+    sudo chmod -R 777 /var/www/onebody/public/system
+
 
 ## Deploy with Capistrano
 
