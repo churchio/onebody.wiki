@@ -117,7 +117,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.1.1` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
 
-5. Make sure Apache will be able to write tmp files and logs and such: `mkdir -p tmp/pids log` and `chmod -R 777 tmp log`.
+5. Make sure Apache will be able to write tmp files and logs and such: `mkdir -p tmp/pids log public/system` and `chmod -R 777 tmp log public/system`.
 
 6. Now, create your database: `mysql -u root -e "create database onebody default character set utf8 default collate utf8_general_ci; grant all on onebody.* to onebody@localhost identified by 'onebody';"`
 
