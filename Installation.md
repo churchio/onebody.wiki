@@ -95,15 +95,17 @@ docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:
 
 Operating System: Linux (Debian/Ubuntu recommended)
 
-First, a word of warning: OneBody is not a PHP app that can be FTP'd to a cheap web host. You *will* need a dedicated Linux server (or Virtual Private Server) with 1 Gb of memory and *root shell access*. We're sorry, that's just the way it is.
+First, a word of warning: OneBody is not a PHP app that can be FTP'd to a cheap web host. You *will* need a dedicated Linux server (or Virtual Private Server) with 1 Gb of memory and *root shell access*.
 
-If you don't feel comfortable logging into a web server from the console, typing lots of commands, reading the output, Googling error messages, and generally troubleshooting the whole process, then please don't try this. If you don't have a few hours to spare, then don't try to rush it, as it will only end in frustration—It would be better for you find a consultant on freelancer.com or oDesk and pay them to do it.
+If you don't feel comfortable logging into a web server from the console, typing lots of commands, reading the output, Googling error messages, and generally troubleshooting the whole process, then please don't try this. If you don't have an hour to spare, then don't try to rush it, as it will only end in frustration—It would be better for you find a consultant on freelancer.com or oDesk and pay them to do it.
 
 On the other hand, if you're a I.T/sysadmin/hacker with guts, then please proceed to our 18 easy steps!
 
+*If you're logged in as the `root` user, then everywhere you see `sudo` below, you can pretend it's not there (don't type it).*
+
 1. Get a Linux server with Debian or Ubuntu on it. If you are using RedHat/CentOS or SuSE or something else "enterprise" worthy, you're kinda on your own.
 
-2. Install all this software first: `[sudo] apt-get install -y vim build-essential curl libreadline-dev libcurl4-openssl-dev nodejs git mysql-server libmysqlclient-dev libaprutil1-dev libapr1-dev apache2 apache2-threaded-dev libapache2-mod-xsendfile imagemagick`
+2. Install all this software first: `sudo apt-get install -y vim build-essential curl libreadline-dev libcurl4-openssl-dev nodejs git mysql-server libmysqlclient-dev libaprutil1-dev libapr1-dev apache2 apache2-threaded-dev libapache2-mod-xsendfile imagemagick`
 
     That command is for Debian/Ubuntu; if you're using another Linux distro, you'll need to find and install the same packages (possibly different names) using your distro's package management tool.
 
@@ -145,17 +147,17 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Do *not* install using `apt-get` as it will install an older version of Ruby. Do this:
 
-    `[sudo] gem install passenger` then `[sudo] passenger-install-apache2-module`.
+    `sudo gem install passenger` then `sudo passenger-install-apache2-module`.
 
     Read the screens! If there are other dependencies you need, the Passenger install will tell you here. Don't move on until you see this process complete successfully.
 
-13. Now write your Apache module config with a command like this: `passenger-install-apache2-module --snippet | [sudo] tee /etc/apache2/conf.d/passenger`
+13. Now write your Apache module config.
 
-    The location of your apache conf/conf.d directory may be different than this. If so, adjust accordingly.
+    Run `passenger-install-apache2-module --snippet` and copy it. Create a new file in `/etc/apache2/conf-enabled/passenger.conf` or `/etc/apache2/conf.d/passenger.conf` and paste the snippet you copied.
 
-    If all else fails, run `passenger-install-apache2-module --snippet` and paste the output into your apache2.conf or httpd.conf file.
+    Now restart Apache: `sudo service apache2 restart`.
 
-    Then `[sudo] service apache2 restart`. If the restart fails, then go back to step 11 and try again.
+    Before you continue, make sure passenger is loaded by typing: `apachectl -M | grep passenger`. If you don't see "passenger_module", then don't continue on, as Passenger isn't loading properly. Consult the Passenger install guide for further help.
 
 14. Now we basically have to assume you're on Ubuntu or Debian, because every Linux distro does this differently. The goal here is to edit the default vhost (or create a new vhost) and point the DocumentRoot to the `onebody/public` folder.
 
@@ -167,7 +169,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
         XSendFile On
         XSendFilePath /var/www/onebody/public/system
 
-15. Now enable the xsendfile Apache module: `[sudo] a2enmod xsendfile` and restart Apache: `[sudo] service apache2 restart`.
+15. Now enable the xsendfile Apache module: `sudo a2enmod xsendfile` and restart Apache: `sudo service apache2 restart`.
 
     Now, if you did all that right, you probably have OneBody running on your host. You will want to map a domain to your host with DNS, but to test it out, type `http://YOUR_IP_HERE` into a browser. If nothing comes up, you'll need to troubleshoot a few things (not in the scope of this document), such as firewall (iptables), is that the right _public_ IP address, etc. God be with you!
 
