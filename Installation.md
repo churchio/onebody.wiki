@@ -192,11 +192,11 @@ What's next? Complete the form on the initial Setup screen, then head over to th
 
 ### Troubleshooting
 
-** I only see a directory listing when I visit my site. **
+**I only see a directory listing when I visit my site.**
 
 Passenger isn't installed properly. Go back to steps 12 and 13 and try again. You might need to consult the Passenger install docs for further help.
 
-** I cannot upload photos. **
+**I cannot upload photos.**
 
 You need to create the `public/system` directory and make sure it is writable:
 
