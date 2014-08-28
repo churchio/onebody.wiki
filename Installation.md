@@ -1,7 +1,9 @@
-Choose your path:
+We currently have several different ways to install OneBody. Choose your own path:
 
-* [[Installation with Docker]]
-* [[Manual Installation]]
-* [[Deployment with Capistrano]]
+|Method|Difficulty|Time Needed|Pros|Cons|
+|------|----------|-----------|----|----|
+|[[Docker|Installation with Docker]]|Moderate|~ 10mins|Quick!|Too opaque for experienced Unix folk|
+|[[Manual|Manual Installation]]|Advanced|~ 1hr|Full control|Lots of typing, waiting, and possibly Googling errors|
+|[[Capistrano|Deployment with Capistrano]]|Advanced|~ 30mins|Automate your deployment and future upgrades|Must have experience with Capistrano|
 
-If you have any trouble, [jump in IRC](https://webchat.freenode.net/?channels=#church.io) and ask for help!
+If you're not sure which way to go, or if you have any trouble, [jump in IRC](https://webchat.freenode.net/?channels=#church.io) and ask for help!
