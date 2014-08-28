@@ -1,4 +1,4 @@
-h2. What is [[OneBody]]?
+h2. What is OneBody?
 
 OneBody is software that runs on a server you control and provides a secure online application for use by community members as a communication medium and social networking tool.
 
@@ -28,7 +28,7 @@ No.
 
 h2. How hard is it to install?
 
-You'll need someone who is familiar with a Linux server to do the install. We've tried to streamline the process as much as possible, but OneBody is still fairly complicated software with a lot of requirements.
+You'll need someone who is familiar with a Linux server to do the install. We've tried to streamline [[the process|Installation]] as much as possible, but OneBody is still fairly complicated software with a lot of requirements.
 
 h2. How do users sign up?
 
