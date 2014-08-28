@@ -9,4 +9,4 @@ cd /var/www/onebody
 bundle exec whenever -w
 ```
 
-See the [[Manual Installation] page for some context.
+See the [[Manual Installation]] page for some context.
