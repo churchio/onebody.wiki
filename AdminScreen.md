@@ -16,6 +16,8 @@ Most of the configuration of OneBody is done on the [[Settings]] screen.
 
 OneBody has a handful of "pages" are modifiable in this section, including the Privacy Policy and other visible bits of content of the site.
 
+## Data Management
+
 ### Updates
 
 Because OneBody can optionally be synchronized from your church's standard membership database (a one-way sync) using [[UpdateAgent]], changes by users that need to be updated the other way are saved as "updates" so that staff can review.
@@ -27,6 +29,8 @@ Creation of new groups requires approval by an admin. This section of the admin 
 ### Group Memberships
 
 Users can optionally (per group) be required to request to join a group. These requests are sent to group admins and can also be approved by an overall site admin. This section of the admin screen displays pending group memberships.
+
+## Import/Export
 
 ### Import Data
 
