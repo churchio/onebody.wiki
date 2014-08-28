@@ -1,5 +1,7 @@
 There is a special authentication resource available at @/authentications@.
 
+This endpoint could be used to implement a Single Sign-On (SSO) system.
+
 You must first authenticate to the [[API]] as a super user using HTTP basic auth.
 
 h2. Details
