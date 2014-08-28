@@ -1,8 +1,14 @@
 This page contains instructions for how to set up a Linux server with Postfix mail server software. By the end, you will have a single catch-all address for OneBody to use.
 
+## DNS MX Records
+
 First, go to your domain registrar/DNS provider and add MX records for your domain name pointing to your server.
 
-Then, install Postfix on your server:
+At minimum you'll need an `MX` record pointing to your domain name.
+
+## Install Postfix
+
+Install Postfix and Courier POP on your server:
 
 ```
 sudo aptitude install postfix courier-pop
@@ -34,6 +40,8 @@ Then:
 sudo postfix reload
 ```
 
+## Testing Delivery
+
 Now, send a message to test@yourdomain.com. Now, let's check to see if the email arrived...
 
 ```
@@ -43,7 +51,9 @@ cd
 ls Maildir/new
 ```
 
-Check that something is there. A new file should appear in this directory every time you send a test message. If not, then something isn't configured right. Don't go past this step until you can verify emails are appearing in that directory.
+Check that something is there. A new file should appear in this directory every time you send a test message. If not, then something isn't configured right. **Don't go past this step until you can verify emails are appearing in that directory.**
+
+## Testing Login
 
 Test that OneBody can authenticate with pop to your mailbox:
 
@@ -68,6 +78,8 @@ If that works, you should:
 2. Get the email sent back to you as a member of the group.
 
 If all that worked, then there's only one more thing to do...
+
+## Automate with Crontab
 
 ```
 whenever -w
