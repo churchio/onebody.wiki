@@ -1,5 +1,0 @@
-This oddly named feature is an alternative to enabling *friends* on your site.
-
-This gives you a way to show people who they're connected with in a group.
-
-At Cedar Ridge, for instance, most people are connected in a "Journey Group" -- so on my home page I can see everyone who shares a Journey Group with me and my sidebar says "The Journey."
