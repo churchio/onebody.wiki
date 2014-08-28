@@ -1,0 +1,104 @@
+Operating System: Linux (Ubuntu recommended)
+
+**This technique is experimental** (Actually, Docker is stable production quality software, however my (Tim's) understanding of it isn't quite), so your mileage may vary.
+
+**There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).**
+
+1. Get a dedicated server or Virtual Private Server (VPS) running 64-bit Ubuntu Linux and install Docker on it. Make sure it has at least **1 GB of RAM** (I haven't seen 512 MB option work yet, though it may be possible).
+
+    The absolute easiest and quickest is to sign up at [DigitalOcean](https://www.digitalocean.com/?refcode=10392bfe8401) (FYI that link contains Tim's referral code) and use their one-click Docker install option.
+
+2. `ssh root@IP_OF_YOUR_HOST`, then type this:
+
+        apt-get install -y ruby
+        git clone git://github.com/churchio/onebody.git && cd onebody
+        git checkout 3.1.1
+        script/docker/bootstrap
+
+    The bootstrap command does roughly the following (in case you want/need to run the commands yourself):
+
+        apt-get install pwgen
+        cp config/database.yml{.docker-example,}
+        sed "s/SOMETHING_RANDOM_HERE/$(pwgen -s -1 100)/" config/secrets.yml.example > config/secrets.yml
+        docker run -d --name="onebody-data" -p 127.0.0.1:3306:3306 -v /var/data/onebody/db:/data -e USER="onebody" -e PASS="$(pwgen -s -1 16)" paintedfox/mariadb
+        docker build -t onebody .
+        docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:create db:migrate
+        docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
+        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+
+3. Now visit your site at `http://IP_OF_YOUR_HOST` and set it up!
+
+   Of course, it would be preferable to set up DNS for your host so you can have a nice address.
+
+4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions.
+
+### Restart Issues
+
+Docker 1.1.1 isn't restarting the containers on boot of the host machine due to a bug :-(
+
+To start them back up:
+
+```
+docker start onebody-data
+docker start server
+docker start worker
+```
+
+This should be fixed once Digital Ocean upgrades to Docker 1.1.2.
+
+### Accessing Logs
+
+To see your Rails logs:
+
+```
+cd /var/data/onebody/files/logs
+tail -f production.log
+```
+
+This will let you "tail" the log. If you're encountering an "Oops, something went wrong" error on the site, this is the best way to get some insight into what went wrong.
+
+### Backing Up
+
+All the data is stored in `/var/data/onebody`. Backing up that folder should be sufficient, though a real database dump to SQL would be a bit safer. For that:
+
+```
+docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
+> mysqldump -h "$DB_PORT_3306_TCP_ADDR" -u "$DB_ENV_USER" -p "$DB_ENV_PASS" onebody > /data/onebody.sql
+> exit
+```
+
+## Upgrading OneBody
+
+Replace `NEW_VERSION_NUMBER` below with the latest version number from the [Releases page](https://github.com/churchio/onebody/releases).
+
+```
+cd onebody
+git fetch origin
+git checkout NEW_VERSION_NUMBER
+```
+
+If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See `secrets.yml.example`.
+
+Then:
+
+```
+docker build -t onebody .
+docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
+docker stop server
+docker rm server
+docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
+docker stop worker
+docker rm worker
+docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+```
+
+## Getting a shell prompt "inside" the container
+
+Actually, you can't. But you can create a new, temporary container and get a bash prompt inside that. Since you have access to the same database and same shared files, it's virtually the same.
+
+```
+docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
+onebody@720ea80a0be5:/var/www/onebody$ bundle exec rails console
+irb(main):001:0> Person.first.email
+=> "tim@timmorgan.org"
+```
