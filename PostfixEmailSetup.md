@@ -1,5 +1,7 @@
 This page contains instructions for how to set up a Linux server with Postfix mail server software. By the end, you will have a single catch-all address for OneBody to use.
 
+*Do not use these instructions for setting up email if you used the [[Installing with Docker]] instructions, unless you know exactly what you're doing.*
+
 ## 1. DNS MX Records
 
 First, go to your domain registrar/DNS provider and add MX records for your domain name pointing to your server.
