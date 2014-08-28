@@ -1,3 +1,0 @@
-OneBody runs in your web browser — no installation is necessary for users or office staff.
-
-Your church just needs to set it up on a server, either in-house or on a web host somewhere else.
