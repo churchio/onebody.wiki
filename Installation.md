@@ -56,6 +56,17 @@ docker start worker
 
 This should be fixed once Digital Ocean upgrades to Docker 1.1.2.
 
+### Accessing Logs
+
+To see your Rails logs:
+
+```
+cd /var/data/onebody/files/logs
+tail -f production.log
+```
+
+This will let you "tail" the log. If you're encountering an "Oops, something went wrong" error on the site, this is the best way to get some insight into what went wrong.
+
 ### Backing Up
 
 All the data is stored in `/var/data/onebody`. Backing up that folder should be sufficient, though a real database dump to SQL would be a bit safer. For that:
@@ -89,6 +100,17 @@ docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:
 docker stop worker
 docker rm worker
 docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+```
+
+### Getting a shell prompt "inside" the container
+
+Actually, you can't. But you can create a new, temporary container and get a bash prompt inside that. Since you have access to the same database and same shared files, it's virtually the same.
+
+```
+docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
+onebody@720ea80a0be5:/var/www/onebody$ bundle exec rails console
+irb(main):001:0> Person.first.email
+=> "tim@timmorgan.org"
 ```
 
 ## Install Manually
