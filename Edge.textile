@@ -1,3 +1,0 @@
-"Edge" is what we call code currently in development -- the "master" branch available at "http://github.com/seven1m/onebody":http://github.com/seven1m/onebody.
-
-Alternatively, the "Stable":http://github.com/seven1m/onebody/tree/stable tag always points to the latest stable release.
