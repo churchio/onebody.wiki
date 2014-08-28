@@ -1,0 +1,3 @@
+If you're familiar with Capistrano deployments, you can probably make use of the existing `config/deploy.rb` along with your own `config/deploy/production.rb` that includes your server name and custom config.
+
+If you've never heard of Capistrano and/or you don't love thinking about spending your precious time automating server stuff, then you should probably go back up to the previous section for the manual install instructions. :-)
