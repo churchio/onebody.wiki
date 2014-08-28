@@ -1,5 +1,7 @@
 Operating System: Linux (Ubuntu recommended)
 
+This installation technique uses the Linux container technology [Docker](https://www.docker.com/).
+
 **This technique is experimental** (Actually, Docker is stable production quality software, however my (Tim's) understanding of it isn't quite), so your mileage may vary.
 
 **There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).**
