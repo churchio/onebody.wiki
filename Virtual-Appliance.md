@@ -10,25 +10,23 @@
 
       ![](http://church.io/docs/img/ovf_step2.png)
 
-      ![](http://church.io/docs/img/ovf_step3.png)
-
 4. Once the machine is imported, right-click and choose *settings*.
 
-      ![](http://church.io/docs/img/ovf_step4.png)
+      ![](http://church.io/docs/img/ovf_step3.png)
 
 5. Click the *Network* tab and then choose *advanced*.
 
-      ![](http://church.io/docs/img/ovf_step5.png)
+      ![](http://church.io/docs/img/ovf_step4.png)
 
-      ![](http://church.io/docs/img/ovf_step6.png)
+      ![](http://church.io/docs/img/ovf_step5.png)
 
 6. Click *Port Forwarding*
 
-      ![](http://church.io/docs/img/ovf_step7.png)
+      ![](http://church.io/docs/img/ovf_step6.png)
 
 7. Forward port 8080 from your local machine to the VM, as shown here:
 
-      ![](http://church.io/docs/img/ovf_step8.png)
+      ![](http://church.io/docs/img/ovf_step7.png)
 
 8. Save the settings and start the VM.
 
