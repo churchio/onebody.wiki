@@ -1,9 +1,0 @@
-OneBody utilizes third-party services (APIs) to provide a few of its features.
-
-Use the @onebody:settings@ "RakeTask":http://wiki.github.com/seven1m/onebody/raketasks to manage global settings, including those below:
-
-h2. Yahoo Maps
-
-To display a map on individual profile pages, you must obtain and enter a Yahoo Developer Network API key.
-
-Fill out the form at "https://developer.yahoo.com/wsregapp/index.php":https://developer.yahoo.com/wsregapp/index.php
