@@ -1,1 +1,1 @@
-Please file bugs "here":http://github.com/seven1m/onebody/issues.
+Please file bugs "here":http://github.com/churchio/onebody/issues.
