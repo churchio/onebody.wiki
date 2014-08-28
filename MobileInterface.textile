@@ -1,3 +1,0 @@
-In [[Edge]] exists an experimental web-only iPhone/mobile interface.
-
-To test it out, visit the site with an iPhone or Android phone, or add "?iphone=true" to the url in a Webkit-based browser (Google Chrome or Safari will do).
