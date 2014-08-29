@@ -2,9 +2,9 @@
 
 1. Download and install [VirtualBox](https://www.virtualbox.org/) or some other hypervisor technology that supports [Open Virtualization Format (OVF)](http://en.wikipedia.org/wiki/Open_Virtualization_Format).
 
-2. Download the OVF and VMDK files (note: fix this)
+2. Download the latest zip file here: [downloads.church.io](http://downloads.church.io). Unzip the file somewhere on your hard drive where it can be stored permanently.
 
-3. Import the appliance.
+3. Import the appliance by selecting the `onebody.ovf` file you just got from the zip file.
 
       ![](http://church.io/docs/img/ovf_step1.png?1)
 
