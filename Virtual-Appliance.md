@@ -1,6 +1,6 @@
 **EXPERIMENTAL**
 
-1. Download and install [VirtualBox](https://www.virtualbox.org/) or some other hypervisor technology that supports [Open Virtualization Format (OVF)](http://en.wikipedia.org/wiki/Open_Virtualization_Format).
+1. Download and install [VirtualBox](https://www.virtualbox.org/) or some other hypervisor technology that supports [Open Virtualization Format (OVF)](http://en.wikipedia.org/wiki/Open_Virtualization_Format). We'll assume here you're using VirtualBox, since that's what we've used before...
 
 2. Download the latest zip file here: [downloads.church.io](http://downloads.church.io). Unzip the file somewhere on your hard drive where it can be stored permanently.
 
