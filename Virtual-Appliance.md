@@ -29,3 +29,7 @@
 8. Save the settings and start the VM.
 
 9. Once the VM is booted up, you can visit the website at [http://localhost:8080](http://localhost:8080).
+
+## Deploying in Production
+
+To be written... :-)
