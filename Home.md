@@ -6,11 +6,6 @@ http://church.io
 
 **Please see the [[Installation]] page.**
 
-Also, there are some instructions for **setting up email** (pick one):
-
-* [[MailgunEmailSetup]] (easiest method using a commercial service -- some fees may be incurred)
-* [[PostfixEmailSetup]] (more difficult, but also more flexible and no extra cost)
-
 ### Where to Get Help
 
 * Check out the wiki [page index](https://github.com/churchio/onebody/wiki/_pages)
