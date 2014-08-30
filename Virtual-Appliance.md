@@ -30,6 +30,15 @@
 
 9. Once the VM is booted up, you can visit the website at [http://localhost:8080](http://localhost:8080).
 
+## SSH
+
+The default user is:
+
+    username: onebody
+    password: onebody
+
+You should definitely log in and change this password if you ever intend to expose SSH (port 22) to the outside world.
+
 ## Deploying in Production
 
 To be written... :-)
