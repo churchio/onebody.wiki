@@ -2,7 +2,7 @@ We currently have several different ways to install OneBody. Choose your own pat
 
 |Method|Difficulty|Time Needed|Pros|Cons|
 |------|----------|-----------|----|----|
-|[[Docker|Installation with Docker]]|Moderate|~ 10mins|Quick!|Too opaque for experienced Unix folk|
+|[[Docker|Installation with Docker]]|Moderate|~ 10mins|Quick!|Difficult to debug without previous Docker experience|
 |[[Manual|Manual Installation]]|Advanced|~ 1hr|Full control|Lots of typing, waiting, and possibly Googling errors|
 |[[Capistrano|Deployment with Capistrano]]|Advanced|~ 30mins|Automate your deployment and future upgrades|Must have experience with Capistrano|
 
