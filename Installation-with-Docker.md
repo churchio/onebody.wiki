@@ -32,7 +32,7 @@ This installation technique uses the Linux container technology [Docker](https:/
 
    Of course, it would be preferable to set up DNS for your host so you can have a nice address.
 
-4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions.
+4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions. This is important for incoming and outgoing email to work. Also, since signing up with the system sends an email, sign-up will fail for new users until this is complete.
 
 ## Restart Issues
 
