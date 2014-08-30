@@ -84,9 +84,9 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Before you continue, make sure passenger is loaded by typing: `apachectl -M | grep passenger`. If you don't see "passenger_module", then don't continue on, as Passenger isn't loading properly. Consult the Passenger install guide for further help.
 
-14. Now we basically have to assume you're on Ubuntu or Debian, because every Linux distro does this differently. The goal here is to edit the default vhost (or create a new vhost) and point the DocumentRoot to the `onebody/public` folder.
+14. Next we need to edit the default vhost (or create a new vhost) and point the DocumentRoot to the `onebody/public` folder.
 
-    For Debian, that looks something like this: `vim /etc/apache2/sites-available/default` and change the DocumentRoot to be `/var/www/onebody/public`.
+    For Ubuntu/Debian, that looks something like this: `vim /etc/apache2/sites-available/default` and change the DocumentRoot to be `/var/www/onebody/public`.
 
     Next you need to add these two lines to the config: `XSendFile On` and `XSendFilePath /var/www/onebody/public/system`. So, to recap, you need to have the following three lines in your Apache vhost:
 
