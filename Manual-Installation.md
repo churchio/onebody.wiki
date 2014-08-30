@@ -118,7 +118,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 14. Next we need to edit the default vhost (or create a new vhost) and point the `DocumentRoot` to the `onebody/public` folder.
 
-    For Ubuntu/Debian, that looks something like this: `vim /etc/apache2/sites-available/default` and change the DocumentRoot to be `/var/www/onebody/public`.
+    For Ubuntu/Debian, that looks something like this: `vim /etc/apache2/sites-available/default` or `vim /etc/apache2/sites-available/000-default.conf` and change the DocumentRoot to be `/var/www/onebody/public`.
 
     Next you need to add these two lines to the config: `XSendFile On` and `XSendFilePath /var/www/onebody/public/system`. So, to recap, you need to have the following three lines in your Apache vhost (not necessarily right next to each other):
 
