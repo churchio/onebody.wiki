@@ -34,7 +34,7 @@ This installation technique uses the Linux container technology [Docker](https:/
 
 4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions.
 
-### Restart Issues
+## Restart Issues
 
 Docker 1.1.1 isn't restarting the containers on boot of the host machine due to a bug :-(
 
@@ -48,7 +48,7 @@ docker start worker
 
 This should be fixed once Digital Ocean upgrades to Docker 1.1.2.
 
-### Accessing Logs
+## Accessing Logs
 
 To see your Rails logs:
 
@@ -59,7 +59,7 @@ tail -f production.log
 
 This will let you "tail" the log. If you're encountering an "Oops, something went wrong" error on the site, this is the best way to get some insight into what went wrong.
 
-### Backing Up
+## Backing Up
 
 All the data is stored in `/var/data/onebody`. Backing up that folder should be sufficient, though a real database dump to SQL would be a bit safer. For that:
 
@@ -68,6 +68,33 @@ docker run --rm -i -t --link onebody-data:db -v /var/data/onebody/files:/data on
 > mysqldump -h "$DB_PORT_3306_TCP_ADDR" -u "$DB_ENV_USER" -p "$DB_ENV_PASS" onebody > /data/onebody.sql
 > exit
 ```
+
+## Troubleshooting
+
+**When I try to generate a printed directory, I never receive it.**
+
+First, check that the "worker" container is running:
+
+```
+docker ps
+```
+
+If you don't see a container with the name "worker", then start it:
+
+```
+docker start worker
+```
+
+Then check again that it is running.
+
+Also, make sure you have [[Email set up|MailgunEmailSetup]], as the printed directory must be emailed to you.
+
+Last, check the log at `/var/data/onebody/files/log/production.log` to see if there are any error messages.
+
+**I changed a file in the `onebody` directory but it's not taking effect on the site.**
+
+That is because the running Docker container and the Docker image still have old copies of the files. To update the image and the container, follow the instructions in the next section labeled "Then rebuild the images and restart the containers".
+
 
 ## Upgrading OneBody
 
@@ -81,7 +108,7 @@ git checkout NEW_VERSION_NUMBER
 
 If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See `secrets.yml.example`.
 
-Then:
+**Then rebuild the images and restart the containers:**
 
 ```
 docker build -t onebody .
