@@ -25,9 +25,18 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     On Debian, there isn't a "nodejs" package, but you can [install Node.js by following these steps from Joyent](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
 
-3. Install Ruby 2.1.2 or higher. It's doubtful your Linux distro has such a new release, so you'll need to install from source. Then follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby.
+3. Install Ruby 2.1.2 or higher. Brightbox has a Ruby package for Ubuntu, which you can install like this:
 
-    Don't move on from this step until you can type `ruby --version` and see "ruby 2.1.2" in your console.
+    ```bash
+    sudo apt-get install -y software-properties-common
+    sudo apt-add-repository -y ppa:brightbox/ruby-ng
+    sudo apt-get update
+    sudo apt-get install -y ruby2.1 ruby2.1-dev
+    ```
+
+    If you're on Debian, you can follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby from source.
+
+    Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.1.2" in your console.
 
 4. `cd /var/www`, then type `git clone git://github.com/churchio/onebody.git && cd onebody`. This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
