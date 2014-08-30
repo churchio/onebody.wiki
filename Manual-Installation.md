@@ -4,7 +4,7 @@ First, a word of warning: OneBody is not a PHP app that can be FTP'd to a cheap 
 
 If you don't feel comfortable logging into a web server from the console, typing lots of commands, reading the output, Googling error messages, and generally troubleshooting the whole process, then please don't try this. If you don't have an hour to spare, then don't try to rush it, as it will only end in frustration—It would be better for you find a consultant on freelancer.com or oDesk and pay them to do it.
 
-On the other hand, if you're a I.T/sysadmin/hacker with guts, then please proceed to our 18 easy steps!
+On the other hand, if you're a I.T/sysadmin/hacker with guts, then please proceed!
 
 *If you're logged in as the `root` user, then everywhere you see `sudo` below, you can pretend it's not there (don't type it).*
 
@@ -38,13 +38,30 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.1.2" in your console.
 
-4. `cd /var/www`, then type `git clone git://github.com/churchio/onebody.git && cd onebody`. This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
+4. Now, let's get the OneBody source code!
+
+    ```bash
+    cd /var/www
+    git clone git://github.com/churchio/onebody.git
+    cd onebody
+    ```
+
+    This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
     Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.1.1` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
 
-5. Make sure Apache will be able to write tmp files and logs and such: `mkdir -p tmp/pids log public/system` and `chmod -R 777 tmp log public/system`.
+5. Make sure Apache will be able to write tmp files and logs and such:
 
-6. Now, create your database: `mysql -u root -e "create database onebody default character set utf8 default collate utf8_general_ci; grant all on onebody.* to onebody@localhost identified by 'onebody';"`
+    ```bash
+    mkdir -p tmp/pids log public/system
+    chmod -R 777 tmp log public/system
+    ```
+
+6. Now, create your database:
+
+    ```bash
+    mysql -u root -e "create database onebody default character set utf8 default collate utf8_general_ci; grant all on onebody.* to onebody@localhost identified by 'onebody';"
+    ```
 
     If you get an error about access being denied, then you may need to use `mysql -u root -p -e "..."` and enter your root password.
 
@@ -58,9 +75,9 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Do not continue if you get an error saying something could not be downloaded/compiled/installed. There may be other development packages that need to be installed here, like "libxml", so read the errors carefully, install the needed stuff, then come back and run this command again.
 
-9. `cp config/secrets.yml{.example,} && vim config/secrets.yml` and add a random secret token to the "production" section.
+9. `cp config/secrets.yml{.example,}` then edit the `config/secrets.yml` file and add a random secret token to the "production" section.
 
-    (You can use `rake secret` to generate a new random secret, or just make up something really long and random by smashing your head on the keyboard.)
+    (You can use `bundle exec rake secret` to generate a new random secret that you can copy and paste into the secrets.yml file, or just make up something really long and random by smashing your head on the keyboard.)
 
 10. `RAILS_ENV=production rake db:migrate`
 
@@ -68,45 +85,75 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 11. `RAILS_ENV=production rake assets:precompile` to prepare all the CSS and JavaScript files.
 
+    If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
+
 12. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation).
 
-    Do *not* install using `apt-get` as it will install an older version of Ruby. Do this:
+    Do *not* install the Passenger package provided by the Ubuntu repos using `apt-get` as it will install an older version of Ruby. Instead, do this:
 
-    `sudo gem install passenger` then `sudo passenger-install-apache2-module`.
+    ```bash
+    sudo gem install passenger
+    sudo passenger-install-apache2-module
+    ```
 
     Read the screens! If there are other dependencies you need, the Passenger install will tell you here. Don't move on until you see this process complete successfully.
 
 13. Now write your Apache module config.
 
-    Run `passenger-install-apache2-module --snippet` and copy it. Create a new file in `/etc/apache2/conf-enabled/passenger.conf` or `/etc/apache2/conf.d/passenger.conf` and paste the snippet you copied.
+    Run the following command and copy the output:
 
-    Now restart Apache: `sudo service apache2 restart`.
+    ```bash
+    passenger-install-apache2-module --snippet
+    ```
+
+    Now, create a new file in `/etc/apache2/conf-enabled/passenger.conf` or `/etc/apache2/conf.d/passenger.conf` and paste the snippet you copied.
+
+    Now restart Apache:
+
+    ```bash
+    sudo service apache2 restart
+    ```
 
     Before you continue, make sure passenger is loaded by typing: `apachectl -M | grep passenger`. If you don't see "passenger_module", then don't continue on, as Passenger isn't loading properly. Consult the Passenger install guide for further help.
 
-14. Next we need to edit the default vhost (or create a new vhost) and point the DocumentRoot to the `onebody/public` folder.
+14. Next we need to edit the default vhost (or create a new vhost) and point the `DocumentRoot` to the `onebody/public` folder.
 
     For Ubuntu/Debian, that looks something like this: `vim /etc/apache2/sites-available/default` and change the DocumentRoot to be `/var/www/onebody/public`.
 
-    Next you need to add these two lines to the config: `XSendFile On` and `XSendFilePath /var/www/onebody/public/system`. So, to recap, you need to have the following three lines in your Apache vhost:
+    Next you need to add these two lines to the config: `XSendFile On` and `XSendFilePath /var/www/onebody/public/system`. So, to recap, you need to have the following three lines in your Apache vhost (not necessarily right next to each other):
 
         DocumentRoot /var/www/onebody/public
         XSendFile On
         XSendFilePath /var/www/onebody/public/system
 
-15. Now enable the xsendfile Apache module: `sudo a2enmod xsendfile` and restart Apache: `sudo service apache2 restart`.
+15. Now enable the xsendfile Apache module and restart Apache:
 
-    Now, if you did all that right, you probably have OneBody running on your host. You will want to map a domain to your host with DNS, but to test it out, type `http://YOUR_IP_HERE` into a browser. If nothing comes up, you'll need to troubleshoot a few things (not in the scope of this document), such as firewall (iptables), is that the right _public_ IP address, etc. God be with you!
+    ```bash
+    sudo a2enmod xsendfile
+    sudo service apache2 restart
+    ```
+
+    Now, if you did all that right, you probably have OneBody running on your host. You will want to map a domain to your host with DNS, but to test it out, type `http://YOUR_IP_HERE` into a browser.
+
+    If nothing comes up, you'll need to troubleshoot a few things (not in the scope of this document), such as firewall (iptables), is that the right _public_ IP address, etc. God be with you!
 
     Oh, and a few more things:
 
-16. Follow the steps in [PostfixEmailSetup](http://github.com/churchio/onebody/wiki/PostfixEmailSetup) (your own server, moderate difficulty) or [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) (commercial service, easier setup) on the wiki for help with setting up incoming and outgoing email. (OneBody isn't half as good without this working, so this is a must.)
+16. Pick a path in the [[EmailSetup]] page to set up incoming and outgoing email. (Incoming and outgoing email is a **must** for group interaction and person-to-person communication.)
 
-17. `RAILS_ENV=production whenever -w` to write the user crontab.
+17. Write the user crontab:
+
+    ```bash
+    RAILS_ENV=production whenever -w
+    ```
 
     This is necessary for a whole lot of things (you can see what it wrote by typing `crontab -e`) such as incoming email, printed directory job, group membership updates, etc.
 
-18. Get an SSL certificate and:
+18. Set up DNS on your domain so you can use `members.mychurch.org` instead of `111.222.333.444`.
+
+    You just need an `A` record pointing your domain to your IP address. It's pretty simple.
+
+19. Get an SSL certificate and:
 
     1. Setup Apache to only serve OneBody on SSL port 443.
     2. Redirect non-SSL traffic to the secure site.
@@ -132,3 +179,6 @@ You need to create the `public/system`, `tmp` and `log` directories and make sur
 Also ensure that ImageMagick is installed:
 
     sudo apt-get install imagemagick
+
+## How to Upgrade
+
