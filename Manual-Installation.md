@@ -10,7 +10,13 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 1. Get a Linux server with Debian or Ubuntu on it. If you are using RedHat/CentOS or SuSE or something else "enterprise" worthy, you're kinda on your own.
 
-2. Install all this software first: `sudo apt-get install -y vim build-essential curl libreadline-dev libcurl4-openssl-dev nodejs git mysql-server libmysqlclient-dev libaprutil1-dev libapr1-dev apache2 apache2-threaded-dev libapache2-mod-xsendfile imagemagick`
+2. Install all this software first:
+
+    ```bash
+    sudo apt-get install -y vim build-essential curl libreadline-dev libcurl4-openssl-dev \
+    nodejs git mysql-server libmysqlclient-dev libaprutil1-dev libapr1-dev \
+    apache2 apache2-threaded-dev libapache2-mod-xsendfile imagemagick
+    ```
 
     That command is for Debian/Ubuntu; if you're using another Linux distro, you'll need to find and install the same packages (possibly different names) using your distro's package management tool.
 
