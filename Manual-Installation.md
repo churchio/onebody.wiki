@@ -182,13 +182,12 @@ Also ensure that ImageMagick is installed:
 
 ## How to Upgrade
 
-Simple!
-
 ```bash
 cd /var/www/onebody
 git fetch origin
 git checkout 3.1.1
-bundle exec rake db:migrate
+RAILS_ENV=production bundle exec rake db:migrate
+RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 ```
 
 (Replace `3.1.1` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
