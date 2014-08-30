@@ -139,7 +139,9 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Oh, and a few more things:
 
-16. Pick a path in the [[EmailSetup]] page to set up incoming and outgoing email. (Incoming and outgoing email is a **must** for group interaction and person-to-person communication.)
+16. Pick a path in the [[EmailSetup]] page to set up incoming and outgoing email.
+
+    Incoming and outgoing email is a **must** for group interaction and person-to-person communication. Also, since signing up with the system sends an email, sign-up will fail for new users until this is complete.
 
 17. Write the user crontab:
 
