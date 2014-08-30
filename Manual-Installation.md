@@ -79,11 +79,11 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     (You can use `bundle exec rake secret` to generate a new random secret that you can copy and paste into the secrets.yml file, or just make up something really long and random by smashing your head on the keyboard.)
 
-10. `RAILS_ENV=production rake db:migrate`
+10. `RAILS_ENV=production bundle exec rake db:migrate`
 
     Watch the output! Don't move on if you see an error on the screen.
 
-11. `RAILS_ENV=production rake assets:precompile` to prepare all the CSS and JavaScript files.
+11. `RAILS_ENV=production bundle exec rake assets:precompile` to prepare all the CSS and JavaScript files.
 
     If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
 
@@ -182,3 +182,13 @@ Also ensure that ImageMagick is installed:
 
 ## How to Upgrade
 
+Simple!
+
+```bash
+cd /var/www/onebody
+git fetch origin
+git checkout 3.1.1
+bundle exec rake db:migrate
+```
+
+(Replace `3.1.1` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
