@@ -15,7 +15,18 @@ Here's how we tag and build a new release of OneBody:
     git push --tags
     ```
 
-4. Build the OVF:
+4. Point the "stable" tag to the latest tag:
+
+    ```bash
+    git tag -d stable
+    git push origin :stable
+    git tag stable
+    git push --tags
+    ```
+
+5. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with notable changes (I usually use `git log previous..current` to see list of all changes):
+
+6. Build the OVF:
 
     ```bash
     cd build
@@ -24,7 +35,7 @@ Here's how we tag and build a new release of OneBody:
 
     Now zip the resulting files with the name `onebody-x.x.x.zip` and push to the [downloads.church.io](http://downloads.church.io) site.
 
-5. Build the AMI:
+7. Build the AMI:
 
     ```bash
     AWS_ACCESS_KEY=your-access-key AWS_SECRET_KEY=your-access-secret packer build -debug -only=amazon-ebs packer.json
@@ -32,9 +43,9 @@ Here's how we tag and build a new release of OneBody:
 
     Make the resulting AMI "public". **Next steps TBD.**
 
-6. Update the [[ManualInstallation]] page with the latest version number (there are two places where the version number is shown on that page).
+8. Update the [[ManualInstallation]] page with the latest version number (there are two places where the version number is shown on that page).
 
-7. Announce on:
+9. Announce on:
 
     * [Twitter](https://twitter.com/church_io)
     * [Google Group](http://groups.google.com/group/churchio)
