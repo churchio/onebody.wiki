@@ -23,6 +23,8 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     That command is for Debian/Ubuntu; if you're using another Linux distro, you'll need to find and install the same packages (possibly different names) using your distro's package management tool.
 
+    On Debian, there isn't a "nodejs" package, but you can [install Node.js by following these steps from Joyent](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
+
 3. Install Ruby 2.1.2 or higher. It's doubtful your Linux distro has such a new release, so you'll need to install from source. Then follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby.
 
     Don't move on from this step until you can type `ruby --version` and see "ruby 2.1.2" in your console.
