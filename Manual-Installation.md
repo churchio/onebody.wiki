@@ -74,7 +74,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 8. Install the bundler gem and then use bundler to install all OneBody gem dependencies:
 
     ```bash
-    gem install bundler
+    sudo gem install bundler
     bundle install --deployment
     ```
 
