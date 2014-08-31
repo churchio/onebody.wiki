@@ -32,6 +32,20 @@
 
 9. Once the VM is booted up, you can visit the website at [http://localhost:8080](http://localhost:8080).
 
+## Ports
+
+You should forward the following ports from the outside world if you intend to use this in production:
+
+|80|http (Apache)|
+|25|smtp (Postfix)|
+
+## DNS
+
+In production, you'll likely want a domain name people can remember :-) The following DNS entries should be added:
+
+|`A` record|yourdomain.com|1.2.3.4|
+|`MX` record|yourdomain.com|yourdomain.com|
+
 ## SSH
 
 The default user is:
