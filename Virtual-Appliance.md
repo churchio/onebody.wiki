@@ -36,6 +36,8 @@
 
 You should forward the following ports from the outside world if you intend to use this in production:
 
+|port|protocol|
+|--|-------------|
 |80|http (Apache)|
 |25|smtp (Postfix)|
 
@@ -43,6 +45,8 @@ You should forward the following ports from the outside world if you intend to u
 
 In production, you'll likely want a domain name people can remember :-) The following DNS entries should be added:
 
+|type      |hostname      |destination|
+|----------|--------------|-----------|
 |`A` record|yourdomain.com|1.2.3.4|
 |`MX` record|yourdomain.com|yourdomain.com|
 
