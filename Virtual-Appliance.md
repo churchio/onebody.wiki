@@ -36,8 +36,8 @@
 
 You should forward the following ports from the outside world if you intend to use this in production:
 
-|port|protocol|
-|--|-------------|
+|port|protocol     |
+|----|-------------|
 |80|http (Apache)|
 |25|smtp (Postfix)|
 
