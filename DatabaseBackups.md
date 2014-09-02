@@ -1,9 +1,17 @@
 This might not be the absolute best way to backup, but it is fairly fool-proof.
 
+If you installed with Docker, then:
+
 ```
-cd /var/www/apps/onebody/shared/db
-mysqldump -uroot -pyourpassword onebody > onebody.sql
-tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz .
+mysqldump -uroot -pyourpassword onebody > /var/data/onebody/files/onebody.sql
+tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/data/onebody/files
+```
+
+Otherwise:
+
+```
+mysqldump -uroot -pyourpassword onebody > /var/www/onebody/db/onebody.sql
+tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody/db/onebody.sql /var/www/onebody/public/system
 ```
 
 ## Restore
