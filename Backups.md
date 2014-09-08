@@ -6,7 +6,9 @@ To install Backup, simply install the `backup` gem:
 sudo gem install backup
 ```
 
-The beauty of Backup is the number of different `model components` which it provides.  For my backup configuration, I want both file and database backups, which are gzipped and encrypted before being stored locally and remotely (S3).  I also want to be notified via e-mail if a backup operation fails to succeed.  To create the model file for this desired backup configuration, I simply run:
+The beauty of Backup is the number of different `model components` which it provides.  For my backup configuration, I want both file and database backups, which are gzipped and encrypted before being stored locally and remotely (S3).  I also want to be notified via e-mail if a backup operation fails to succeed.
+
+To create the model file for this desired backup configuration, I simply run:
 
 ```
 backup generate:model --trigger onebody --archives --storages='local,s3' --compressor='gzip' --notifiers='mail' --databases='mysql' --encryptor='openssl'
