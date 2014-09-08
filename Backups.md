@@ -51,7 +51,7 @@ backup perform --trigger onebody
 
 The output here should be quite verbose, and it will be quite apparent if any problems were encountered.
 
-Before moving on, I would strongly urge you to try obtaining the backup you just made from S3 and validating that you can restore it in a development environment.  There is little point doing anything further if the backup you are making isn't complete and will not get you back up and running with minimal data loss should, for example, your server experience a drive failure.
+Before moving on, I would strongly urge you to try obtaining the backup you just made from S3 and validating that you can restore it in a development environment.  There is little point doing anything further if the backups you are making aren't complete and will not get you back up and running with minimal data loss should, for example, your server experience a drive failure.
 
 Assuming the manual backup was successful and you have verified that the backup being sent to S3 is good, you can go ahead and add a cronjob so that backups are taken on a routine schedule.  In my environment, I want backups to be taken daily at midnight (00:00).
 
