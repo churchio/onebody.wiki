@@ -25,7 +25,7 @@ Here are the specific changes I made, however mileage will most likely vary:
 * In the `archive` block, I added an `archive.add` for `/var/www/onebody/public/system`.  This will ensure that at minimum my user uploaded files will be backed up.  However, you could back up the entire `/var/www/onebody` directory if you prefer.  I also commented out the other generic `archive.add` and `archive.exclude` lines that were there by default.
 * In the `database` block, I added the necessary details for my MySQL configuration.  Note that you should either specify `db.socket` or `db.host` and `db.port`.
 * In the `store_with S3` block, I specified my AWS S3 details.  Note that I also added an explicit `s3.keep = 30` to ensure that old backups are rotated out to keep my AWS S3 bills down.
-* In the `encrypt_with` block, I updated `encryption.password` with a password to encrypt my backups with.  You will need to use this same password to decrypt the backups for restoral.
+* In the `encrypt_with` block, I updated `encryption.password` with a password to encrypt my backups with.  You will need to use this same password to decrypt the backups when needing to do a restore.
 * Lastly, I updated the `notify_by Mail` block to reflect my specific e-mail configuration.  I run Exim on my OneBody server, and as you can see most default lines were removed:
 
 ```
