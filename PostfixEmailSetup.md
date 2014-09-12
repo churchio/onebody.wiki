@@ -36,6 +36,11 @@ If that last line doesn't work, you may need to put `onebodymail@yourdomain.com`
 
 The size limit is to give messages a limit of about 25MB. Increase or decrease to fit your own need.
 
+If the follow line is in there, be sure to remove it, or it won't work:
+```
+mailbox_command = procmail -a "$EXTENSION"
+```
+
 Then:
 
 ```
