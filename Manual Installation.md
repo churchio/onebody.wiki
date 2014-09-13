@@ -103,6 +103,15 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Read the screens! If there are other dependencies you need, the Passenger install will tell you here. Don't move on until you see this process complete successfully.
 
+    **OR** for Ubuntu/Debian:
+    
+    Add the [Passenger package](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_add_apt_repo) from the Passenger developers at Phusion and then run: 
+
+    ```bash
+    sudo gem install passenger
+    sudo apt-get install libapache2-mod-passenger
+    ```
+
 13. Now write your Apache module config.
 
     Run the following command and copy the output:
