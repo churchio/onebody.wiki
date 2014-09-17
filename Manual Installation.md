@@ -210,7 +210,8 @@ RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 
 ### Version-Specific Information
 
-*3.2.0*
+**3.2.0**
+
 1. Set your "Default Country" in the admin dashboard Settings screen.
 2. Run the following rake task to set your country on all existing family records:
 
