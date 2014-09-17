@@ -207,3 +207,13 @@ RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 ```
 
 (Replace `3.1.1` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
+
+### Version-Specific Information
+
+*3.2.0*
+1. Set your "Default Country" in the admin dashboard Settings screen.
+2. Run the following rake task to set your country on all existing family records:
+
+      ```
+      RAILS_ENV=production bundle exec rake onebody:set_country
+      ```
