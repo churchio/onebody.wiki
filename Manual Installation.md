@@ -209,9 +209,9 @@ touch tmp/restart.txt
 
 (Replace `3.1.1` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
 
-### Version-Specific Information
+### Version-Specific Upgrade Information
 
-**3.2.0**
+#### 3.2.0
 
 Follow upgrade instructions above, then:
 
