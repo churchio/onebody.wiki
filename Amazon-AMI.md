@@ -8,3 +8,7 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 |ami-5fa0a91a|us-west-1 (N. California)|3.1.1          |
 
 ![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
+
+## Upgrading
+
+Use the same [instructions for upgrading a manual install](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade).
