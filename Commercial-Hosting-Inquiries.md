@@ -20,10 +20,6 @@ I intend to create a page on http://church.io pointing people to hosting options
 
 If there are more than one commercial option, I will do my best not to choose favorites.
 
-## Is OneBody Multi-Tenant?
+## Is OneBody Multitenant?
 
-Yes it is! Figuring out how to make it work is an exercise left to the reader, but I'll point you in the right direction:
-
-```
-rake -T onebody:sites
-```
+[[Yes it is!|Multitenancy]]
