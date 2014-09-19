@@ -6,3 +6,5 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 |------------|-------------------------|---------------|
 |ami-327dd45a|us-east-1 (N. Virginia)  |3.1.1          |
 |ami-5fa0a91a|us-west-1 (N. California)|3.1.1          |
+
+![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
