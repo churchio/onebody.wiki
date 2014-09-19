@@ -51,7 +51,7 @@ This should be fixed once Digital Ocean upgrades to Docker 1.1.2.
 To see your Rails logs:
 
 ```
-cd /var/data/onebody/files/logs
+cd /var/data/onebody/files/log
 tail -f production.log
 ```
 
