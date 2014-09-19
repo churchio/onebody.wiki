@@ -9,6 +9,11 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 
 ![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
 
+## Details
+
+* The AMI is built from a stock Ubuntu 14.04 AMI.
+* Username for logging in on the terminal is `ubuntu`.
+
 ## Upgrading
 
 Use the same [instructions for upgrading a manual install](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade).
