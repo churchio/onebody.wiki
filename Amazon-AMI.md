@@ -9,6 +9,11 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 
 ![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
 
+## Notes For EC2
+ * You will need to create a security rule to allow http web traffic  
+ * Then apply the security rule to your instance
+
+
 ## Details
 
 * The AMI is built from a stock Ubuntu 14.04 AMI.
