@@ -1,9 +1,3 @@
-h2. Settings
-
-h3. rake onebody:settings
-
-_No additional arguments._
-
 h2. Data
 
 h3. rake onebody:load_sample_data
