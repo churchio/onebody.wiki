@@ -24,7 +24,7 @@ This installation technique uses the Linux container technology [Docker](https:/
         docker build -t onebody .
         docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:create db:migrate
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
-        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c -e production
 
 3. Now visit your site at `http://IP_OF_YOUR_HOST` and set it up!
 
@@ -91,7 +91,7 @@ Last, check the log at `/var/data/onebody/files/log/production.log` to see if th
 
 **I changed a file in the `onebody` directory but it's not taking effect on the site.**
 
-That is because the running Docker container and the Docker image still have old copies of the files. To update the image and the container, follow the instructions in the next section labeled "Then rebuild the images and restart the containers".
+That is because the running Docker container and the Docker image still have old copies of the files. To update the image and the container, follow the instructions in step 3 of the next section.
 
 
 ## Upgrading OneBody
@@ -115,7 +115,7 @@ That is because the running Docker container and the Docker image still have old
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
         docker stop worker
         docker rm worker
-        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c -e production
 
 4. Check to see if there are any [version-specific upgrade notes](https://github.com/churchio/onebody/wiki/Manual-Installation#version-specific-upgrade-information) and follow the steps.
 
