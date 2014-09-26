@@ -92,7 +92,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
 
-12. Add the [Passenger package](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_add_apt_repo) from the Passenger developers at Phusion and then run: 
+12. Add the [Passenger APT repository](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_add_apt_repo) from Phusion (follow directions at that link) and then run: 
 
     ```bash
     sudo apt-get update
