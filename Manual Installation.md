@@ -92,45 +92,24 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
 
-12. Read [this help document about installing Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation).
-
-    Do *not* install the Passenger package provided by the Ubuntu repos using `apt-get` as it will install an older version of Ruby. Instead, do this:
+12. Add the [Passenger package](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_add_apt_repo) from the Passenger developers at Phusion and then run: 
 
     ```bash
-    sudo gem install passenger
-    sudo passenger-install-apache2-module
-    ```
-
-    Read the screens! If there are other dependencies you need, the Passenger install will tell you here. Don't move on until you see this process complete successfully.
-
-    **OR** for Ubuntu/Debian:
-    
-    Add the [Passenger package](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_add_apt_repo) from the Passenger developers at Phusion and then run: 
-
-    ```bash
-    sudo gem install passenger
+    sudo apt-get update
     sudo apt-get install libapache2-mod-passenger
-    ```
-
-13. Now write your Apache module config.
-
-    Run the following command and copy the output:
-
-    ```bash
-    passenger-install-apache2-module --snippet
-    ```
-
-    Now, create a new file in `/etc/apache2/conf-enabled/passenger.conf` or `/etc/apache2/conf.d/passenger.conf` and paste the snippet you copied.
-
-    Now restart Apache:
-
-    ```bash
+    sudo a2enmod passenger
     sudo service apache2 restart
     ```
 
-    Before you continue, make sure passenger is loaded by typing: `apachectl -M | grep passenger`. If you don't see "passenger_module", then don't continue on, as Passenger isn't loading properly. Consult the Passenger install guide for further help.
+    Then, to make sure all that worked, run the following command:
 
-14. Next we need to edit the default vhost (or create a new vhost) and point the `DocumentRoot` to the `onebody/public` folder.
+    ```bash
+    apachectl -M
+    ```
+
+    You should see `passenger_module` in the list. If you don't, go back, read the Passenger documentation, and try again.
+
+13. Next we need to edit the default vhost (or create a new vhost) and point the `DocumentRoot` to the `onebody/public` folder.
 
     For Ubuntu/Debian, that looks something like this: `vim /etc/apache2/sites-available/default` or `vim /etc/apache2/sites-available/000-default.conf` and change the DocumentRoot to be `/var/www/onebody/public`.
 
@@ -140,7 +119,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
         XSendFile On
         XSendFilePath /var/www/onebody/public/system
 
-15. Now enable the xsendfile Apache module and restart Apache:
+14. Now enable the xsendfile Apache module and restart Apache:
 
     ```bash
     sudo a2enmod xsendfile
@@ -153,11 +132,11 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     Oh, and a few more things:
 
-16. Pick a path in the [[EmailSetup]] page to set up incoming and outgoing email.
+15. Pick a path in the [[EmailSetup]] page to set up incoming and outgoing email.
 
     Incoming and outgoing email is a **must** for group interaction and person-to-person communication. Also, since signing up with the system sends an email, sign-up will fail for new users until this is complete.
 
-17. Write the user crontab:
+16. Write the user crontab:
 
     ```bash
     RAILS_ENV=production bundle exec whenever -w
@@ -165,11 +144,11 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     This is necessary for a whole lot of things (you can see what it wrote by typing `crontab -e`) such as incoming email, printed directory job, group membership updates, etc.
 
-18. Set up DNS on your domain so you can use `members.mychurch.org` instead of `111.222.333.444`.
+17. Set up DNS on your domain so you can use `members.mychurch.org` instead of `111.222.333.444`.
 
     You just need an `A` record pointing your domain to your IP address. It's pretty simple.
 
-19. Get an SSL certificate and:
+18. Get an SSL certificate and:
 
     1. Setup Apache to only serve OneBody on SSL port 443.
     2. Redirect non-SSL traffic to the secure site.
