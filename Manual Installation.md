@@ -48,7 +48,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
-    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.1.1` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
+    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.2.0` (that is the latest version as of the last time Tim remembered to update this page, but may not be *the* latest, so check out a [list of releases here](https://github.com/churchio/onebody/releases)).
 
 5. Make sure Apache will be able to write tmp files and logs and such:
 
@@ -180,13 +180,13 @@ Also ensure that ImageMagick is installed:
 ```bash
 cd /var/www/onebody
 git fetch origin
-git checkout 3.1.1
+git checkout 3.2.0
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
 ```
 
-(Replace `3.1.1` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
+(Replace `3.2.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
 
 ### Version-Specific Upgrade Information
 
