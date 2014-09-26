@@ -211,6 +211,10 @@ touch tmp/restart.txt
 
 ### Version-Specific Upgrade Information
 
+#### 3.1.0
+
+If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See [secrets.yml.example](https://github.com/churchio/onebody/blob/master/config/secrets.yml.example).
+
 #### 3.2.0
 
 Follow upgrade instructions above, then:
