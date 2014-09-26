@@ -28,7 +28,7 @@ Here's how we tag and build a new release of OneBody:
     git push --tags
     ```
 
-7. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with notable changes (I usually use `git log previous..current` to see list of all changes):
+7. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with changes you put in `RELEASES.md`:
 
 8. Build the OVF:
 
