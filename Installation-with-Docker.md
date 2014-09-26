@@ -96,28 +96,34 @@ That is because the running Docker container and the Docker image still have old
 
 ## Upgrading OneBody
 
-Replace `NEW_VERSION_NUMBER` below with the latest version number from the [Releases page](https://github.com/churchio/onebody/releases).
+1. Back up your data in `/var/data/onebody` somewhere safe.
 
-```
-cd onebody
-git fetch origin
-git checkout NEW_VERSION_NUMBER
-```
+2. Get the latest code:
 
-If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See `secrets.yml.example`.
+        cd onebody
+        git fetch origin
+        git checkout NEW_VERSION_NUMBER
 
-**Then rebuild the images and restart the containers:**
+    Replace `NEW_VERSION_NUMBER` above with the latest version number from the [Releases page](https://github.com/churchio/onebody/releases).
 
-```
-docker build -t onebody .
-docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
-docker stop server
-docker rm server
-docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
-docker stop worker
-docker rm worker
-docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
-```
+3. Dispose of the old Docker containers and build new ones.
+
+        docker build -t onebody .
+        docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
+        docker stop server
+        docker rm server
+        docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
+        docker stop worker
+        docker rm worker
+        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c
+
+4. Check to see if there are any [version-specific upgrade notes](https://github.com/churchio/onebody/wiki/Manual-Installation#version-specific-upgrade-information) and follow the steps.
+
+    For commands that require rake, you can't just run those directly. You need to instead be in a temporary docker container, like this:
+
+        docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
+        $ cd /var/www/onebody
+        $ rake command goes here
 
 ## Getting a shell prompt "inside" the container
 
@@ -125,6 +131,7 @@ Actually, you can't. But you can create a new, temporary container and get a bas
 
 ```
 docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
+onebody@720ea80a0be5:~$ cd /var/www/onebody
 onebody@720ea80a0be5:/var/www/onebody$ bundle exec rails console
 irb(main):001:0> Person.first.email
 => "tim@timmorgan.org"
