@@ -181,6 +181,7 @@ Also ensure that ImageMagick is installed:
 cd /var/www/onebody
 git fetch origin
 git checkout 3.2.0
+bundle install
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
