@@ -49,7 +49,7 @@ Here's how we tag and build a new release of OneBody:
 
     Copy the AMI identifiers and update the [[Amazon AMI]] wiki page.
 
-10. Update the [[ManualInstallation]] page with the latest version number (there are two places where the version number is shown on that page).
+10. Update the [[Manual Installation]] page with the latest version number (there are two places where the version number is shown on that page).
 
 11. Announce on:
 
