@@ -217,11 +217,10 @@ If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` t
 
 #### 3.2.0
 
-Follow upgrade instructions above, then:
+1. Be sure you are upgrading from a OneBody version of 3.0.0 or later. If you are upgrading from a version in the 2.x series, you will need to *first* completely upgrade to 3.0.0, *then* upgrade to this version.
 
-1. Set your "Default Country" in the admin dashboard Settings screen.
-2. Run the following rake task to set your country on all existing family records:
+2. Follow upgrade instructions above, then:
+  1. Set your "Default Country" in the admin dashboard Settings screen.
+  2. Run the following rake task to set your country on all existing family records:
 
-      ```
-      RAILS_ENV=production bundle exec rake onebody:set_country
-      ```
+          RAILS_ENV=production bundle exec rake onebody:set_country
