@@ -12,7 +12,7 @@ This installation technique uses the Linux container technology [Docker](https:/
 
         apt-get install -y ruby
         git clone git://github.com/churchio/onebody.git && cd onebody
-        git checkout 3.1.1
+        git checkout 3.2.0
         script/docker/bootstrap
 
     The bootstrap command does roughly the following (in case you want/need to run the commands yourself):
