@@ -14,6 +14,9 @@ This installation technique uses the Linux container technology [Docker](https:/
         git clone git://github.com/churchio/onebody.git && cd onebody
         git checkout 3.2.0
         script/docker/bootstrap
+        docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody rake db:seed
+
+    That last command wouldn't normally be needed, but we forgot to include it in the 3.2.0 release. :(
 
     The bootstrap command does roughly the following (in case you want/need to run the commands yourself):
 
