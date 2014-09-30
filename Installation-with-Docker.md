@@ -111,7 +111,11 @@ That is because the running Docker container and the Docker image still have old
 
 3. Dispose of the old Docker containers and build new ones.
 
+        docker stop server
+        docker stop worker
+        docker stop onebody-data
         docker build -t onebody .
+        docker start onebody-data
         docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
         docker stop server
         docker rm server
