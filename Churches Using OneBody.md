@@ -2,6 +2,7 @@ Hey, we're trying to get a list of some churches here who use OneBody. Just add 
 
 |Name                                                   |Primary Location            |Approx. Weekly Attendance|
 |-------------------------------------------------------|----------------------------|---|
+|All Saints Church (http://allsaints-church.com)        |Akron, Pennsylvania (USA)   |100|
 |[Cedar Ridge Christian Church](http://cedarridgecc.com)|Broken Arrow, Oklahoma (USA)|800|
 |Classical Conversations OK BA W                        |Broken Arrow, Oklahoma (USA)|200|
 |[Trinity Church](http://trinitychurchlongisland.com)   |Huntington, NY (USA)|110|
