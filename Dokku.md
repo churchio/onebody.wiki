@@ -4,8 +4,10 @@ First, create a new Droplet with at least 1 GB memory, using the "Dokku" one-cli
 ssh root@IP_ADDRESS_OF_YOUR_HOST
 ssh-keygen
 cat ~/.ssh/id_rsa.pub | sshcommand acl-add dokku root
-cd /var/lib/dokku/plugins
-git clone https://github.com/Kloadut/dokku-md-plugin mariadb
+cd /var/lib/dokku/plugins/
+git clone --recursive https://github.com/Kloadut/dokku-md-plugin mariadb
+cd mariadb/dockerfiles
+git checkout master
 dokku plugins-install
 cd
 git clone git://github.com/churchio/onebody.git
