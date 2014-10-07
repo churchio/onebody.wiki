@@ -12,6 +12,7 @@ http://church.io
 * Read the [README](http://github.com/seven1m/onebody/blob/master/README.md)
 * [IRC](https://webchat.freenode.net/?channels=#church.io)
 * [Google Group](http://groups.google.com/group/churchio)
+* [Help Guides](http://church.io/onebody/help)
 
 ## Development
 
