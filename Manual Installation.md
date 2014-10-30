@@ -84,7 +84,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
     (You can use `bundle exec rake secret` to generate a new random secret that you can copy and paste into the secrets.yml file, or just make up something really long and random by smashing your head on the keyboard.)
 
-10. `RAILS_ENV=production bundle exec rake db:migrate`
+10. `RAILS_ENV=production bundle exec rake db:migrate db:seed`
 
     Watch the output! Don't move on if you see an error on the screen.
 
