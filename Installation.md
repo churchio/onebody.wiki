@@ -6,7 +6,7 @@ We currently have several different ways to install OneBody. Choose your own pat
 |[[Docker|Installation with Docker]]|Moderate|~ 10mins|Fast, minimal typing|Difficult to debug without previous Docker experience|
 |[[Manual|Manual Installation]]|Advanced|~ 1hr|Full control|Lots of typing, waiting, and possibly Googling errors|
 |[[Capistrano|Deployment with Capistrano]]|Advanced|~ 30mins|Automate your deployment and future upgrades|Must have experience with Capistrano|
-|[[Amazon AMI]]|Easy|~ 5mins|Leverage Amazon's infrastructure|?|
+|[[Amazon AMI]]|Easy|~ 5mins|Leverage Amazon's infrastructure|Amazon's infrastructure can be confusing|
 |[[OVF (VirtualBox/VMWare)|Virtual Appliance]]|Easy|~ 2mins*|Zero typing!|Huge (1GB) file that can take about 15mins to download over a 10Mbps connection|
 
 *not counting the time to download the file
