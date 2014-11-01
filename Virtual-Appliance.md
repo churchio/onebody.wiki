@@ -1,4 +1,4 @@
-**EXPERIMENTAL Guys, I (Tim) don't know a lot about VirtualBox/VMWare in production, so I recommend you do some reading about it. If you have experience, please ping us and let us know the best way to deploy an OVF in production. ESXi? Are there hosting options for VMWare/VirtualBox?**
+**NOTE: We assume you'll be installing our OVF in your existing virtualization infrastructure. If you don't have any, then this may not be what you're looking for...**
 
 1. Download and install [VirtualBox](https://www.virtualbox.org/) or some other hypervisor technology that supports [Open Virtualization Format (OVF)](http://en.wikipedia.org/wiki/Open_Virtualization_Format), such as VMWare Workstation or ESX. You can find a list of software that supports OVF [here](https://en.wikipedia.org/wiki/Open_Virtualization_Format#Industry_support).
 
