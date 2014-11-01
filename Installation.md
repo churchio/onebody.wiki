@@ -3,7 +3,7 @@ We currently have several different ways to install OneBody. Choose your own pat
 |Method|Difficulty|Time Needed|Advantage|
 |------|----------|-----------|---------|
 |[DigitalOcean (automated)](http://installer.71m.us/install?url=https%3A%2F%2Fgithub.com%2Fchurchio%2Fonebody)|Easy|~ 10mins|Just two clicks|
-|[[Amazon AMI]]|Easy|~ 5mins|Leverage Amazon's infrastructure|
+|[[Amazon EC2 (AMI)|Amazon AMI]]|Easy|~ 5mins|Leverage Amazon's infrastructure|
 |[[OVF (VirtualBox/VMWare)|Virtual Appliance]]|Easy|~ 5mins*|Use your existing virtualization infrastructure|
 |[[Docker|Installation with Docker]]|Moderate|~ 10mins|Fast, minimal typing, great if you know Docker|
 |[[Manual|Manual Installation]]|Advanced|~ 1hr|Full control over your machine|
