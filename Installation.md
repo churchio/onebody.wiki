@@ -18,3 +18,11 @@ If you're not sure which way to go, or if you have any trouble, [jump in IRC](ht
 OneBody needs to be installed on a server with at least 1 GB of memory and enough free disk space to accommodate your community's needs. We recommend at least 1 GB of disk space per 100 users, but your needs may be different. (The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.)
 
 Unfortunately, OneBody **cannot be installed on "shared hosting"** due to the very specific software requirements. You'll need a dedicated server or Virtual Private Server (VPS) to get everything running. We recommend DigitalOcean, Amazon EC2, or your own in-house hardware.
+
+## How to Upgrade
+
+|Installation Method|How to Upgrade|
+|-------------------|--------------|
+|DigitalOcean, Amazon EC2, OVF, Manual|[instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
+|Docker|[special instructions for rebuilding your Docker container](https://github.com/churchio/onebody/wiki/Installation-with-Docker#upgrading-onebody)|
+|Capistrano|`cap deploy` :-)|
