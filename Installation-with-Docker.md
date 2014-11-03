@@ -120,10 +120,8 @@ That is because the running Docker container and the Docker image still have old
         docker build -t onebody .
         docker start onebody-data
         docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:migrate
-        docker stop server
         docker rm server
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
-        docker stop worker
         docker rm worker
         docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c -e production
 
