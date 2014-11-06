@@ -13,6 +13,10 @@ We currently have several different ways to install OneBody. Choose your own pat
 
 If you're not sure which way to go, or if you have any trouble, [jump in IRC](https://webchat.freenode.net/?channels=#church.io) and ask for help!
 
+## Unofficial Hosting Options
+
+* [Terminal.com Snapshot](https://www.terminal.com/snapshot/f462ad11768565ed5ed2ed6d2b036fb6b92dce8424764ef1642a11e68cb0f47d) - Run OneBody in your own Terminal.com computing environment
+
 ## Hardware Requirements
 
 OneBody needs to be installed on a server with at least 1 GB of memory and enough free disk space to accommodate your community's needs. We recommend at least 1 GB of disk space per 100 users, but your needs may be different. (The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.)
