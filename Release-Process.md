@@ -2,7 +2,7 @@ Here's how we tag and build a new release of OneBody:
 
 1. Update the `VERSION` file in the root of the repo with the new version number. Commit that with the message "Release x.x.x" (where `x.x.x` is the version number).
 
-2. Update the `RELEASES.md` file in the root of the repo with a broad overview of features and bug fixes, and (if applicable) any release-specific upgrade instructions. (I usually use `git log previous..current` to see list of all changes.)
+2. Update the `RELEASES.md` file in the root of the repo with a broad overview of features and bug fixes, and (if applicable) any release-specific upgrade instructions. (I usually use `git log previous..HEAD --oneline` to see list of all changes.)
 
 3. Update the version number in the packer config in `build/packer.json` so that the Amazon AMI has the proper name.
 
