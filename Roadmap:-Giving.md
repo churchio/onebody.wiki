@@ -2,10 +2,12 @@ We're dialoguing about the best way to incorporate giving functionality into One
 
 ***
 ## Basic Requirements
-* OneBody's host needs to support SSL to accept online payments.
-* A member should be able to make a donation through OB
-* An administrator should be able to reconcile payments.
+* An Administrator should be able to record donations of cash and cheque(s)
+* A member should be able to make an online donation through OB
+* An administrator should be able to view and reconcile payments.
+
 * The solution needs to support mobile devices (can do currently through responsive design)
+* OneBody's host needs to support SSL to accept online payments.
 
 Different churches have different approaches and emphases on giving.
 
@@ -68,7 +70,6 @@ A potential flow might be:
 The following reports have been identified:
 
 * Transaction Listing.
-
 
 
 Outside of the reconciliation process per se, the following functions have been identified:
