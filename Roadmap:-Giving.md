@@ -3,7 +3,9 @@ We're dialoguing about the best way to incorporate giving functionality into One
 ***
 ## Basic Requirements
 * OneBody's host needs to support SSL to accept online payments.
-* The solution needs to support mobile devices
+* A member should be able to make a donation through OB
+* An administrator should be able to reconcile payments.
+* The solution needs to support mobile devices (can do currently through responsive design)
 
 Different churches have different approaches and emphases on giving.
 
@@ -22,10 +24,10 @@ Processor | Fee
 ------------ | -------------
 simpledonation.com | $44 per month 
 paypal.com | 3.4% + 45c per transaction
-stripe.com | 2.9% + 30c per transaction (and there's a gem)
+stripe.com | 2.9% + 30c per transaction
 eway.co.uk(nz) | $15 per month + 10c per transaction
 
-We might need to support a couple of providers to get good coverage.
+We might need to support a couple of providers to get good coverage. Maybe just one initally to see if it takes off.
 
 ### How might a giving/tithing process work?
 
@@ -61,7 +63,13 @@ A potential flow might be:
 4. The reconciliation file is loaded to OneBody
 5. A process is run to "auto-match" transactions
 6. Errors get resolved
-7. Various transaction listing reports can then run, if required (I need some more detail on what happens with these reports)
+
+**Reporting**
+The following reports have been identified:
+
+* Transaction Listing.
+
+
 
 Outside of the reconciliation process per se, the following functions have been identified:
 * Refunding - Using the administration page, you can also initiate a refund. (Process: To be Documented.)
