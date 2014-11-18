@@ -50,6 +50,7 @@ We know OneBody has been downloaded for use in the following countries (language
 * Spanish
 * Portugal
 * Romania
+* Netherlands
 
 Some of the more common payment providers for these countries are: 
 
