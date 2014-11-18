@@ -68,6 +68,7 @@ Since I'm looking at Stripe, I'm planning on purchasing and reviewing the book [
 
 **Reporting**
 The following reports have been identified:
+
 * Transaction Listing
 
 **User Security**
