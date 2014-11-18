@@ -2,14 +2,9 @@ We're dialoguing about the best way to incorporate giving functionality into One
 
 ***
 ## Basic Requirements
-* An Administrator should be able to record donations of cash and cheque(s)
-* A member should be able to make an online donation through OB
+* A member should be able to make an online donation
+* An administrator should be able to record donations of cash and cheque(s)
 * An administrator should be able to view and reconcile payments.
-
-* The solution needs to support mobile devices (can do currently through responsive design)
-* OneBody's host needs to support SSL to accept online payments.
-
-Different churches have different approaches and emphases on giving.
 
 ### Payment Processors
 We need to support different payment methods in different countries. Probably the best way to do this is to recommend that a church signs up with a payment provider.
@@ -31,15 +26,17 @@ eway.co.uk(nz) | $15 per month + 10c per transaction
 
 We might need to support a couple of providers to get good coverage. Maybe just one initally to see if it takes off.
 
+Once you start getting into Online Payments, you need to be aware of PCI-DSS compliance (the process of securing credit cards for payments. This article explains it well.
+
 ### How might a giving/tithing process work?
 
 There are two actors in the process:
-a) a user who makes the donation
+a) a member, who makes the donation
 b) an administrator, who reconciles the online payment
 
 #### User makes a donation
-1. User signs in to OneBody
-2. User navigates to make a donation
+1. Member signs in to OneBody
+2. Member navigates to make a donation
 3. OneBody retrieves merchant detail and  tithe number to link payments to account
 4. User chooses amount and frequency(?)
 5. OneBody sends request to payment processor with the following details:
@@ -50,7 +47,7 @@ b) an administrator, who reconciles the online payment
   * CVV details
   * Name on Card
   * Any reference fields that might be required
-6. Payment Processor Recieves Request - Approves or Declines
+6. Payment Processor Receives Request - Approves or Declines
 7. Payment Processor sends result back to OneBody
 
 #### Administrator reconciles the Online Payment
@@ -75,6 +72,11 @@ The following reports have been identified:
 Outside of the reconciliation process per se, the following functions have been identified:
 * Refunding - Using the administration page, you can also initiate a refund. (Process: To be Documented.)
 * Giving Certificates - Create a tax-authority approved "certificate" (printed record of donations) for each giving period (eg quarterly/yearly). OneBody should also keep a copy of the data that was used to create the certificate.
+
+### Other
+* The solution needs to support mobile devices (can do currently through responsive design)
+* OneBody's host needs to support SSL to accept online payments.
+* Different churches have different approaches and emphases on giving. 
 
 ### To be discussed
 * Recurring payments (how are these handled through payment providers - Should we support them?)
