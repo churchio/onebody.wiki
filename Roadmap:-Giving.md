@@ -77,16 +77,16 @@ The following reports have been identified:
 * For Custom Reports, I'm envisaging a new category (Finance). You'd have to have the Finance Reporter and Manage Reports permissions to be able to create a financial report.
 
 ### (incomplete) Wireframes
-
+---
 **Setup**
 ![Setup](http://i.imgur.com/FjT69FI.png)
 
 **Batch Entry**
 
-[Batch Entry](http://i.imgur.com/14cBBWL.png)
+![Batch Entry](http://i.imgur.com/14cBBWL.png)
 
 **Online Payment**
-[Online Payment](http://imgur.com/eey7CgB)
+![Online Payment](http://imgur.com/eey7CgB)
 
 ### Other
 Outside of the reconciliation process per se, the following functions have been identified:
