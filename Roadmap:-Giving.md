@@ -86,7 +86,8 @@ The following reports have been identified:
 ![Batch Entry](http://i.imgur.com/14cBBWL.png)
 
 **Online Payment**
-![Online Payment](http://imgur.com/eey7CgB)
+
+![Online Payment](http://imgur.com/eey7CgB.png)
 
 ### Other
 Outside of the reconciliation process per se, the following functions have been identified:
