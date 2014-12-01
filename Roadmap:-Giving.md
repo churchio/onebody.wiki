@@ -81,6 +81,7 @@ The following reports have been identified:
 Some (very incomplete) wireframes to help flesh out the detail.
 
 **Setup**
+
 ![Setup](http://i.imgur.com/FjT69FI.png)
 
 **Batch Entry**
