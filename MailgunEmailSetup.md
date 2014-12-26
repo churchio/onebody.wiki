@@ -6,11 +6,13 @@ In the Mailgun web interface:
 
 1. Create a domain. Make sure it matches exactly the domain you use for your OneBody website, e.g. if your OneBody site is members.mychurch.com, then your Mailgun email domain should also be members.mychurch.com. If you want to live dangerously, you can set it differently, but you'll need to [set your OneBody email_host](https://github.com/churchio/onebody/commit/6f531e1cd1301d1f26cab281de5402b71a97382f) to match.
 
-2. Create a priority 0 "catchall" route in Mailgun that forwards to `http://members.mychurch.com/emails.mime`. The final route should look like this:
+1. After creating a domain in Mailgun go through the steps that mailgun provides in **Add Sending & Tracking DNS Records**. You can add all three types (TXT, CNAME, MX). 
+
+1. Create a priority 0 "catchall" route in Mailgun (this is in the routes section of Mailgun) that forwards to `http://members.mychurch.com/emails.mime`. The final route should look like this:
 
         0 	catch_all() 	forward("http://members.mychurch.com/emails.mime")
 
-3. Under the "Domain information" section, take note of your SMTP Login and Password information.
+1. Under the "Domain information" section, take note of your SMTP Login and Password information.
 
 Finally, on your OneBody server:
 
