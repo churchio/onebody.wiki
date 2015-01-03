@@ -46,3 +46,4 @@ Finally, on your OneBody server:
 * Use the Mailgun "Logs" tab to see if there are any error messages.
 * Ensure your `config/email.yml` file is formatted properly. Indentation should use two spaces (no tabs).
 * Make sure to restart your server for the changes to take effect.
+* If you are using **digital ocean** make sure to not input your domain name when adding DNS records which is different from the instructions that mailgun provides. read this [article](http://code.krister.ee/mailgun-digitalocean/) for more detailed information on getting mailgun and digital ocean set up.
