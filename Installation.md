@@ -30,3 +30,4 @@ Unfortunately, OneBody **cannot be installed on "shared hosting"** due to the ve
 |DigitalOcean, Amazon EC2, OVF, Manual|[instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
 |Docker|[special instructions for rebuilding your Docker container](https://github.com/churchio/onebody/wiki/Installation-with-Docker#upgrading-onebody)|
 |Capistrano|`cap deploy` :-)|
+|*copy your data*|[[Upgrade by Copying Data]]|
