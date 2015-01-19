@@ -2,7 +2,7 @@ You may find yourself in the situation of wanting/needing to install OneBody fro
 
 You can just copy it over! Here's what to do:
 
-1. [[Install OneBody]] anew.
+1. [[Install OneBody|Installation]] anew.
 
 2. Copy your database over. Full instructions for that are a google search away, but might look something like this: `mysqldump -uroot onebody > onebody.sql`, copy the file to the new server, then `mysql -uroot onebody < onebody.sql`.
 
