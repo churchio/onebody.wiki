@@ -1,25 +1,27 @@
 Here's how we tag and build a new release of OneBody:
 
-1. Update the `VERSION` file in the root of the repo with the new version number. Commit that with the message "Release x.x.x" (where `x.x.x` is the version number).
+1. Update the `VERSION` file in the root of the repo with the new version number.
 
 2. Update the `RELEASES.md` file in the root of the repo with a broad overview of features and bug fixes, and (if applicable) any release-specific upgrade instructions. (I usually use `git log previous..HEAD --oneline` to see list of all changes.)
 
 3. Update the version number in the packer config in `build/packer.json` so that the Amazon AMI has the proper name.
 
-4. Tag the release:
+4. Commit with the message "Release x.x.x" (where `x.x.x` is the version number).
+
+5. Tag the release:
 
     ```bash
     git tag x.x.x -m "Release x.x.x"
     ```
 
-5. Push to GitHub:
+6. Push to GitHub:
 
     ```bash
     git push
     git push --tags
     ```
 
-6. Point the "stable" tag to the latest tag:
+7. Point the "stable" tag to the latest tag:
 
     ```bash
     git tag -d stable
@@ -28,9 +30,9 @@ Here's how we tag and build a new release of OneBody:
     git push --tags
     ```
 
-7. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with changes you put in `RELEASES.md`:
+8. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with changes you put in `RELEASES.md`:
 
-8. Build the OVF:
+9. Build the OVF:
 
     ```bash
     cd build
@@ -39,7 +41,7 @@ Here's how we tag and build a new release of OneBody:
 
     Now zip the resulting files with the name `onebody-x.x.x.zip` and push to the [downloads.church.io](http://downloads.church.io) site.
 
-9. Build the AMI:
+10. Build the AMI:
 
     ```bash
     AWS_ACCESS_KEY=your-access-key AWS_SECRET_KEY=your-access-secret packer build -debug -only=amazon-ebs packer.json
@@ -49,9 +51,9 @@ Here's how we tag and build a new release of OneBody:
 
     Copy the AMI identifiers and update the [[Amazon AMI]] wiki page.
 
-10. Update the [[Manual Installation]] page with the latest version number (there are two places where the version number is shown on that page).
+11. Update the [[Manual Installation]] page with the latest version number (there are two places where the version number is shown on that page).
 
-11. Announce on:
+12. Announce on:
 
     * [Twitter](https://twitter.com/church_io)
     * [Google Group](http://groups.google.com/group/churchio)
