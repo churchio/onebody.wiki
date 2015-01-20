@@ -10,6 +10,7 @@ http://church.io
 
 * Check out the wiki [page index](https://github.com/churchio/onebody/wiki/_pages)
 * Read the [README](http://github.com/seven1m/onebody/blob/master/README.md)
+* [Gitter Chat](https://gitter.im/churchio/onebody)
 * [IRC](https://webchat.freenode.net/?channels=#church.io)
 * [Google Group](http://groups.google.com/group/churchio)
 * [Help Guides](http://church.io/onebody/help)
