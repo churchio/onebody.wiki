@@ -38,6 +38,7 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 * Highlight Service Times
 * Statistics Gathering (monitor which events people go to, to see which ones lead to the most conversions, then optimize these)
 * Integration with Planning Center Online (PCO) - http://get.planningcenteronline.com/
+* Multi-Church Collaboration (possibly via sharing one installation, or otherwise connecting churches for communication, event planning, etc.)
 
 
 ## Things We Won't Do
