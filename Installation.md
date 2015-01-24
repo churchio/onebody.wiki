@@ -25,6 +25,8 @@ Unfortunately, OneBody **cannot be installed on "shared hosting"** due to the ve
 
 ## How to Upgrade
 
+Based on how you chose to **install** OneBody, there is a different method for how you should go about upgrading your installation.
+
 |Installation Method|How to Upgrade|
 |-------------------|--------------|
 |DigitalOcean, Amazon EC2, OVF, Manual|[instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
