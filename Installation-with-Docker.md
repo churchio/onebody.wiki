@@ -135,7 +135,9 @@ That is because the running Docker container and the Docker image still have old
 
 ## Getting a shell prompt "inside" the container
 
-Actually, you can't. But you can create a new, temporary container and get a bash prompt inside that. Since you have access to the same database and same shared files, it's virtually the same.
+You can use `docker exec`, or you can create a new, temporary container and get a bash prompt inside that. Since you have access to the same database and same shared files, it's virtually the same.
+
+Here's how:
 
 ```
 docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody bash
