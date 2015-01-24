@@ -2,7 +2,9 @@ Operating System: Linux (Ubuntu recommended)
 
 This installation technique uses the Linux container technology [Docker](https://www.docker.com/).
 
-**There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).**
+**I do not recommend this install technique unless you are willing to learn how to use Docker and [read the docs](https://docs.docker.com/userguide/).** 
+
+There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).
 
 1. Get a dedicated server or Virtual Private Server (VPS) running 64-bit Ubuntu Linux and install Docker on it. Make sure it has at least **1 GB of RAM** (I haven't seen 512 MB option work yet, though it may be possible).
 
@@ -135,7 +137,7 @@ That is because the running Docker container and the Docker image still have old
 
 ## Getting a shell prompt "inside" the container
 
-You can use `docker exec`, or you can create a new, temporary container and get a bash prompt inside that. Since you have access to the same database and same shared files, it's virtually the same.
+You can use [docker exec](https://docs.docker.com/reference/commandline/cli/#exec), or you can create a new, temporary container and get a bash prompt inside that. Since you have access to the same database and same shared files, it's virtually the same.
 
 Here's how:
 
