@@ -191,13 +191,9 @@ touch tmp/restart.txt
 
 ### Version-Specific Upgrade Information
 
-#### Upgrading to 3.2.0 or 3.3.0
+#### Upgrading to 3.3.0
 
 *No additional instructions*
-
-#### Upgrading to 3.1.0
-
-If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See [secrets.yml.example](https://github.com/churchio/onebody/blob/master/config/secrets.yml.example).
 
 #### Upgrading to 3.2.0
 
@@ -208,3 +204,7 @@ If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` t
   2. Run the following rake task to set your country on all existing family records:
 
           RAILS_ENV=production bundle exec rake onebody:set_country
+
+#### Upgrading to 3.1.0
+
+If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See [secrets.yml.example](https://github.com/churchio/onebody/blob/master/config/secrets.yml.example).
