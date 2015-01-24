@@ -1,4 +1,4 @@
-We currently have several different ways to install OneBody. Choose your own path:
+We have many different ways to install OneBody, based on your expertise/needs. Choose your own path:
 
 |Method|Difficulty|Time Needed|Advantage|
 |------|----------|-----------|---------|
