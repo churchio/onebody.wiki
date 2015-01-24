@@ -191,11 +191,11 @@ touch tmp/restart.txt
 
 ### Version-Specific Upgrade Information
 
-#### Upgrading to 3.3.0
+#### Upgrading from 3.2.0 to 3.3.0
 
 *No additional instructions*
 
-#### Upgrading to 3.2.0
+#### Upgrading from 3.1.0 to 3.2.0
 
 1. Be sure you are upgrading from a OneBody version of 3.0.0 or later. If you are upgrading from a version in the 2.x series, you will need to *first* completely upgrade to 3.0.0, *then* upgrade to this version.
 
@@ -205,6 +205,6 @@ touch tmp/restart.txt
 
           RAILS_ENV=production bundle exec rake onebody:set_country
 
-#### Upgrading to 3.1.0
+#### Upgrading from 3.0.0 to 3.1.0
 
-If upgrading from version 3.0.0 to 3.1.x, you'll need to add `secret_key_base` to your `secrets.yml` file. See [secrets.yml.example](https://github.com/churchio/onebody/blob/master/config/secrets.yml.example).
+You need to add `secret_key_base` to your `secrets.yml` file. See [secrets.yml.example](https://github.com/churchio/onebody/blob/master/config/secrets.yml.example) for an example.
