@@ -32,4 +32,5 @@ Based on how you chose to **install** OneBody, there is a different method for h
 |DigitalOcean, Amazon EC2, OVF, Manual|[instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
 |Docker|[special instructions for rebuilding your Docker container](https://github.com/churchio/onebody/wiki/Installation-with-Docker#upgrading-onebody)|
 |Capistrano|`cap deploy` :-)|
-|*copy your data*|[[Upgrade by Copying Data]]|
+
+Alternatively, if you'd rather install OneBody from a fresh download (using any of the techniques at the top of this page), you can then [[Upgrade by Copying Data]] from your old install to the new one.
