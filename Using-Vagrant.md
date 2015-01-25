@@ -11,7 +11,9 @@ Vagrant is free and runs on Windows, Mac, and Linux.
 5. In your host terminal, change to the project directory: `cd onebody`
 6. Run vagrant: `vagrant up`
 
-Now visit the site running in development mode at http://localhost:8080.
+## View the App in Your Browser
+
+Visit the site running in development mode at [localhost:8080](http://localhost:8080).
 
 ## Use Your Editor
 
