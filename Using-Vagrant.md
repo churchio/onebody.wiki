@@ -2,7 +2,7 @@ Vagrant is great. With it you can easily get OneBody running on your local PC or
 
 Vagrant is free and runs on Windows, Mac, and Linux.
 
-## Install Vagrant
+## Install Vagrant and Launch the App
 
 1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). It's free and it runs on Windows, Mac, and Linux.
 2. Install [Vagrant](http://www.vagrantup.com/downloads) on your host machine.
