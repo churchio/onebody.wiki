@@ -17,9 +17,9 @@ Vagrant is free and runs on Windows, Mac, and Linux.
 
 Visit the site running in development mode at [localhost:8080](http://localhost:8080).
 
-## Use Your Editor
+## Use Your Favorite Editor
 
-You can use your favorite text editor to make changes inside the `onebody` directory. Changes should show in your browser after refreshing.
+You can use your favorite text editor to make changes inside the `onebody` directory **on your host machine** (no need to edit anything "inside" the running VM). Changes should show in your browser after refreshing.
 
 ## Updating Gems & Running Migrations
 
