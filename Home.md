@@ -8,20 +8,20 @@ http://church.io
 
 ### Where to Get Help
 
-* Check out the wiki [page index](https://github.com/churchio/onebody/wiki/_pages)
+* [Help Guides](http://church.io/onebody/help)
 * Read the [README](http://github.com/seven1m/onebody/blob/master/README.md)
+* Check out the wiki [page index](https://github.com/churchio/onebody/wiki/_pages)
 * [Gitter Chat](https://gitter.im/churchio/onebody)
 * [IRC](https://webchat.freenode.net/?channels=#church.io)
 * [Google Group](http://groups.google.com/group/churchio)
-* [Help Guides](http://church.io/onebody/help)
 
 ## Development
 
 Check out the [Readme](https://github.com/churchio/onebody/blob/master/README.md) if you want to get everything set up in a dev environment. Then start hacking!
 
-Check out the [[Roadmap]] to see where we're (most likely) going with the project.
+We've assembled some common questions and answers in [[FAQs for Contributors]].
 
-[[FAQs for Contributors]]
+Check out the [[Roadmap]] to see where we're (most likely) going with the project.
 
 ## Translation
 
