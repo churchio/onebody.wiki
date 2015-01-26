@@ -22,4 +22,4 @@ If there are more than one commercial option, I will do my best not to choose fa
 
 ## Is OneBody Multitenant?
 
-[[Yes it is!|Multitenancy]]
+[[Yes it is!|Multi Site]]
