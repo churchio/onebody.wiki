@@ -1,8 +1,0 @@
-To speed up serving of images, you can add rules like the following to your Apache config:
-
-<pre><code>RewriteRule ^/([a-z]+)/(\d+)/photo/([a-z]+) /var/www/apps/onebody/shared/db/photos/$1/$2.$3.jpg [L]
-RewriteRule ^/albums/\d+/([a-z]+)/(\d+)/photo/([a-z]+) /var/www/apps/onebody/shared/db/photos/$1/$2.$3.jpg [L]</code></pre>
-
-Be sure to change the path to your OneBody @db@ if different than above.
-
-These rewrite rules cause Apache to serve up images directly rather than going through Rails.
