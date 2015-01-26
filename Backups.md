@@ -26,7 +26,7 @@ mysql -uroot -pyourpassword onebody < onebody.sql
 
 In the off chance that the photo files and attachments were lost, you also have a copy of them in your backup. Just copy them back to `/var/www/onebody/public/system`.
 
-## Backups using the **Backup** gem.
+## Backups using the **Backup** gem
 
 [Backup](https://github.com/meskyanichi/backup) is an excellent ruby tool to use for file and database backups of your OneBody installation.  Backup is documented thoroughly [here](http://meskyanichi.github.io/backup/v4/scheduling-backups/) and I would urge you to read the documentation to see what features beyond those discussed here are available.
 
