@@ -8,7 +8,7 @@ For all group types, members can choose to stop receiving email from the group b
 
 h2. Standard Group
 
-There's not much to say about this group type, as it works about like you'd expect. The group admin can add and remove people through [[OneBody]]. People can request to join a group (must be confirmed by a group admin) and choose to leave the group at any time.
+There's not much to say about this group type, as it works about like you'd expect. The group admin can add and remove people through OneBody. People can request to join a group (must be confirmed by a group admin) and choose to leave the group at any time.
 
 h2. Linked Group
 
