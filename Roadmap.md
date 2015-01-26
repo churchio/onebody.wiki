@@ -45,7 +45,7 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 
 * Sunday Service Management (use something like PlanningCenterOnline.com)
 * Record Service Statistics (eg. for CCLI tracking)
-* Change from the [AGPL](https://github.com/churchio/onebody/wiki/AGPL) License.
+* Change from the [AGPL License](https://github.com/churchio/onebody/blob/master/LICENSE).
 * Room/resource reservation.
 
 #### Caveats
