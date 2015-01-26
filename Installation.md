@@ -11,7 +11,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 
 *not counting the time to download the file
 
-If you're not sure which way to go, or if you have any trouble, [jump in IRC](https://webchat.freenode.net/?channels=#church.io) and ask for help!
+If you're not sure which way to go, or if you have any trouble, [hop in the chat room](https://gitter.im/churchio/onebody) and ask for help!
 
 ## Unofficial Hosting Options
 
