@@ -20,8 +20,8 @@ If you have multi-site enabled, you must specify the site name, like this:
 
 h2. Methods
 
-* [[AuthenticationAPI]]
-* [[HashifyPeople]]
-* [[HashifyFamilies]]
-* [[BatchPeople]]
-* [[BatchFamilies]]
+* [[Authentication API]]
+* [[Hashify People]]
+* [[Hashify Families]]
+* [[Batch People]]
+* [[Batch Families]]
