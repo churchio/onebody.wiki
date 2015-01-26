@@ -6,7 +6,7 @@ http://church.io
 
 **Please see the [[Installation]] page.**
 
-### Where to Get Help
+## Where to Get Help
 
 * [Help Guides](http://church.io/onebody/help)
 * Read the [README](http://github.com/seven1m/onebody/blob/master/README.md)
