@@ -2,4 +2,4 @@ The “hashify” [[API]] method is used to compare local records to remote ones
 
 *POST to /families/hashify.xml*
 
-See [[HashifyPeople]] for details.
+See [[Hashify People]] for details.
