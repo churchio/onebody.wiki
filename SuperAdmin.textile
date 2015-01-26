@@ -1,5 +1,0 @@
-OneBody has the concept of a "Super Admin" as a way to specify one (or more than one) user who is sort of a "root" user, with all privileges and the ability to update the core [[Settings]] that affect the way the system runs.
-
-It is recommended that you only make one or maybe two people super admins, and only people you absolutely trust not to break the system.
-
-You can set a Super Admin via the normal Admins screen.
