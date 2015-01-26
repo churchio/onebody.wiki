@@ -1,5 +1,0 @@
-Currently, there is no way of transferring passwords from outside the system into [[OneBody]].
-
-Rather, OneBody was designed like this: a typical/potential user goes to the website and clicks the big question mark "I need help" link. They enter their email address and get a verification link sent to their email. They then click the link and taken back to the site where they enter their password. Or they can choose one of the other verification methods (mobile phone, birthday verification) in case their email address isn't in the system.
-
-Effectively, the user's email address or mobile phone number (and the verification of) is the proof that they belong to the community and can sign into the site.
