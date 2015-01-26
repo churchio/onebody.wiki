@@ -21,6 +21,8 @@ Check out the [Readme](https://github.com/churchio/onebody/blob/master/README.md
 
 Check out the [[Roadmap]] to see where we're (most likely) going with the project.
 
+[[FAQs for Contributors]]
+
 ## Translation
 
 We use [OneSky](http://churchio.oneskyapp.com/collaboration/project?id=11209) to manage translation of all the i18n strings. Ping [@church_io](https://twitter.com/church_io) if you want to help and we'll invite you to the project!
