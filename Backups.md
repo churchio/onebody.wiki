@@ -1,3 +1,33 @@
+## Backups the quick and dirty way
+
+This might not be the absolute best way to backup, but it is fairly fool-proof.
+
+If you installed with Docker, then:
+
+```
+mysqldump -uroot -pyourpassword onebody > /var/data/onebody/files/onebody.sql
+tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/data/onebody/files
+```
+
+Otherwise:
+
+```
+mysqldump -uroot -pyourpassword onebody > /var/www/onebody/db/onebody.sql
+tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody/db/onebody.sql /var/www/onebody/public/system
+```
+
+### Restore
+
+To do a restore of the SQL database, extract the tgz file, then:
+
+```
+mysql -uroot -pyourpassword onebody < onebody.sql
+```
+
+In the off chance that the photo files and attachments were lost, you also have a copy of them in your backup. Just copy them back to `/var/www/onebody/public/system`.
+
+## Backups using the **Backup** gem.
+
 [Backup](https://github.com/meskyanichi/backup) is an excellent ruby tool to use for file and database backups of your OneBody installation.  Backup is documented thoroughly [here](http://meskyanichi.github.io/backup/v4/scheduling-backups/) and I would urge you to read the documentation to see what features beyond those discussed here are available.
 
 To install Backup, simply install the `backup` gem:
@@ -14,7 +44,7 @@ To create the model file for this desired backup configuration, I simply run:
 backup generate:model --trigger onebody --archives --storages='local,s3' --compressor='gzip' --notifiers='mail' --databases='mysql' --encryptor='openssl'
 ```
 
-Now, we need to tailor the modelled configuration to suit our environment:
+Now, we need to tailor the modeled configuration to suit our environment:
 
 ```
 vi Backup/models/onebody.rb
