@@ -23,6 +23,8 @@ You can do some things on your local computer to catch bugs and inconsistent cod
 * Run the test suite. The [README](https://github.com/churchio/onebody/blob/master/README.md) has instructions for getting it all set up, then running it is as simple as typing `rspec`.
 * Install [Rubocop](http://batsov.com/rubocop/) and run it on the file(s) you edited. It will help you match your coding style to the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide). (If Rubocop points out errors in code you didn't write, don't worry about fixing them.)
 
+If you're feeling uneasy about the process, go read through some of the [recent pull requests](https://github.com/churchio/onebody/pulls?q=is%3Apr+is%3Aclosed). You'll see it's very friendly!
+
 ## How do I add i18n strings to view templates / How do all the translated strings get done?
 
 You only need to add your stuff to the appropriate file in the  English (`en`) locale at [config/locales/en](https://github.com/churchio/onebody/tree/master/config/locales/en).
