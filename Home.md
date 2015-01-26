@@ -1,6 +1,6 @@
-**OneBody is a social network and online directory for your church.**
+OneBody is a private member portal for churches, built with Ruby on Rails.
 
-http://church.io
+You can see screenshots and a feature list at http://church.io.
 
 ## Setup Instructions
 
