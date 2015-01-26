@@ -1,4 +1,0 @@
-OneBody is web-based software that connects community members, especially churches, on the web.
-
-* See "this wiki":https://github.com/churchio/onebody/wiki for help setting up, getting involved, etc.
-* See the GitHub "source code repository":http://github.com/churchio/onebody/tree/master to view the source.
