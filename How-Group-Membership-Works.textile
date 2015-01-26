@@ -12,11 +12,25 @@ There's not much to say about this group type, as it works about like you'd expe
 
 h2. Linked Group
 
-First, let's talk a bit about [[UpdateAgent]]. 
+Linked groups are useful if you are importing your people database from an outside source that itself has a group/class concept of some kind.
+
+For instance, you may be using a Church Management System as your main database, and it may have its own "groups." It would be nice to not have to manually put people in the same groups inside OneBody.
 
 h3. The "Classes" Field
 
-One of the fields imported through UpdateAgent (or via the simple web-based CSV import) is the "classes" field. This is a simple text field where you can store unique group ids from your external data source, separated by comma.
+One of the fields you can specify when importing data from CSV is the "classes" field. This is a simple text field where you can store unique group ids from your external data source, separated by comma:
+
+```
+100,101,105,109
+```
+
+...or:
+
+```
+abc1,xyz2
+```
+
+You can really put anything in there you want, as long as you separate each code with a comma.
 
 h3. The "Link Code" Field
 
