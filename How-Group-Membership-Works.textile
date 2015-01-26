@@ -1,6 +1,6 @@
 We came up with the need for three different types of groups (and membership):
 
-# Standard groups where someone goes in and adds people (or people request to join) through [[OneBody]]
+# Standard groups where someone goes in and adds people (or people request to join) through OneBody
 # Linked groups where membership is based on an outside source, based on a "link code"
 # "Parents of" groups where group membership is actually figured by pulling parents of people (kids) from another group.
 
