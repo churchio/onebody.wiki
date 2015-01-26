@@ -1,5 +1,9 @@
 # Frequently Asked Questions for Contributors
 
+## How do I use Vagrant
+
+We have a page for that: [[Using Vagrant]]
+
 ## What editor/IDE should I use?
 
 That's completely up to you. It helps if your editor supports syntax highlighting for Ruby, Haml, and CoffeeScript.
