@@ -16,7 +16,7 @@ Nothing.
 
 h2. Is it completely free, or do you mean the "lite" version is free?
 
-No, the entire package is completely and absolutely free. [[OneBody]] is not a so-called "lite" version. You get it all in one package, no strings attached.
+No, the entire package is completely and absolutely free. OneBody is not a so-called "lite" version. You get it all in one package, no strings attached.
 
 h2. OK, so it's free, but what about hosting?
 
@@ -29,10 +29,6 @@ No.
 h2. How hard is it to install?
 
 You'll need someone who is familiar with a Linux server to do the install. We've tried to streamline [[the process|Installation]] as much as possible, but OneBody is still fairly complicated software with a lot of requirements.
-
-h2. How do users sign up?
-
-See [[HowLoginsWork]] for an explanation.
 
 h2. How do I add people to the database?
 
