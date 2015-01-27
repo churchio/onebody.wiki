@@ -51,7 +51,9 @@ Here's how we tag and build a new release of OneBody:
 
     Copy the AMI identifiers and update the [[Amazon AMI]] wiki page.
 
-11. Update the [[Manual Installation]] page with the latest version number (there are two places where the version number is shown on that page).
+11. Update the latest version number on the following wiki pages:
+    * [[Manual Installation]]
+    * [[Installation with Docker]] 
 
 12. Announce on:
 
