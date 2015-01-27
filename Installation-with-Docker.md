@@ -15,13 +15,13 @@ There is a video screencast of this process [here](https://www.youtube.com/watch
         apt-get install -y ruby
         git clone git://github.com/churchio/onebody.git && cd onebody
         git checkout 3.3.0
-        
-    Open up the `Gemfile` and comment out (prepend with `#`) the line that starts with "ruby" (this is a bug that will be fixed in the next release).
-
         script/docker/bootstrap
+
+    Next, run `rake db:seed`, like this:
+
         docker run -t -i --rm --link onebody-data:db -v /var/data/onebody/files:/data onebody rake db:seed
 
-    That last command wouldn't normally be needed, but we forgot to include it in the 3.2.0 release. :(
+    That last command wouldn't normally be needed, but we forgot to include it in the 3.3.0 release. :(
 
     The bootstrap command does roughly the following (in case you want/need to run the commands yourself):
 
