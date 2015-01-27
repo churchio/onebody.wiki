@@ -14,7 +14,7 @@ There is a video screencast of this process [here](https://www.youtube.com/watch
 
         apt-get install -y ruby
         git clone git://github.com/churchio/onebody.git && cd onebody
-        git checkout 3.2.0
+        git checkout 3.3.0
         
     Open up the `Gemfile` and comment out (prepend with `#`) the line that starts with "ruby" (this is a bug that will be fixed in the next release).
 
