@@ -30,7 +30,7 @@ There is a video screencast of this process [here](https://www.youtube.com/watch
         sed "s/SOMETHING_RANDOM_HERE/$(pwgen -s -1 100)/" config/secrets.yml.example > config/secrets.yml
         docker run -d --name="onebody-data" -p 127.0.0.1:3306:3306 -v /var/data/onebody/db:/data -e USER="onebody" -e PASS="$(pwgen -s -1 16)" paintedfox/mariadb
         docker build -t onebody .
-        docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:create db:migrate
+        docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:create db:migrate db:seed
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
         docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c -e production
 
