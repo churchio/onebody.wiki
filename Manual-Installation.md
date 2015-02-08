@@ -16,7 +16,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
 ## Let's Go!
 
-1. Get a Linux server with Ubuntu Linux 14.04 LTS on it. A new version of Ubuntu will likely work. Debian may work, but extra googling is probably required.
+1. Get a Linux server with Ubuntu Linux 14.04 LTS on it. A newer version of Ubuntu will likely work. Debian should work, but extra googling may be required.
 
    If you are using RedHat/CentOS, SuSE or something else "enterprise" worthy, you're kinda on your own.
 
