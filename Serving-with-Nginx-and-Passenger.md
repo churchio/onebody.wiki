@@ -6,4 +6,6 @@ One thing we do know is you should tell Rails to use a different Sendfile header
 env SENDFILE_HEADER=X-Accel-Redirect
 ```
 
+This setting is available as of OneBody 3.4.0 and later.
+
 Good luck!
