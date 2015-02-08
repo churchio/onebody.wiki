@@ -21,7 +21,7 @@ I'm (Tim) still working on collecting all my past emails and messages to assembl
 |[Danish](https://github.com/churchio/onebody/issues/218)                 |                  |
 |[Dutch (Netherlands)](https://github.com/churchio/onebody/issues/427)    |@stephanvd        |
 |[French](https://github.com/churchio/onebody/issues/217)                 |                  |
-|[Portuguese](https://github.com/churchio/onebody/issues/428)             |                  |
+|[Portuguese](https://github.com/churchio/onebody/issues/428)             |@gustavobim       |
 |[Romanian](https://github.com/churchio/onebody/issues/166)               |@georgebejan      |
 |[Russian](https://github.com/churchio/onebody/issues/309)                |@rosko            |
 |[Spanish (Latin America)](https://github.com/churchio/onebody/issues/214)|@abalbin          |
