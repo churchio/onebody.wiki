@@ -79,13 +79,15 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
 7. `cp config/database.yml{.example,}`
 
+    **Note:** in the next release (4.4.0), this will change to `cp config/database.yml{.mysql-example,}`. I'm putting this note here while I'm thinking about it in case I forget to update this page whenever 4.4.0 is released. :-)
+
     If you used something other than "onebody" for your MySQL password, then change it appropriately in this file using vim or nano or another text editor.
 
 8. Install the bundler gem and then use bundler to install all OneBody gem dependencies:
 
     ```bash
     sudo gem install bundler
-    bundle install --deployment
+    bundle install
     ```
 
     Do not continue if you get an error saying something could not be downloaded/compiled/installed. There may be other development packages that need to be installed here, like "libxml", so read the errors carefully, install the needed stuff, then come back and run this command again.
@@ -144,7 +146,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
 15. Pick a path in the [[Email Setup]] page to set up incoming and outgoing email.
 
-    Incoming and outgoing email is a **must** for group interaction and person-to-person communication. Also, since signing up with the system sends an email, sign-up will fail for new users until this is complete.
+    Incoming and outgoing email is a **must** for group interaction and person-to-person communication. Also, since signing up as a new user sends an email to admins, **sign-up will fail with a big ugly error message for new users** until this is complete.
 
 16. Write the user crontab:
 
@@ -152,11 +154,13 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
     RAILS_ENV=production bundle exec whenever -w
     ```
 
-    This is necessary for a whole lot of things (you can see what it wrote by typing `crontab -e`) such as incoming email, printed directory job, group membership updates, etc.
+    This is necessary for a whole lot of things (you can see what it wrote by typing `crontab -l`) such as incoming email, group membership updates, news feed imports, etc.
 
 17. Set up DNS on your domain so you can use `members.mychurch.org` instead of `111.222.333.444`.
 
-    You just need an `A` record pointing your domain to your IP address. It's pretty simple.
+    You need an `A` record pointing your domain to your IP address. It's pretty simple.
+
+    You'll also need an MX record for incoming email. See [[Email Setup]] for help with that.
 
 18. Get an SSL certificate and:
 
@@ -169,7 +173,7 @@ What's next? Complete the form on the initial Setup screen, then head over to th
 
 ## Troubleshooting
 
-**I only see a directory listing when I visit my site.**
+**I only see a listing of files when I visit my site.**
 
 Passenger isn't installed properly. Go back to steps 12 and 13 and try again. You might need to consult the Passenger install docs for further help.
 
@@ -185,13 +189,17 @@ Also ensure that ImageMagick is installed:
 
     sudo apt-get install imagemagick
 
+**When new users try to sign up, they get an ugly error.**
+
+You need to set up your email server for outgoing email. Since signing up sends an request email to admins, and you don't have a mail server, Rails freaks out.
+
 ## How to Upgrade
 
 ```bash
 cd /var/www/onebody
 git fetch origin
 git checkout 3.3.0
-bundle install --deployment
+bundle install
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
@@ -200,6 +208,10 @@ touch tmp/restart.txt
 (Replace `3.3.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
 
 ### Version-Specific Upgrade Information
+
+#### Upgrading from 3.3.0 to 3.4.0 (not yet released)
+
+This is the first version that started using `bundle install` instead of `bundle install --deployment`. To make this work, `rm -rf /var/www/onebody/vendor/bundle` so Rails can find the gems.
 
 #### Upgrading from 3.2.0 to 3.3.0
 
