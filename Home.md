@@ -23,4 +23,4 @@ We've assembled some common questions and answers in [[FAQs for Contributors]].
 
 Check out the [[Roadmap]] to see where we're (most likely) going with the project.
 
-See [[Translation]] for more information about how we make OneBody work in different languages.
+See [[Translations]] for more information about how we make OneBody work in different languages.
