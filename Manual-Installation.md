@@ -12,7 +12,7 @@ On the other hand, if you're a I.T/sysadmin/hacker with guts, then please procee
 
 ## Using Sudo
 
-*If you're logged in as the `root` user, then everywhere you see `sudo` below, you can pretend it's not there (don't type it).*
+If you're logged in as the `root` user, then everywhere you see `sudo` below, you can pretend it's not there (don't type it).
 
 ## Let's Go!
 
