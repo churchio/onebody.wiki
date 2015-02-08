@@ -23,6 +23,4 @@ We've assembled some common questions and answers in [[FAQs for Contributors]].
 
 Check out the [[Roadmap]] to see where we're (most likely) going with the project.
 
-## Translation
-
-We use [OneSky](http://churchio.oneskyapp.com/collaboration/project?id=11209) to manage translation of all the i18n strings. Ping [@church_io](https://twitter.com/church_io) if you want to help and we'll invite you to the project!
+See [[Translation]] for more information about how we make OneBody work in different languages.
