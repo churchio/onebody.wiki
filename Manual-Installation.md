@@ -2,13 +2,19 @@ Operating System: Linux (Debian/Ubuntu recommended)
 
 This document will walk you through all the steps to install OneBody on a Ubuntu Linux server with Apache, MySQL, Ruby, and some other stuff. If you'd rather serve the app with Nginx, you can still follow a lot of the steps here, but also see [[Serving with Nginx and Passenger]].
 
+## Beware
+
 First, a word of warning: OneBody is not a PHP app that can be FTP'd to a cheap web host. You *will* need a dedicated Linux server (or Virtual Private Server) with 1 Gb of memory and *root shell access*.
 
 If you don't feel comfortable logging into a web server from the console, typing lots of commands, reading the output, Googling error messages, and generally troubleshooting the whole process, then please don't try this. If you don't have an hour to spare, then don't try to rush it, as it will only end in frustration—It would be better for you find a consultant on freelancer.com or oDesk and pay them to do it.
 
 On the other hand, if you're a I.T/sysadmin/hacker with guts, then please proceed!
 
+## Using Sudo
+
 *If you're logged in as the `root` user, then everywhere you see `sudo` below, you can pretend it's not there (don't type it).*
+
+## Let's Go!
 
 1. Get a Linux server with Debian or Ubuntu on it. If you are using RedHat/CentOS or SuSE or something else "enterprise" worthy, you're kinda on your own.
 
