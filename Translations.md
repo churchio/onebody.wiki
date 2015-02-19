@@ -23,7 +23,7 @@ I'm (Tim) still working on collecting all my past emails and messages to assembl
 |Translation                                                              |Translators       |
 |-------------------------------------------------------------------------|------------------|
 |[Chinese (Simplified)](https://github.com/churchio/onebody/issues/247)   |@oppih @qijunumich|
-|[German](https://github.com/churchio/onebody/issues/426)                 |                  |
+|[German](https://github.com/churchio/onebody/issues/426)                 |@pgeorgi          |
 |[Danish](https://github.com/churchio/onebody/issues/218)                 |                  |
 |[Dutch (Netherlands)](https://github.com/churchio/onebody/issues/427)    |@stephanvd        |
 |[French](https://github.com/churchio/onebody/issues/217)                 |                  |
