@@ -52,7 +52,7 @@ In production, you'll likely want a domain name people can remember :-) The foll
 |`A` record|yourdomain.com|1.2.3.4|
 |`MX` record|yourdomain.com|yourdomain.com|
 
-## SSH
+## SSH (Warning)
 
 The default user is:
 
