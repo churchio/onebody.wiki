@@ -20,14 +20,14 @@ If your language isn't listed below, then open a [new issue](https://github.com/
 
 I'm (Tim) still working on collecting all my past emails and messages to assemble this list. If I left someone out, please update!
 
-|Translation                                                              |Translators       |
-|-------------------------------------------------------------------------|------------------|
-|[Chinese (Simplified)](https://github.com/churchio/onebody/issues/247)   |@oppih @qijunumich|
-|[German](https://github.com/churchio/onebody/issues/426)                 |@pgeorgi          |
-|[Danish](https://github.com/churchio/onebody/issues/218)                 |                  |
-|[Dutch (Netherlands)](https://github.com/churchio/onebody/issues/427)    |@stephanvd        |
-|[French](https://github.com/churchio/onebody/issues/217)                 |                  |
-|[Portuguese](https://github.com/churchio/onebody/issues/428)             |@gustavobim       |
-|[Romanian](https://github.com/churchio/onebody/issues/166)               |@georgebejan      |
-|[Russian](https://github.com/churchio/onebody/issues/309)                |@rosko            |
-|[Spanish (Latin America)](https://github.com/churchio/onebody/issues/214)|@abalbin          |
+|Translation                                                              |Translators                 |
+|-------------------------------------------------------------------------|----------------------------|
+|[Chinese (Simplified)](https://github.com/churchio/onebody/issues/247)   |@oppih @qijunumich @nanshizi|
+|[German](https://github.com/churchio/onebody/issues/426)                 |@pgeorgi @metaxy            |
+|[Danish](https://github.com/churchio/onebody/issues/218)                 |                            |
+|[Dutch (Netherlands)](https://github.com/churchio/onebody/issues/427)    |@stephanvd                  |
+|[French](https://github.com/churchio/onebody/issues/217)                 |                            |
+|[Portuguese](https://github.com/churchio/onebody/issues/428)             |@gustavobim                 |
+|[Romanian](https://github.com/churchio/onebody/issues/166)               |@georgebejan                |
+|[Russian](https://github.com/churchio/onebody/issues/309)                |@rosko                      |
+|[Spanish (Latin America)](https://github.com/churchio/onebody/issues/214)|@abalbin                    |
