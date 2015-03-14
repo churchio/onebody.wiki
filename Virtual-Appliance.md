@@ -61,6 +61,8 @@ The default user is:
 
 You should definitely log in and change this password if you ever intend to expose SSH (port 22) to the outside world.
 
+**WARNING:** If you expose the SSH port to the Internet, you **MUST** [regenerate the server keys](http://www.cyberciti.biz/faq/howto-regenerate-openssh-host-keys/). If you don't, you will be hacked.
+
 ## Deploying in Production
 
 To be written... :-)
