@@ -12,7 +12,6 @@ You can see screenshots and a feature list at http://church.io.
 * [README File](http://github.com/seven1m/onebody/blob/master/README.md)
 * [Wiki Page Index](https://github.com/churchio/onebody/wiki/_pages)
 * [Gitter Chat](https://gitter.im/churchio/onebody)
-* [IRC](https://webchat.freenode.net/?channels=#church.io)
 * [Google Group](http://groups.google.com/group/churchio)
 
 ## Development
