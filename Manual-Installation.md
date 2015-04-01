@@ -209,9 +209,11 @@ touch tmp/restart.txt
 
 ### Version-Specific Upgrade Information
 
-#### Upgrading from 3.3.0 to 3.4.0 (not yet released)
+#### Upgrading from 3.3.0 to 3.4.0
 
-This is the first version that started using `bundle install` instead of `bundle install --deployment`. To make this work, `rm -rf /var/www/onebody/vendor/bundle` so Rails can find the gems.
+This is the first version that started using `bundle install` instead of `bundle install --deployment`.
+
+To make this work, `rm -rf /var/www/onebody/vendor/bundle` and then run `bundle install` again so Rails can find the gems.
 
 #### Upgrading from 3.2.0 to 3.3.0
 
