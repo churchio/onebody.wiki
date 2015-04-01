@@ -59,7 +59,7 @@ Here's how we tag and build a new release of OneBody:
 
     * [Twitter](https://twitter.com/church_io)
     * [Google Group](http://groups.google.com/group/churchio)
-    * IRC Topic
+    * Slack topic (optional)
 
 13. Update `VERSION` file with next version + `-pre`, e.g.:
 
