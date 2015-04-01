@@ -2,8 +2,8 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 
 |AMI ID      |Region                   |OneBody Version|
 |------------|-------------------------|---------------|
-|ami-32f3d55a|us-east-1 (N. Virginia)  |3.3.0          |
-|ami-816582c5|us-west-1 (N. California)|3.3.0          |
+|ami-7257611a|us-east-1 (N. Virginia)  |3.4.0          |
+|ami-9d0dedd9|us-west-1 (N. California)|3.4.0          |
 
 ![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
 
@@ -25,6 +25,8 @@ Use the same [instructions for upgrading a manual install](https://github.com/ch
 
 |AMI ID      |Region                   |OneBody Version|
 |------------|-------------------------|---------------|
+|ami-32f3d55a|us-east-1 (N. Virginia)  |3.3.0          |
+|ami-816582c5|us-west-1 (N. California)|3.3.0          |
 |ami-32ed595a|us-east-1 (N. Virginia)  |3.2.0          |
 |ami-55f8f010|us-west-1 (N. California)|3.2.0          |
 |ami-327dd45a|us-east-1 (N. Virginia)  |3.1.1          |
