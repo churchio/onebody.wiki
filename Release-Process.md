@@ -37,9 +37,10 @@ Here's how we tag and build a new release of OneBody:
     ```bash
     cd build
     packer build -only=virtualbox-iso packer.json
+    cd output-virtualbox-iso
+    zip onebody-x.x.x-1.zip onebody-disk1.vmdk onebody.ovf
+    rsync -avzP --bwlimit=30 onebody-x.x.x-1.zip root@downloads.church.io:/var/www/statics/downloads.church.io/
     ```
-
-    Now zip the resulting files with the name `onebody-x.x.x.zip` and push to the [downloads.church.io](http://downloads.church.io) site.
 
 10. Build the AMI:
 
