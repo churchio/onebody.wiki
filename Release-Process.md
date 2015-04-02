@@ -6,12 +6,12 @@ Here's how we tag and build a new release of OneBody:
 
 3. Update the version number in the packer config in `build/packer.json` so that the Amazon AMI has the proper name.
 
-4. Commit with the message "Release x.x.x" (where `x.x.x` is the version number).
+4. Commit with the message "Release x.y.z" (where `x.y.z` is the version number).
 
 5. Tag the release:
 
     ```bash
-    git tag x.x.x -m "Release x.x.x"
+    git tag x.y.z -m "Release x.y.z"
     ```
 
 6. Push to GitHub:
@@ -38,8 +38,8 @@ Here's how we tag and build a new release of OneBody:
     cd build
     packer build -only=virtualbox-iso packer.json
     cd output-virtualbox-iso
-    zip onebody-x.x.x-1.zip onebody-disk1.vmdk onebody.ovf
-    rsync -avzP --bwlimit=30 onebody-x.x.x-1.zip root@downloads.church.io:/var/www/statics/downloads.church.io/
+    zip onebody-x.y.z-1.zip onebody-disk1.vmdk onebody.ovf
+    rsync -avzP --bwlimit=30 onebody-x.y.z-1.zip root@downloads.church.io:/var/www/statics/downloads.church.io/
     ```
 
 10. Build the AMI:
@@ -65,7 +65,7 @@ Here's how we tag and build a new release of OneBody:
 13. Update `VERSION` file with next version + `-pre`, e.g.:
 
     ```
-    3.9.0-pre
+    x.y.z-pre
     ```
 
     ...and commit to master.
