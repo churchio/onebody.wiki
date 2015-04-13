@@ -215,6 +215,8 @@ This is the first version that started using `bundle install` instead of `bundle
 
 To make this work, `rm -rf /var/www/onebody/vendor/bundle` and then run `bundle install` again so Rails can find the gems.
 
+If that doesn't work, run `bundle install --no-deployment && bundle update && bundle install` (see [here](https://github.com/churchio/onebody/issues/469)).
+
 #### Upgrading from 3.2.0 to 3.3.0
 
 *No additional instructions*
