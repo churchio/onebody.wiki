@@ -217,6 +217,8 @@ To make this work, `rm -rf /var/www/onebody/vendor/bundle` and then run `bundle 
 
 If that doesn't work, run `bundle install --no-deployment && bundle update && bundle install` (see [here](https://github.com/churchio/onebody/issues/469)).
 
+We've had many reports of messed up permissions on the `tmp/cache` folder. This will cause an error when trying to view the admin dashboard. To fix, run: `chmod -R 777 /var/www/onebody/tmp`.
+
 #### Upgrading from 3.2.0 to 3.3.0
 
 *No additional instructions*
