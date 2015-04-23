@@ -15,7 +15,7 @@ If you're not sure which way to go, or if you have any trouble, [hop in the chat
 
 ## Unofficial Hosting Options
 
-* [Terminal.com Snapshot](https://www.terminal.com/snapshot/f462ad11768565ed5ed2ed6d2b036fb6b92dce8424764ef1642a11e68cb0f47d) - Run OneBody in your own Terminal.com computing environment
+* [Terminal.com Snapshot](https://www.terminal.com/snapshot/f462ad11768565ed5ed2ed6d2b036fb6b92dce8424764ef1642a11e68cb0f47d) - Run OneBody in your own Terminal.com computing environment **NOTE: there have been reports that image uploads are broken with this third-party provider. We're not sure what's up with that. :-(**
 
 ## Hardware Requirements
 
