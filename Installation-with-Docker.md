@@ -14,7 +14,9 @@ There is a video screencast of this process [here](https://www.youtube.com/watch
 
         apt-get install -y ruby
         git clone git://github.com/churchio/onebody.git && cd onebody
-        git checkout 3.4.0
+        # note, the 3.4.0 release has a problem and Docker can't build it -- use 'master' for now
+        git checkout master
+        git pull
         script/docker/bootstrap
 
     Next, run `rake db:seed`, like this:
@@ -110,7 +112,9 @@ That is because the running Docker container and the Docker image still have old
 
         cd onebody
         git fetch origin
-        git checkout NEW_VERSION_NUMBER
+        # note, the 3.4.0 release has a problem and Docker can't build it -- use 'master' for now
+        git checkout master
+        git pull
 
     Replace `NEW_VERSION_NUMBER` above with the latest version number from the [Releases page](https://github.com/churchio/onebody/releases).
 
