@@ -42,20 +42,6 @@ There is a video screencast of this process [here](https://www.youtube.com/watch
 
 4. Set up email, using our [MailgunEmailSetup](https://github.com/churchio/onebody/wiki/MailgunEmailSetup) instructions. This is important for incoming and outgoing email to work. Also, since signing up with the system sends an email, sign-up will fail for new users until this is complete.
 
-## Restart Issues
-
-Docker 1.1.1 isn't restarting the containers on boot of the host machine due to a bug :-(
-
-To start them back up:
-
-```
-docker start onebody-data
-docker start server
-docker start worker
-```
-
-This should be fixed once Digital Ocean upgrades to Docker 1.1.2.
-
 ## Accessing Logs
 
 To see your Rails logs:
