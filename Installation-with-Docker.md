@@ -34,7 +34,6 @@ There is a video screencast of this process [here](https://www.youtube.com/watch
         docker build -t onebody .
         docker run -t -i --rm --link onebody-data:db onebody bundle exec rake db:create db:migrate db:seed
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
-        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c -e production
 
 3. Now visit your site at `http://IP_OF_YOUR_HOST` and set it up!
 
@@ -115,7 +114,6 @@ That is because the running Docker container and the Docker image still have old
         docker rm server
         docker run --name="server" -d --link onebody-data:db -v /var/data/onebody/files:/data -p 80:3000 onebody /server
         docker rm worker
-        docker run --name="worker" -d --link onebody-data:db -v /var/data/onebody/files:/data onebody /worker -c -e production
 
 4. Check to see if there are any [version-specific upgrade notes](https://github.com/churchio/onebody/wiki/Manual-Installation#version-specific-upgrade-information) and follow the steps.
 
