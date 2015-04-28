@@ -1,3 +1,9 @@
+## Pre-Release
+
+1. Test Docker install and upgrade.
+
+## Release!
+
 Here's how we tag and build a new release of OneBody:
 
 1. Update the `VERSION` file in the root of the repo with the new version number.
