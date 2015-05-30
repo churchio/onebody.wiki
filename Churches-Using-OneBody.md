@@ -7,3 +7,4 @@ Hey, we're trying to get a list of some churches here who use OneBody. Just add 
 |Classical Conversations OK BA W                        |Broken Arrow, Oklahoma (USA)|200|
 |[Trinity Church](http://trinitychurchlongisland.com)   |Huntington, NY (USA)|110|
 |[Newton Presbyterian Church](http://newtonpres.org)    |Newton, Ma (USA)|150|
+|[Queen of the Holy Rosary - Wea Catholic Parish](https://www.holyrosarywea.org)    |Bucyrus, KS (USA)|700|
