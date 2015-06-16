@@ -8,7 +8,7 @@ First, a word of warning: OneBody is not a PHP app that can be FTP'd to a cheap 
 
 If you don't feel comfortable logging into a web server from the console, typing lots of commands, reading the output, Googling error messages, and generally troubleshooting the whole process, then please don't try this. If you don't have an hour to spare, then don't try to rush it, as it will only end in frustration—It would be better for you find a consultant on freelancer.com or oDesk and pay them to do it.
 
-On the other hand, if you're a I.T/sysadmin/hacker with guts, then please proceed!
+On the other hand, if you're an I.T./sysadmin/hacker with guts, then please proceed!
 
 ## Using Sudo
 
