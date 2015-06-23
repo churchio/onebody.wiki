@@ -65,6 +65,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
     ```bash
     mkdir -p tmp/pids log public/system
     chmod -R 777 tmp log public/system
+    chmod -R 777 cache
     ```
 
 6. Now, create your database:
