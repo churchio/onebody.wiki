@@ -2,7 +2,7 @@ Operating System: Linux (Ubuntu recommended)
 
 This installation technique uses the Linux container technology [Docker](https://www.docker.com/).
 
-**I do not recommend this install technique unless you are willing to learn how to use Docker and [read the docs](https://docs.docker.com/userguide/).** 
+**I (Tim) don't use this regularly, so this document is most likely out-of-date. I do not recommend this install technique unless you are willing to learn how to use Docker and [read the docs](https://docs.docker.com/userguide/).** 
 
 There is a video screencast of this process [here](https://www.youtube.com/watch?v=Qk2lKArhlyE).
 
