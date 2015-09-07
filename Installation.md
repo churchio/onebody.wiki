@@ -12,10 +12,6 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 
 If you're not sure which way to go, or if you have any trouble, [hop in the chat room](https://gitter.im/churchio/onebody) and ask for help!
 
-## Unofficial Hosting Options
-
-* [Terminal.com Snapshot](https://www.terminal.com/snapshot/f462ad11768565ed5ed2ed6d2b036fb6b92dce8424764ef1642a11e68cb0f47d) - Run OneBody in your own Terminal.com computing environment **NOTE: there have been reports that image uploads are broken with this third-party provider. We're not sure what's up with that. :-(**
-
 ## Hardware Requirements
 
 OneBody needs to be installed on a server with at least 1 GB of memory and enough free disk space to accommodate your community's needs. We recommend at least 1 GB of disk space per 100 users, but your needs may be different. (The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.)
