@@ -4,10 +4,12 @@
 
 3. Redirect non-SSL traffic to the secure site.
 
-4. Set OneBody to use the SSL url:
+4. Set OneBody to use the SSL URL:
 
    ```
    cd /var/www/onebody
    bundle exec rails console
    Setting.set_global('Features', 'SSL', true)
    ```
+
+5. Restart Apache.
