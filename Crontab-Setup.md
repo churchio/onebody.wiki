@@ -6,7 +6,7 @@ We use the [whenever](https://github.com/javan/whenever) gem to manage the cront
 
 ```
 cd /var/www/onebody
-bundle exec whenever -w
+RAILS_ENV=production bundle exec whenever -w
 ```
 
 See the [[Manual Installation]] page for some context.
