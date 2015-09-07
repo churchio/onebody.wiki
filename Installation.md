@@ -14,7 +14,7 @@ If you're not sure which way to go, or if you have any trouble, [join the Slack 
 
 ## Secondary Setup Steps
 
-* [[Setup SSL]]
+* [[SSL Setup]]
 * [[Email Setup]]
 
 ## Hardware Requirements
