@@ -78,9 +78,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     You'll notice we set the username and password to "onebody" and "onebody". That is ok, as long as you: 1) trust all the users logging into this Linux server (or you're the only one), and 2) do not grant access to users outside of localhost (notice the `onebody@localhost` part). If you cannot answer yes to both of those questions, then please change the password to something else (you'll just need to change it also in the `config/database.yml` file in the next step) and make sure `/var/www/onebody` is not accessible to those devious users you let on your server. :-)
 
-7. `cp config/database.yml{.example,}`
-
-    **Note:** in the next release (4.4.0), this will change to `cp config/database.yml{.mysql-example,}`. I'm putting this note here while I'm thinking about it in case I forget to update this page whenever 4.4.0 is released. :-)
+7. `cp config/database.yml{.mysql-example,}`
 
     If you used something other than "onebody" for your MySQL password, then change it appropriately in this file using vim or nano or another text editor.
 
