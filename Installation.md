@@ -10,7 +10,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 
 *not counting the time to download the file
 
-If you're not sure which way to go, or if you have any trouble, [join the Slack chat](https://slackin-churchio.herokuapp.com/) and ask for help!
+If you're not sure which way to go, or if you have any trouble, [join the Slack chat](https://slackin-churchio.herokuapp.com/) or [post to the Google Group](https://groups.google.com/forum/#!forum/churchio) and ask for help!
 
 ## Secondary Setup Steps
 
