@@ -1,8 +1,12 @@
-OneBody has a handful of tasks that run on a scheduled basis. We use plain ol' crontab.
+OneBody has a handful of tasks that run on a scheduled basis. We use plain ol' crontab. We use the [whenever](https://github.com/javan/whenever) gem to manage the crontab file.
 
-First, do some [[Email Setup]].
+## Set up Postfix first
 
-We use the [whenever](https://github.com/javan/whenever) gem to manage the crontab file. To update your crontab, just run:
+The most important task run via cron is to check for incoming email from Postfix. If you plan on running your own email server, then first do some [[Email Setup]], then update your crontab using the directions below.
+
+## Update the Crontab
+
+To update your crontab, run:
 
 ```
 cd /var/www/onebody
