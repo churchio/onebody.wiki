@@ -1,0 +1,13 @@
+1. Get an SSL certificate and.
+
+2. Setup Apache to only serve OneBody on SSL port 443.
+
+3. Redirect non-SSL traffic to the secure site.
+
+4. Set OneBody to use the SSL url:
+
+   ```
+   cd /var/www/onebody
+   bundle exec rails console
+   Setting.set_global('Features', 'SSL', true)
+   ```
