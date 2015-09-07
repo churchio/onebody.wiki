@@ -161,7 +161,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     You'll also need an MX record for incoming email. See [[Email Setup]] for help with that.
 
-18. [[Setup SSL]]
+18. [[SSL Setup]]
 
 Whew! We know that was a lot. If you made it this far, and OneBody is running, then congratulations!
 
