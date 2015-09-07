@@ -163,10 +163,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     You'll also need an MX record for incoming email. See [[Email Setup]] for help with that.
 
-18. Get an SSL certificate and:
-
-    1. Setup Apache to only serve OneBody on SSL port 443.
-    2. Redirect non-SSL traffic to the secure site.
+18. [[Setup SSL]]
 
 Whew! We know that was a lot. If you made it this far, and OneBody is running, then congratulations!
 
