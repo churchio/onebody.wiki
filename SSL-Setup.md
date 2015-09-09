@@ -10,7 +10,7 @@ TODO: improve this page.
 
    ```
    cd /var/www/onebody
-   bundle exec rails console
+   RAILS_ENV=production bundle exec rails console
    Setting.set_global('Features', 'SSL', true)
    ```
 
