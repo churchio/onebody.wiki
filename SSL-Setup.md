@@ -12,6 +12,7 @@ TODO: improve this page.
    cd /var/www/onebody
    RAILS_ENV=production bundle exec rails console
    Setting.set_global('Features', 'SSL', true)
+   Site.current.save
    ```
 
 5. Restart Apache.
