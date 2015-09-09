@@ -1,6 +1,6 @@
 TODO: improve this page.
 
-1. Get an SSL certificate and.
+1. Get an SSL certificate.
 
 2. Setup Apache to only serve OneBody on SSL port 443.
 
