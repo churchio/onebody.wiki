@@ -1,5 +1,20 @@
 Following are instructions for setting up a [Mailgun](http://www.mailgun.com) account for incoming and outgoing email with OneBody. Mailgun offers a free tier for up to 10,000 email messages per month.
 
+## The Easy Way
+
+(This works as of release 3.5.0 of OneBody.)
+
+1. Ensure your domain is set correctly in Settings.
+1. Sign up for Mailgun and verify your domain there. (Follow their help docs for guidance here.)
+1. Visit http://yoursite.com/setup_email
+1. Paste in your Mailgun api key.
+1. Click the button to create a route.
+1. (Optional) Visit Mailgun to see if the route was set up properly.
+
+If you have any trouble with this, please read the section below to manually set up the catchall route.
+
+## The Manual Way
+
 *For the instructions below, we're going to assume your OneBody domain is members.mychurch.com. Just replace that with your own domain everywhere below.*
 
 In the Mailgun web interface:
