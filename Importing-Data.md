@@ -28,4 +28,9 @@ Depending on your needs, you can either do a one-time import or regularly sync y
 
 You probably already have a Church Management System (ChMS) and you'd like to sync the data between it and OneBody.
 
-TODO
+**TODO: write this section**
+
+* Use `legacy_id` and `legacy_family_id` columns to link your external database IDs.
+* Use `relationships` string of the form `legacy_id[relationship],legacy_id[relationship]`, e.g. `1234[son],2345[daughter]`.
+* Use `classes` string of the form `code,code[role]`, e.g. `e123,s345[leader]`. See [[How Group Membership Works]] for more info.
+* Use [this ruby script](https://gist.github.com/seven1m/1cd2a73652a68bdb83a1) to sync data nightly.
