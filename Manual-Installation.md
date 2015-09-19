@@ -33,7 +33,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     That command is for Debian/Ubuntu; if you're using another Linux distro, you'll need to find and install the same packages (possibly different names) using your distro's package management tool.
 
-    On Debian, there isn't a "nodejs" package, but you can [install Node.js by following these steps from Joyent](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
+    On Debian Jessie there is a "nodejs" package, but not on older Debian releases. You may need to [install Node.js by following these steps from Joyent](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
 
 3. Install Ruby 2.1.2 or higher. Brightbox has a Ruby package for Ubuntu, which you can install like this:
 
@@ -46,7 +46,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     If you're on Debian, you can follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby from source.
 
-    Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.1.2" in your console.
+    Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.1.2" (or a newer version) in your console.
 
 4. Now, let's get the OneBody source code!
 
