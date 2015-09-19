@@ -28,6 +28,10 @@ Depending on your needs, you can either do a one-time import or regularly sync y
 
 You probably already have a Church Management System (ChMS) and you'd like to sync the data between it and OneBody.
 
+You *could* manually import data using the UI on a regular basis, but it is better to automate.
+
+To sync data nightly (or whatever frequency you choose), you will need to find a way to export data from your existing ChMS automatically. One way to do that is to query data directly from the SQL database. (Unfortunately, this part is the hardest and there is no one-size-fits-all solution.)
+
 **TODO: write this section**
 
 * Use `legacy_id` and `legacy_family_id` columns to link your external database IDs.
