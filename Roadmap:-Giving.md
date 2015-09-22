@@ -78,7 +78,7 @@ The following reports have been identified:
 
 ###  Wireframes
 ---
-Some (very incomplete) wireframes to help flesh out the detail.
+Some (very incomplete) wireframes to help flesh out the detail. I've shared them in the slack #ideas channel if they don't show up here.
 
 **Setup**
 
