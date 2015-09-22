@@ -82,14 +82,11 @@ Some (very incomplete) wireframes to help flesh out the detail.
 
 **Setup**
 
-![Setup](http://i.imgur.com/FjT69FI.png)
+![Setup](https://slack-files.com/T04630FLE-F0B3W6WEN-3e9479c3e1)
 
 **Batch Entry**
 
-![Batch Entry](http://i.imgur.com/14cBBWL.png)
-
-**Online Payment**
-![Online Payment](http://imgur.com/eey7CgB.png)
+![Batch Entry](https://slack-files.com/T04630FLE-F0B3W9942-aeafacca2f)
 
 ### Other
 Outside of the reconciliation process per se, the following functions have been identified:
