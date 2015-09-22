@@ -82,11 +82,11 @@ Some (very incomplete) wireframes to help flesh out the detail.
 
 **Setup**
 
-![Setup](https://slack-files.com/T04630FLE-F0B3W6WEN-3e9479c3e1)
+![Setup](https://slack-files.com/T04630FLE-F0B3W6WEN-3e9479c3e1/giving-setup.png)
 
 **Batch Entry**
 
-![Batch Entry](https://slack-files.com/T04630FLE-F0B3W9942-aeafacca2f)
+![Batch Entry](https://slack-files.com/T04630FLE-F0B3W9942-aeafacca2f/giving-batch.png)
 
 ### Other
 Outside of the reconciliation process per se, the following functions have been identified:
