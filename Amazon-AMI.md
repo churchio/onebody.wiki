@@ -19,14 +19,3 @@ You will need to create a security rule to allow http web traffic and apply it t
 ## Upgrading
 
 Use the same [instructions for upgrading a manual install](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade).
-
-## Previous Releases
-
-|AMI ID      |Region                   |OneBody Version|
-|------------|-------------------------|---------------|
-|ami-32f3d55a|us-east-1 (N. Virginia)  |3.3.0          |
-|ami-816582c5|us-west-1 (N. California)|3.3.0          |
-|ami-32ed595a|us-east-1 (N. Virginia)  |3.2.0          |
-|ami-55f8f010|us-west-1 (N. California)|3.2.0          |
-|ami-327dd45a|us-east-1 (N. Virginia)  |3.1.1          |
-|ami-5fa0a91a|us-west-1 (N. California)|3.1.1          |
