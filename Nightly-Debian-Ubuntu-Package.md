@@ -5,10 +5,10 @@ Currently, we only build packages for Ubuntu 14.04 and Debian Jessie. It **might
 ## Ubuntu 14.04 LTS (Trusty Tahr)
 
 ```
-echo "deb [arch=amd64] http://apt.church.io/ubuntu/nightly trusty main" > /etc/apt/sources.list.d/onebody.list
-curl https://apt.church.io/gpg.key | apt-key add -
-apt-get update
-apt-get install onebody
+echo "deb [arch=amd64] http://apt.church.io/ubuntu/nightly trusty main" | sudo tee /etc/apt/sources.list.d/onebody.list
+curl https://apt.church.io/gpg.key | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install onebody
 ```
 
 ## Debian 8 (Jessie)
