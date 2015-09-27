@@ -13,6 +13,8 @@ sudo apt-get install onebody
 
 ## Debian 8 (Jessie)
 
+First, log in as root:
+
 ```
 echo "deb [arch=amd64] http://apt.church.io/debian/nightly jessie main" > /etc/apt/sources.list.d/onebody.list
 curl https://apt.church.io/gpg.key | apt-key add -
