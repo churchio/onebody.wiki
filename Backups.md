@@ -3,7 +3,7 @@
 Use `mysqldump` to export your SQL data, then create a compressed archive of it and all your OneBody files:
 
 ```
-mysqldump -uroot -pyourpassword onebody > /var/www/onebody/db/onebody.sql
+mysqldump -u root -p onebody > /var/www/onebody/db/onebody.sql
 tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody/db/onebody.sql /var/www/onebody/public/system
 ```
 
@@ -12,7 +12,7 @@ tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody/db/onebody.
 To do a restore of the SQL database, extract the tgz file, then:
 
 ```
-mysql -uroot -pyourpassword onebody < onebody.sql
+mysql -u root -p onebody < onebody.sql
 ```
 
 In the off chance that the photo files and attachments were lost, you also have a copy of them in your backup. Just copy them back to `/var/www/onebody/public/system`.
