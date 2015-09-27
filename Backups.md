@@ -1,15 +1,6 @@
 ## Backups the quick and dirty way
 
-This might not be the absolute best way to backup, but it is fairly fool-proof.
-
-If you installed with Docker, then:
-
-```
-mysqldump -uroot -pyourpassword onebody > /var/data/onebody/files/onebody.sql
-tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/data/onebody/files
-```
-
-Otherwise:
+Use `mysqldump` to export your SQL data, then create a compressed archive of it and all your OneBody files:
 
 ```
 mysqldump -uroot -pyourpassword onebody > /var/www/onebody/db/onebody.sql
