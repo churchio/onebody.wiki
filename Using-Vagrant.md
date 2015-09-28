@@ -17,6 +17,18 @@ Vagrant is free and runs on Windows, Mac, and Linux. It works by launching a vir
 
 Visit the site running in development mode at [localhost:8080](http://localhost:8080).
 
+## Using MailCatcher
+
+1. `vagrant ssh`
+2. add `SetEnv MAILCATCHER true` to your apache config file in /etc/apache2/sites-available/onebody.conf
+3. `service apache2 restart`
+4. `cd /vagrant`
+5. `gem install mailcatcher`
+6. `nano Vagrantfile`
+7. add `config.vm.network :forwarded_port, host: 1080, guest: 1080` the Vagrant.configure section.
+8. run `mailcatcher --ip=0.0.0.0`
+9. View MailCatcher in a web browser http://localhost:1080
+
 ## Use Your Favorite Editor
 
 You can use your favorite text editor to make changes inside the `onebody` directory **on your host machine** (no need to edit anything "inside" the running VM). Changes should show in your browser after refreshing.
