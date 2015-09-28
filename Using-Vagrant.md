@@ -25,7 +25,7 @@ Visit the site running in development mode at [localhost:8080](http://localhost:
 4. `cd /vagrant`
 5. `gem install mailcatcher`
 6. `nano Vagrantfile`
-7. add `config.vm.network :forwarded_port, host: 1080, guest: 1080` the Vagrant.configure section.
+7. add `config.vm.network :forwarded_port, host: 1080, guest: 1080` to the Vagrant.configure section.
 8. run `mailcatcher --ip=0.0.0.0`
 9. View MailCatcher in a web browser http://localhost:1080
 
