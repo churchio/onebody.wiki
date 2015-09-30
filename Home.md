@@ -10,7 +10,7 @@ You can see screenshots and a feature list at http://church.io.
 
 * [Help Guides](http://church.io/onebody/help)
 * [README File](http://github.com/seven1m/onebody/blob/master/README.md)
-* [Wiki Page Index](https://github.com/churchio/onebody/wiki/_pages)
+* [Wiki Page Index](https://github.com/churchio/onebody/wiki/_pages) (lots of pages!)
 * [Slack Chat](http://chat.church.io/)
 * [Google Group](http://groups.google.com/group/churchio)
 
