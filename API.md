@@ -28,4 +28,4 @@ me.save!
 
 ## Authentication Endpoint
 
-See [[Authentication API]].
+If you need to check someone's email+password against OneBody to sign them into a separate app, use the [[Authentication API]].
