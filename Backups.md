@@ -4,7 +4,7 @@ Use `mysqldump` to export your SQL data, then create a compressed archive of it 
 
 ```
 mysqldump -u root -p onebody > /var/www/onebody/db/onebody.sql
-tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody/db/onebody.sql /var/www/onebody/public/system
+tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody
 ```
 
 ### Restore
@@ -15,7 +15,7 @@ To do a restore of the SQL database, extract the tgz file, then:
 mysql -u root -p onebody < onebody.sql
 ```
 
-If your photo files, attachments, documents, etc. were lost, you also have a copy of them in your backup. Just copy them back to `/var/www/onebody/public/system`.
+If your photo files, attachments, documents, etc. were lost, you also have a copy of them in your backup. Just copy the `public/system` contents from your tgz into `/var/www/onebody/public/system`.
 
 ### Restoring to a different server
 
