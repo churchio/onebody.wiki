@@ -16,7 +16,7 @@ We'll help you!
 
 Through the use of [pull requests](https://help.github.com/articles/using-pull-requests/), other contributors can easily see your proposed changes and give valuable feedback.
 
-Also, we integrate [Travis CI](https://travis-ci.org) to help us catch any regressions, and we have [Hound CI](https://houndci.com/) watching for inconsistent coding style.
+Also, we integrate [Travis CI](https://travis-ci.org) to help us catch any regressions.
 
 Everyone who works on OneBody is super duper nice, and no one will ever tell you your code sucks. **We'll make every effort to help get your contribution into the project.**
 
@@ -31,7 +31,7 @@ If you're feeling uneasy about the process, go read through some of the [recent 
 
 ## How do I add i18n strings to view templates / How do all the translated strings get done?
 
-You only need to add your stuff to the appropriate file in the  English (`en`) locale at [config/locales/en](https://github.com/churchio/onebody/tree/master/config/locales/en).
+You only need to add your stuff to the appropriate file in the English (`en`) locale at [config/locales/en](https://github.com/churchio/onebody/tree/master/config/locales/en).
 
 All other translations are managed via [OneSky](http://churchio.oneskyapp.com/collaboration/project?id=11209) and you don't have to worry about them!
 
