@@ -1,6 +1,6 @@
 OneBody doesn't have much of an API yet, but there are [plans for building one](https://github.com/churchio/onebody/issues/556).
 
-It is possible to script the OneBody interface with curl or whatever ([this script](https://gist.github.com/seven1m/1cd2a73652a68bdb83a1) is an example of doing that). To make that a bit easier, we support HTTP Basic authentication, explained below.
+It is possible to script operations within OneBody using curl or whatever ([this script](https://gist.github.com/seven1m/1cd2a73652a68bdb83a1) is an example of doing that). To make that a bit easier, we support HTTP Basic authentication, explained below.
 
 ## Authentication
 
