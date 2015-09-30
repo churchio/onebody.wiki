@@ -1,4 +1,4 @@
-## Backups the quick and dirty way
+## Simple backups with mysqldump and tar
 
 Use `mysqldump` to export your SQL data, then create a compressed archive of it and all your OneBody files:
 
@@ -15,7 +15,13 @@ To do a restore of the SQL database, extract the tgz file, then:
 mysql -u root -p onebody < onebody.sql
 ```
 
-In the off chance that the photo files and attachments were lost, you also have a copy of them in your backup. Just copy them back to `/var/www/onebody/public/system`.
+If your photo files, attachments, documents, etc. were lost, you also have a copy of them in your backup. Just copy them back to `/var/www/onebody/public/system`.
+
+### Restoring to a different server
+
+You can also restore to a different server with OneBody installed! Just make sure the version of OneBody installed is the same or newer than the one that was running when you made the backup.
+
+See the [[Upgrade by Copying Data]] page for more help.
 
 ## Backups using the **Backup** gem
 
