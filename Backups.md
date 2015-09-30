@@ -12,6 +12,8 @@ tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody
 To do a restore of the SQL database, extract the tgz file, then:
 
 ```
+cd /var/www/onebody
+bundle exec rake db:create
 mysql -u root -p onebody < onebody.sql
 ```
 
