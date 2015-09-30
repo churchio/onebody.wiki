@@ -32,9 +32,10 @@ You *could* manually import data using the UI on a regular basis, but it is bett
 
 To sync data nightly (or whatever frequency you choose), you will need to find a way to export data from your existing ChMS automatically. One way to do that is to query data directly from the SQL database. (Unfortunately, this part is the hardest and there is no one-size-fits-all solution.)
 
-**TODO: write this section**
+Here are some tips to help you get the most out of your data:
 
-* Use `legacy_id` and `legacy_family_id` columns to link your external database IDs.
-* Use `relationships` string of the form `legacy_id[relationship],legacy_id[relationship]`, e.g. `1234[son],2345[daughter]`.
-* Use `classes` string of the form `code,code[role]`, e.g. `e123,s345[leader]`. See [[How Group Membership Works]] for more info.
-* Use [this ruby script](https://gist.github.com/seven1m/1cd2a73652a68bdb83a1) to sync data nightly.
+* Use `legacy_id` and `legacy_family_id` columns to link your external database IDs. This will make sure people and family records in the OneBody database can always be tied back to the records in your ChMS database.
+* You can sync relationship data from your ChMS to OneBody using the `relationships` string. Use the legacy_id and separate relationships with a comma, like this: `legacy_id[relationship],legacy_id[relationship]`, e.g. `1234[son],2345[daughter]`.
+* Use `classes` string of the form `code,code[role]`, e.g. `e123,s345[leader]`. See [[How Group Membership Works]] for more info. Roles are optional and do not currently display in the OneBody UI (though [there is an issue](https://github.com/churchio/onebody/issues/557) to expose them in the UI). 
+* Use [this ruby script](https://gist.github.com/seven1m/1cd2a73652a68bdb83a1) to sync data from your command line.
+* Automate calling the script every night using cron or another scheduling software.
