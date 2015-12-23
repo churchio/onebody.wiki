@@ -23,5 +23,5 @@ The only currently supported payment processor is Stripe, and we currently only 
 1. **Support more currencies.** Stripe supports many currencies and it would be relatively easy to change the code to support this. We would need to create a setting for the administrator to select a currency and use that for Stripe requests, as well as showing the correct currency to users.
 2. **Support manual transactions.** Online giving is not the only way churches take donations. Many churches would benefit from a central place to store this information that their members can access. It would be nice for a bookkeeper to be able to record manual transactions that would be tracked against OneBody users.
 3. **Support transaction downloading.** It would be great if users could download both/either a PDF and a CSV of their transactions. This would be fantastic for tax purposes in the US.
-3. **Support more payment processors.** Stripe is easy to set up, but it's not the cheapest. It would be great to support more processors.
-
+4. **Support more payment processors.** Stripe is easy to set up, but it's not the cheapest. It would be great to support more processors.
+5. **Support ACH/Echecks.** E-checks are a much cheaper method of online giving. It would be great to support that. I've seen rumors about Stripe offering ACH in beta, but I wasn't able to get much information on that. It may be necessary to explore other payment processors to make this happen.
