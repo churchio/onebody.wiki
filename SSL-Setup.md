@@ -16,3 +16,7 @@ TODO: improve this page.
    ```
 
 5. Restart Apache.
+
+If using Digital Ocean then this is simple, fast and free:  
+https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04
+
