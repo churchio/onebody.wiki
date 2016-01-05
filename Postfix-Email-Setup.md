@@ -93,3 +93,9 @@ whenever -w
 ```
 
 This will set your user's crontab so that it runs script/inbox once a minute.
+
+Additional information - emails sent by onebody may be treated as SPAM.
+To fix this:
+1. Ensure reverse dns is set up - with digital ocean just make sure your server name is the same as your dns name.
+2. Add an SPF record to your DNS record (TXT entry - there are tools that can be used to create this string). 
+3. You may need to ask users to add noreply@yourdomain.com to address books/contacts.
