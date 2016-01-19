@@ -1,6 +1,6 @@
 Operating System: Linux (Debian/Ubuntu recommended)
 
-This document will walk you through all the steps to install OneBody on a Ubuntu Linux server with Apache, MySQL, Ruby, and some other stuff. If you'd rather serve the app with Nginx, you can still follow a lot of the steps here, but also see [[Serving with Nginx and Passenger]].
+This document will walk you through all the steps to install OneBody on a Ubuntu Linux server with Apache, MySQL, Ruby, and some other stuff. If you'd rather serve the app with Nginx, you can still follow a lot of the steps here, but also see [[Serving with Nginx]].
 
 ## Beware
 
