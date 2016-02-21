@@ -14,8 +14,22 @@ When a string is changed in English, then we update the English strings in OneSk
 
 If the language to which you'd like to contribute is listed below, click the link and make a comment on the "issue" so we can add you to OneSky and the lead translator for that language can collaborate with you.
 
-If your language isn't listed below, then open a [new issue](https://github.com/churchio/onebody/issues/new) and let's get started!
+If your language isn't listed below, then open a [new issue](https://github.com/churchio/onebody/issues/new) and let us know what you'd like to work on. We'll add you to the OneSky project.
 
 ## Translators
 
-You can see a list of translations in the works and/or ongoing here: https://github.com/churchio/onebody/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+translation
+Here is a list of translations in the works:
+
+|Language/Locality      |Translators                   |
+|-----------------------|------------------------------|
+|Afrikaans              |https://github.com/attieretief|
+|Chinese (Simplified)   |https://github.com/oppih, https://github.com/qijun-jiang|
+|Danish                 |https://github.com/khebbie|
+|Dutch (Netherlands)    |https://github.com/stephanvd|
+|French                 |https://github.com/MaximeGir|
+|German                 |https://github.com/metaxy, https://github.com/pgeorgi|
+|Japanese               |https://github.com/juanpaulo|
+|Portuguese             |https://github.com/gustavobim, https://github.com/theprogramer|
+|Romanian               |https://github.com/georgebejan|
+|Russian                |https://github.com/rosko|
+|Spanish (Latin America)|https://github.com/abalbin|
