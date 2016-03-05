@@ -35,13 +35,13 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     On Debian Jessie there is a "nodejs" package, but not on older Debian releases. You may need to [install Node.js by following these steps from Joyent](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
 
-3. Install Ruby 2.1.2 or higher. Brightbox has a Ruby package for Ubuntu, which you can install like this:
+3. Install Ruby 2.2 or higher. Brightbox has a Ruby package for Ubuntu, which you can install like this:
 
     ```bash
     sudo apt-get install -y software-properties-common
     sudo apt-add-repository -y ppa:brightbox/ruby-ng
     sudo apt-get update
-    sudo apt-get install -y ruby2.1 ruby2.1-dev
+    sudo apt-get install -y ruby2.2 ruby2.2-dev
     ```
 
     If you're on Debian, you can follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby from source.
@@ -103,7 +103,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
 
-12. Add the [Passenger APT repository](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#install_add_apt_repo) from Phusion (follow directions at that link) and then run: 
+12. Add the [Passenger APT repository](https://www.phusionpassenger.com/library/install/apache/install/oss/trusty/) from Phusion (follow directions at that link) and then run: 
 
     ```bash
     sudo apt-get update
