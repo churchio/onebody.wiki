@@ -32,6 +32,14 @@ Here's how we tag and build a new release of OneBody:
 
 1. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with changes you put in `RELEASES.md`:
 
+1. Build Debian/Ubuntu package:
+
+    ```bash
+    ssh root@cube.71m.us
+    ./build_onebody_nightly
+    TODO
+    ```
+
 1. Build the OVF:
 
     ```bash
@@ -54,7 +62,6 @@ Here's how we tag and build a new release of OneBody:
 
 1. Update the latest version number on the following wiki pages:
     * [[Manual Installation]]
-    * [[Installation with Docker]] 
 
 1. Announce on:
 
