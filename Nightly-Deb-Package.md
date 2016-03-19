@@ -17,6 +17,8 @@ First, log in as root:
 
 ```
 echo "deb [arch=amd64] http://apt.church.io/debian/nightly jessie main" > /etc/apt/sources.list.d/onebody.list
+apt-get update
+apt-get install -y curl debian-keyring
 curl https://apt.church.io/gpg.key | apt-key add -
 apt-get update
 apt-get install onebody
