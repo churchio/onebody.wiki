@@ -2,7 +2,7 @@ Following are instructions for setting up a [Mailgun](http://www.mailgun.com) ac
 
 *For the instructions below, we're going to assume your OneBody domain is members.mychurch.com. Just replace that with your own domain everywhere below.*
 
-In the Mailgun web interface:
+**In the Mailgun web interface:**
 
 1. Create a domain. Make sure it matches exactly the domain you use for your OneBody website, e.g. if your OneBody site is members.mychurch.com, then your Mailgun email domain should also be members.mychurch.com. If you want to live dangerously, you can set it differently, but you'll need to [set your OneBody email_host](https://github.com/churchio/onebody/commit/6f531e1cd1301d1f26cab281de5402b71a97382f) to match.
 
@@ -16,7 +16,7 @@ In the Mailgun web interface:
 
 1. Under the "Domain information" section, take note of your SMTP Login and Password information.
 
-Finally, on your OneBody server:
+**On your OneBody server:**
 
 1. Create a copy of the mailgun example file (note: if you installed OneBody from a debian package this file already exists at `/etc/onebody/email.yml` and you can skip this step):
 
