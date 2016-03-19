@@ -33,6 +33,7 @@ Based on how you chose to **install** OneBody, there is a different method for h
 
 |Installation Method|How to Upgrade|
 |-------------------|--------------|
+|Debian/Ubuntu Package|`apt-get update && apt-get install onebody` and follow on-screen instructions (if any)|
 |DigitalOcean, Amazon EC2, OVF, Manual|[instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
 |Capistrano|`cap deploy` :-)|
 
