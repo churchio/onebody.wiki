@@ -37,7 +37,10 @@ Here's how we tag and build a new release of OneBody:
     ```bash
     ssh root@cube.71m.us
     ./build_onebody_nightly
-    TODO
+    scp onebody/build/deb/*.deb root@tripoli.71m.us:~/debs/
+    shh root@tripoli.71m.us
+    reprepro -b /var/repositories/ubuntu/stable includedeb trusty ~/debs/*_ubuntu_*.deb
+    reprepro -b /var/repositories/debian/stable includedeb jessie ~/debs/*_debian_*.deb
     ```
 
 1. Build the OVF:
