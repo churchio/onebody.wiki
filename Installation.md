@@ -1,3 +1,11 @@
+## Hardware Requirements
+
+OneBody needs to be installed on a server with at least 1 GB of memory and enough free disk space to accommodate your community's needs. We recommend at least 1 GB of disk space per 100 users, but your needs may be different. (The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.)
+
+Unfortunately, OneBody **cannot be installed on "shared hosting"** due to the very specific software requirements. You'll need a dedicated server or Virtual Private Server (VPS) to get everything running. We recommend DigitalOcean, Amazon EC2, or your own in-house hardware.
+
+## Install
+
 We have many different ways to install OneBody, based on your expertise/needs. Choose your own path:
 
 |Method|Difficulty|Time Needed|Advantage|
@@ -18,12 +26,6 @@ If you're not sure which way to go, or if you have any trouble, [join the Slack 
 * [[SSL Setup]]
 * [[Email Setup]]
 * [[Importing Data]]
-
-## Hardware Requirements
-
-OneBody needs to be installed on a server with at least 1 GB of memory and enough free disk space to accommodate your community's needs. We recommend at least 1 GB of disk space per 100 users, but your needs may be different. (The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.)
-
-Unfortunately, OneBody **cannot be installed on "shared hosting"** due to the very specific software requirements. You'll need a dedicated server or Virtual Private Server (VPS) to get everything running. We recommend DigitalOcean, Amazon EC2, or your own in-house hardware.
 
 ## How to Upgrade
 
