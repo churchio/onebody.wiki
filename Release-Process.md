@@ -1,7 +1,3 @@
-## Pre-Release
-
-1. Test Docker install and upgrade.
-
 ## Release!
 
 Here's how we tag and build a new release of OneBody:
