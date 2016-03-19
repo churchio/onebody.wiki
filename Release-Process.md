@@ -59,7 +59,7 @@ Here's how we tag and build a new release of OneBody:
     AWS_ACCESS_KEY=your-access-key AWS_SECRET_KEY=your-access-secret packer build -debug -only=amazon-ebs packer.json
     ```
 
-    Make **both** of the resulting AMIs "public".
+    Log into the Amazon web console and make **both** of the resulting AMIs "public".
 
     Copy the AMI identifiers and update the [[Amazon AMI]] wiki page.
 
