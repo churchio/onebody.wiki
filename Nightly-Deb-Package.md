@@ -2,7 +2,7 @@
 
 Currently, we only build packages for Ubuntu 14.04 x64 and Debian 8 (Jessie) x64. It **might** be possible to install these packages on different versions of Ubuntu/Debian, but we haven't tested that yet.
 
-## Ubuntu 14.04 LTS (Trusty Tahr)
+## Ubuntu 14.04 LTS (Trusty Tahr) x64
 
 ```
 echo "deb [arch=amd64] http://apt.church.io/ubuntu/nightly trusty main" | sudo tee /etc/apt/sources.list.d/onebody.list
@@ -11,7 +11,7 @@ sudo apt-get update
 sudo apt-get install onebody
 ```
 
-## Debian 8 (Jessie)
+## Debian 8 (Jessie) x64
 
 First, log in as root:
 
