@@ -13,7 +13,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 
 If you're not sure which way to go, or if you have any trouble, [join the Slack chat](http://chat.church.io/) or [post to the Google Group](https://groups.google.com/forum/#!forum/churchio) and ask for help!
 
-## Secondary Setup Steps
+## Next Steps
 
 * [[SSL Setup]]
 * [[Email Setup]]
