@@ -21,3 +21,11 @@ curl https://apt.church.io/gpg.key | apt-key add -
 apt-get update
 apt-get install onebody
 ```
+
+## Nightly Packages
+
+We also build OneBody nightly from the bleeding-edge master branch. No guarantees here!
+
+To install nightly packages, just replace "stable" above with "nightly". All other steps are the same.
+
+To upgrade from a nightly package back to a stable package, you might need to first uninstall the existing package.
