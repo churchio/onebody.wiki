@@ -1,6 +1,6 @@
 OneBody must have access to an email server to send and receive email.
 
-Choose one of the following paths to set up email on your host:
+We recommend using Mailgun as it's easy and free for most churches.
 
 |Method|Difficulty|Time Needed|Pros|Cons|
 |------|----------|-----------|----|----|
