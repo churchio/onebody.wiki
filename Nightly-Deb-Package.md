@@ -1,6 +1,6 @@
 **THIS WILL INSTALL THE LATEST BLEEDING EDGE CODE FROM MASTER AND CAN POTENTIALLY CAUSE LOSS OF DATA IF THERE IS A BUG. Please [[back up your database|Backups]] if losing data would make you sad.**
 
-Currently, we only build packages for Ubuntu 14.04 x64 and Debian Jessie x64. It **might** be possible to install these packages on different versions of Ubuntu/Debian, but we haven't tested that yet.
+Currently, we only build packages for Ubuntu 14.04 x64 and Debian 8.3 (Jessie) x64. It **might** be possible to install these packages on different versions of Ubuntu/Debian, but we haven't tested that yet.
 
 ## Ubuntu 14.04 LTS (Trusty Tahr)
 
