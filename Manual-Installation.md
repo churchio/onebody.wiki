@@ -58,7 +58,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
-    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.4.0`.
+    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.5.0`.
 
 5. Make sure Apache will be able to write tmp files and logs and such:
 
@@ -86,7 +86,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     ```bash
     sudo gem install bundler
-    bundle install
+    bundle install --deployment
     ```
 
     Do not continue if you get an error saying something could not be downloaded/compiled/installed. There may be other development packages that need to be installed here, like "libxml", so read the errors carefully, install the needed stuff, then come back and run this command again.
@@ -194,16 +194,22 @@ You need to set up your email server for outgoing email. Since signing up sends 
 ```bash
 cd /var/www/onebody
 git fetch origin
-git checkout 3.4.0
-bundle install
+git checkout 3.5.0
+bundle install --deployment
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
 ```
 
-(Replace `3.4.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
+(Replace `3.5.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
 
 ### Version-Specific Upgrade Information
+
+#### Upgrading from 3.4.0 to 3.5.0
+
+Note: We switched back to using `bundle install --deployment`, and upgrade instructions above include it.
+
+If you admin dashboard isn't working, fix the permission on your `tmp/cache` folder: `chmod -R 777 /var/www/onebody/tmp`.
 
 #### Upgrading from 3.3.0 to 3.4.0
 
