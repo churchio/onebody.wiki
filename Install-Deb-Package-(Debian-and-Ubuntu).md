@@ -9,6 +9,7 @@ echo "deb [arch=amd64] http://apt.church.io/ubuntu/stable trusty main" | sudo te
 apt-get update
 apt-get install -y curl
 curl https://apt.church.io/gpg.key | sudo apt-key add -
+apt-get update
 sudo apt-get install onebody
 ```
 
@@ -24,6 +25,7 @@ echo "deb [arch=amd64] http://apt.church.io/debian/stable jessie main" > /etc/ap
 apt-get update
 apt-get install -y curl debian-keyring
 curl https://apt.church.io/gpg.key | apt-key add -
+apt-get update
 apt-get install onebody
 ```
 
