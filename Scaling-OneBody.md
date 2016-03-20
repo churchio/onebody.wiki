@@ -32,20 +32,9 @@ To increase the number of back-end servers and handle more concurrent users, fol
 
    Depending on which web server you are running, choose the appropriate section below:
 
-   **Apache**
-
-   Add a `BalancerMember` entry for each back-end server, like this:
-
-   ```
-   <Proxy "balancer://onebody">
-       BalancerMember "http://localhost:3000"
-       BalancerMember "http://localhost:3001"
-   </Proxy>
-   ProxyPass / balancer://onebody/
-   ProxyPassReverse / balancer://onebody/
-   ```
-
    **Ningx**
+
+   Your config file is probably at `/etc/nginx/sites-available/onebody`.
 
    Add a `upstream` `server` entry for each back-end server, like this:
 
@@ -63,6 +52,21 @@ To increase the number of back-end servers and handle more concurrent users, fol
            proxy_pass http://onebody;
        }
    }
+   ```
+
+   **Apache**
+
+   Your config might be at `/etc/apache2/sites-available/000-default.conf` or similar.
+
+   Add a `BalancerMember` entry for each back-end server, like this:
+
+   ```
+   <Proxy "balancer://onebody">
+       BalancerMember "http://localhost:3000"
+       BalancerMember "http://localhost:3001"
+   </Proxy>
+   ProxyPass / balancer://onebody/
+   ProxyPassReverse / balancer://onebody/
    ```
 
 1. Reload your web server:
