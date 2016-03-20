@@ -66,3 +66,9 @@ You should definitely log in and change this password if you ever intend to expo
 ## Deploying in Production
 
 You can help write this section! How are you using this appliance?
+
+## Troubleshooting
+
+If you get a black screen on boot in VirtualBox, here is how to fix it:
+
+![](http://church.io/docs/img/disable_nested_paging.png)
