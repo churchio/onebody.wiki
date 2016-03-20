@@ -9,6 +9,9 @@ sudo apt-get update
 sudo apt-get install onebody
 ```
 
+Now follow the on-screen instructions to set up the database and web server.
+
+
 ## Debian 8 (Jessie) x64
 
 First, log in as root:
@@ -22,7 +25,17 @@ apt-get update
 apt-get install onebody
 ```
 
-## Nightly Packages
+Now follow the on-screen instructions to set up the database and web server.
+
+## How to Upgrade
+
+```
+[sudo] apt-get update
+[sudo] apt-get install onebody
+```
+
+
+## Nightly Packages (Master Branch)
 
 We also build OneBody nightly from the bleeding-edge master branch. No guarantees here!
 
