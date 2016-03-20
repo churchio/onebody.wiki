@@ -62,3 +62,15 @@ By default, OneBody only runs a single back-end server instance. This conserves 
        }
    }
    ```
+
+1. Reload your web server:
+
+   ```
+   sudo service apache2 reload
+   ```
+
+   ...or...
+
+   ```
+   sudo nginx -s reload
+   ```
