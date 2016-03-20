@@ -2,6 +2,8 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 
 |AMI ID      |Region                   |OneBody Version|
 |------------|-------------------------|---------------|
+|ami-0635376c|us-east-1 (N. Virginia)  |**3.5.0**      |
+|ami-39b0c259|us-west-1 (N. California)|**3.5.0**      |
 |ami-7257611a|us-east-1 (N. Virginia)  |3.4.0          |
 |ami-9d0dedd9|us-west-1 (N. California)|3.4.0          |
 
