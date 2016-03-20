@@ -11,10 +11,13 @@ To increase the number of back-end servers and handle more concurrent users, fol
    ```
 
    Replace `2` with the number of back-end servers you want to start.
+
    We recommend you only increment this by a small amount each time,
    taking special care not to start more than your machine can handle.
    See [linuxatemyram.com](http://www.linuxatemyram.com/) for help using
-   the `free` command on Linux to see memory usage.
+   the `free` command on Linux to see memory usage. Also note that Rails
+   processes tend to consume more RAM once their "warmed up" than they do
+   when they're first started.
 
    Each back-end server has its own port, starting with 3000. Each back-end server
    beyond the first increments this number. So, if you have 2 back-end servers, your
