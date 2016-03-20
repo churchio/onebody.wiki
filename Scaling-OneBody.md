@@ -72,11 +72,11 @@ To increase the number of back-end servers and handle more concurrent users, fol
 1. Reload your web server:
 
    ```
-   sudo service apache2 reload
+   sudo nginx -s reload
    ```
 
    ...or...
 
    ```
-   sudo nginx -s reload
+   sudo service apache2 reload
    ```
