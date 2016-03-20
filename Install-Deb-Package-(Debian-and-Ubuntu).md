@@ -31,6 +31,7 @@ apt-get install onebody
 
 Now follow the on-screen instructions to set up the database and web server.
 
+
 ## How to Upgrade
 
 ```
@@ -38,6 +39,10 @@ Now follow the on-screen instructions to set up the database and web server.
 [sudo] apt-get install onebody
 ```
 
+
+## Scaling OneBody
+
+Read [[Scaling OneBody]] if you have lots of RAM and want to handle lots of users.
 
 ## Nightly Packages (Master Branch)
 
