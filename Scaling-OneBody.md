@@ -2,6 +2,8 @@
 
 By default, OneBody only runs a single back-end server instance. This conserves RAM on small servers, but can also get bogged down if you have a lot of users hitting the server at the same time (especially if you use OneBody Check-in).
 
+To increase the number of back-end servers and handle more concurrent users, follow these steps:
+
 1. Set the number of back-end servers.
 
    ```
