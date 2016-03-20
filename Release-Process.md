@@ -56,8 +56,10 @@ Here's how we tag and build a new release of OneBody:
 1. Build the AMI:
 
     ```bash
-    AWS_ACCESS_KEY=your-access-key AWS_SECRET_KEY=your-access-secret packer build -debug -only=amazon-ebs packer.json
+    AWS_ACCESS_KEY=your-access-key AWS_SECRET_KEY=your-access-secret packer build -only=amazon-ebs -var 'version=x.y.z' packer.json
     ```
+
+    (Replace `x.y.z` with the current version number.)
 
     Log into the Amazon web console and make **both** of the resulting AMIs "public".
 
