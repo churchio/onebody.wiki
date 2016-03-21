@@ -42,3 +42,5 @@ Based on how you chose to **install** OneBody, there is a different method for h
 |Capistrano|`cap deploy` :-)|
 
 Alternatively, if you'd rather install OneBody from a fresh download (using any of the techniques at the top of this page), you can then [[Upgrade by Copying Data]] from your old install to the new one.
+
+If you installed using the DigitalOcean installer prior to March 21, 2016, you may wish to [[convert your install to use the Debian/Ubuntu package|Replace a Manual Install with Deb Package]], which will make future upgrades much easier.
