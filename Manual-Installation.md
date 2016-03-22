@@ -209,7 +209,7 @@ touch tmp/restart.txt
 
 Note: We switched back to using `bundle install --deployment`, and upgrade instructions above include it.
 
-If you admin dashboard isn't working, fix the permission on your `tmp/cache` folder: `chmod -R 777 /var/www/onebody/tmp`.
+If your admin dashboard isn't working, fix the permission on your `tmp/cache` folder: `chmod -R 777 /var/www/onebody/tmp`.
 
 #### Upgrading from 3.3.0 to 3.4.0
 
