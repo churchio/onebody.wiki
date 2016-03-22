@@ -46,7 +46,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     If you're on Debian, you can follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby from source.
 
-    Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.1.2" (or a newer version) in your console.
+    Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.2.0" (or a newer version) in your console.
 
 4. Now, let's get the OneBody source code!
 
