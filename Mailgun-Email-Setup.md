@@ -44,6 +44,24 @@ Following are instructions for setting up a [Mailgun](http://www.mailgun.com) ac
 ## Troubleshooting
 
 * For some new accounts, DigitalOcean is blocking SMTP ports. [File a support ticket](https://cloud.digitalocean.com/support) to get them to lift that block.
+
 * Use the Mailgun "Logs" tab to see if there are any error messages.
+
 * Ensure your `email.yml` config file is formatted properly. Indentation should use two spaces (no tabs).
+
 * Make sure to restart your server for the changes to take effect.
+
+* I just can't get it to work!
+
+  Try this in a terminal on your server:
+
+  ```
+   ⚡ gem install pony
+   ⚡ irb -r pony
+   irb(main):001:0> Pony.mail(to: 'YOUR_EMAIL', from: 'YOUR_EMAIL', subject: 'test', body: 'hello', via: :smtp, via_options: { address: 'smtp.mailgun.org', port: 587, user_name: 'MG_USER_NAME', password: 'MG_PASSWORD', domain: 'members.factoledo.org', authentication: :plain })
+   => #<Mail::Message:20807040>
+   ```
+
+   If the email is sent, then something is probably wrong with your `email.yml` config. Check that.
+
+   If the email fails, check your user name, password, and sending domain.
