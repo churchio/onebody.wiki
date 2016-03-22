@@ -11,7 +11,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 |Method|Difficulty|Time Needed|Advantage|
 |------|----------|-----------|---------|
 |[Automated DigitalOcean Installer](http://installer.71m.us/install?url=https%3A%2F%2Fgithub.com%2Fchurchio%2Fonebody)|Easy|~ 10mins|Just two clicks|
-|[[Debian/Ubuntu Package|Install Deb Package (Debian and Ubuntu)]] **EXPERIMENTAL**|Moderate| ~ 15mins|Use your own Ubuntu or Debian server|
+|[[Debian/Ubuntu Package|Install Deb Package (Debian and Ubuntu)]]|Moderate| ~ 15mins|Use your own Ubuntu or Debian server|
 |[[Amazon EC2 (AMI)|Amazon AMI]]|Moderate|~ 15mins|Leverage Amazon's infrastructure|
 |[[OVF (VirtualBox/VMWare)|Virtual Appliance]]|Moderate|~ 15mins*|Use your existing virtualization infrastructure|
 |[[Manual|Manual Installation]]|Advanced|~ 1hr|Full control over your machine|
