@@ -16,7 +16,7 @@ See the [[Installation]] page for other ways to install OneBody.
 * [Slack Chat](http://chat.church.io/)
 * [Google Group](http://groups.google.com/group/churchio)
 
-## Development
+## Improve OneBody
 
 Check out the [Readme](https://github.com/churchio/onebody/blob/master/README.md) if you want to get everything set up in a dev environment. Then start hacking!
 
