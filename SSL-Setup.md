@@ -1,6 +1,9 @@
 TODO: improve this page.
 
-1. Get an SSL certificate.
+1. Get and install an SSL certificate. If using Digital Ocean then this is simple:
+
+   * [Instructions for Nginx](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04)
+   * [Instructions for Apache](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04)
 
 2. Setup Apache to only serve OneBody on SSL port 443.
 
@@ -16,7 +19,3 @@ TODO: improve this page.
    ```
 
 5. Restart Apache.
-
-If using Digital Ocean then this is simple, fast and free:  
-https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04
-
