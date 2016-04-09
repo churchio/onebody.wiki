@@ -1,6 +1,12 @@
 ## Hardware Requirements
 
-OneBody needs to be installed on a server with at least 1 GB of memory and enough free disk space to accommodate your community's needs. We recommend at least 1 GB of disk space per 100 users, but your needs may be different. (The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.)
+| Resource     | Minimum              |
+|--------------|----------------------|
+| Memory (RAM) | 1 GiB                |
+| Disk Space   | 1 GiB per 100 users* |
+| Shell Access | Root                 |
+
+*The user database is usually quite small, but documents and photos can take up a lot of disk space, so plan accordingly.
 
 Unfortunately, OneBody **cannot be installed on "shared hosting"** due to the very specific software requirements. You'll need a dedicated server or Virtual Private Server (VPS) to get everything running. We recommend DigitalOcean, Amazon EC2, or your own in-house hardware.
 
