@@ -23,7 +23,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 |[[Manual|Manual Installation]]|Advanced|~ 1hr|Full control over your machine|
 |[[Capistrano|Deployment with Capistrano]]|Advanced|~ 30mins|Automate your deployment and future upgrades|
 
-*not counting the time to download the file
+*Plus the time it takes to download a 1 GiB file.
 
 If you're not sure which way to go, or if you have any trouble, [join the Slack chat](http://chat.church.io/) or [post to the Google Group](https://groups.google.com/forum/#!forum/churchio) and ask for help!
 
