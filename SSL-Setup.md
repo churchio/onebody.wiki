@@ -3,7 +3,7 @@
    * [Instructions for Nginx](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04)
    * [Instructions for Apache](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04)
 
-2. Setup Apache to only serve OneBody on SSL port 443.
+2. Setup Apache/Nginx to only serve OneBody on SSL port 443.
 
 3. Redirect non-SSL traffic to the secure site.
 
@@ -26,4 +26,4 @@
    exit
    ```
 
-5. Restart Apache.
+5. Restart Apache/Nginx.
