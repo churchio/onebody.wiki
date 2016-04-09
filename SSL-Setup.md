@@ -1,6 +1,4 @@
-TODO: improve this page.
-
-1. Get and install an SSL certificate. If using Digital Ocean then this is simple:
+1. Get and install an SSL certificate:
 
    * [Instructions for Nginx](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04)
    * [Instructions for Apache](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04)
