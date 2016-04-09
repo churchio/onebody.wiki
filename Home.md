@@ -21,6 +21,8 @@ See the [[Installation]] page for other ways to install OneBody.
 
 Check out the [Readme](https://github.com/churchio/onebody/blob/master/README.md) if you want to get everything set up in a dev environment. Then start hacking!
 
+Join our [Slack Chat](http://chat.church.io/) and discuss your ideas.
+
 We've assembled some common questions and answers in [[FAQs for Contributors]].
 
 Check out the [[Roadmap]] to see where we're (most likely) going with the project.
