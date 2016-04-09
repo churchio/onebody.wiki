@@ -14,6 +14,16 @@
    RAILS_ENV=production bundle exec rails console
    Setting.set_global('Features', 'SSL', true)
    Site.current.save
+   exit
+   ```
+
+   If you installed the deb package, getting a console is a bit different:
+
+   ```
+   onebody run rails console
+   Setting.set_global('Features', 'SSL', true)
+   Site.current.save
+   exit
    ```
 
 5. Restart Apache.
