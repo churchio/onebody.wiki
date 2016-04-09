@@ -16,7 +16,7 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 
 ### 2. Office
 
-- [ ] Custom Fields - [Issue](https://github.com/churchio/onebody/issues/179) Created, Initial Wireframes posted, Discussion happening.
+- [ ] [Custom Fields](https://github.com/churchio/onebody/issues/179)
 - [x] [Reporting](https://github.com/churchio/onebody/wiki/Roadmap:-Reporting)
 - [ ] Class rosters (extension of Groups and Attendance)
 - [ ] [Giving](https://github.com/churchio/onebody/wiki/Roadmap:-Giving)
