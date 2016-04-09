@@ -14,6 +14,7 @@ See the [[Installation]] page for other ways to install OneBody.
 * [README File](http://github.com/seven1m/onebody/blob/master/README.md)
 * [Wiki Page Index](https://github.com/churchio/onebody/wiki/_pages) (lots of pages!)
 * [Slack Chat](http://chat.church.io/)
+* [Twitter](https://twitter.com/church_io)
 * [Google Group](http://groups.google.com/group/churchio)
 
 ## Improve OneBody
