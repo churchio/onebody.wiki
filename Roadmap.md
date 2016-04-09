@@ -11,7 +11,7 @@ Thanks for being interested in where we're going. At a 10,000 foot view, here's 
 - [ ] Integration with Twitter and Facebook (at least for login, but maybe more)
       - [x] Login
       - [ ] post status updates
-- [ ] Kids Check-in - [in progress](https://github.com/churchio/onebody/tree/checkin-kiosk).
+- [ ] Check-in
 - [ ] Add invite functionality (invite people to join the community)
 
 ### 2. Office
