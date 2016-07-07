@@ -8,7 +8,7 @@ If you did a [[Manual Installation]] of OneBody, or if you installed using our [
 
    Enter "onebody" for the password when prompted (unless you changed it to something else).
 
-1. Follow the instructions [here|Install Deb Package (Debian and Ubuntu)]] to install the deb package on your machine. Do **not** install nginx as suggested by the package itself -- we'll use your existing Apache server instead.
+1. Follow the instructions [[here|Install Deb Package (Debian and Ubuntu)]] to install the deb package on your machine. Do **not** install nginx as suggested by the package itself -- we'll use your existing Apache server instead.
 
 1. Copy the user-generated files (documents, pictures, etc.) over to the new install directory:
 
