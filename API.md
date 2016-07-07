@@ -19,6 +19,15 @@ curl -u admin@example.com:APIKEYHERE http://onebody.yoursite.com/...
 
 To create an API key, you can use the Rails console:
 
+- If you installed with the [deb package](Install-Deb-Package-%28Debian-and-Ubuntu%29):
+```
+onebody run rails console
+me = Person.where(email: 'your-email@example.com').first
+me.api_key = SecureRandom.hex(25) # 50 hex digits
+me.save!
+```
+
+- Other installation methods:
 ```
 bundle exec rails console
 me = Person.where(email: 'your-email@example.com').first
