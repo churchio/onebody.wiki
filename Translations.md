@@ -18,6 +18,7 @@ Here is a list of translations in the works:
 |-----------------------|--------------------------------------------------------------|
 |Afrikaans              |https://github.com/attieretief                                |
 |Chinese (Simplified)   |https://github.com/oppih, https://github.com/qijun-jiang      |
+|Czech                  |https://github.com/jsuchome, https://github.com/josefkauc     |
 |Danish                 |https://github.com/khebbie                                    |
 |Dutch (Netherlands)    |https://github.com/stephanvd                                  |
 |French                 |https://github.com/MaximeGir                                  |
