@@ -41,7 +41,7 @@ Here's how we tag and build a new release of OneBody:
     ```
 
     ```bash
-    shh root@tripoli.71m.us
+    ssh root@tripoli.71m.us
     reprepro -b /var/repositories/ubuntu/stable includedeb trusty ~/debs/ubuntu-14.04/*.deb
     reprepro -b /var/repositories/ubuntu/stable includedeb xenial ~/debs/ubuntu-16.04/*.deb
     reprepro -b /var/repositories/debian/stable includedeb jessie ~/debs/debian-8/*.deb
