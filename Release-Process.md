@@ -51,7 +51,7 @@ Here's how we tag and build a new release of OneBody:
 
     ```bash
     cd build
-    packer build -only=virtualbox-iso packer.json
+    packer build -on-error=abort -only=virtualbox-iso packer.json
     cd output-virtualbox-iso
     zip onebody-x.y.z-1.zip onebody-disk1.vmdk onebody.ovf
     rsync -avzP --partial *.zip root@church.io:/var/www/statics/church.io/downloads/onebody/virtual-appliance/
