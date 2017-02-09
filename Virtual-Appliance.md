@@ -6,7 +6,7 @@ Instructions below give an example of how to install the OVF in VirtualBox, but 
 
     These instructions show how to import the OVF using VirtualBox. You should consult your software's documentation for instructions specific to you.
 
-2. Download the latest zip file here: [downloads.church.io](http://downloads.church.io). Unzip the file somewhere on your hard drive where the contents can be stored permanently.
+2. Download the latest zip file here: [downloads.church.io](https://church.io/downloads/onebody/virtual-appliance/). Unzip the file somewhere on your hard drive where the contents can be stored permanently.
 
 3. Import the appliance by selecting the `onebody.ovf` file you just got from the zip file.
 
