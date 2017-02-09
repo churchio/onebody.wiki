@@ -1,11 +1,11 @@
 We've used Packer.io to build an Amazon AMI (two actually), which you can use to build an instance on Amazon EC2 in moments!
 
-|AMI ID      |Region                   |OneBody Version|
-|------------|-------------------------|---------------|
-|ami-0635376c|us-east-1 (N. Virginia)  |**3.5.0**      |
-|ami-39b0c259|us-west-1 (N. California)|**3.5.0**      |
-|ami-7257611a|us-east-1 (N. Virginia)  |3.4.0          |
-|ami-9d0dedd9|us-west-1 (N. California)|3.4.0          |
+|AMI ID      |Region                   |OneBody Version            |
+|------------|-------------------------|---------------------------|
+|ami-f7ae6ee1|us-east-1 (N. Virginia)  |**3.6.0 (current version)**|
+|ami-d9603cb9|us-west-1 (N. California)|**3.6.0 (current version)**|
+|ami-0635376c|us-east-1 (N. Virginia)  |3.5.0                      |
+|ami-39b0c259|us-west-1 (N. California)|3.5.0                      |
 
 ![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
 
