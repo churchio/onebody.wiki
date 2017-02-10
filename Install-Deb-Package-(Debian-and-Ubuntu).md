@@ -1,5 +1,3 @@
-**This is the very beginning of our deb package. Be prepared for bugs as we work through it. Thanks for your patience!**
-
 We build packages for Ubuntu 16.04 x64, Ubuntu 14.04 x64 and Debian 8 (Jessie) x64. It **might** be possible to install these packages on different versions of Ubuntu/Debian, but we haven't tested that yet.
 
 ## Ubuntu 16.04 LTS (Xenial Xerus) x64
