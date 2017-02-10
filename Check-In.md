@@ -1,5 +1,7 @@
 TODO: Turn this into a proper help page [here](http://church.io/onebody/help).
 
+**NOTE: Check-in is currently very broken. No one is using it AFAIK, so fixing it is low on the priority list.**
+
 OneBody as of version 3.4.0 supports check-in using the following hardware:
 
 * barcode scanner
