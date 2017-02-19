@@ -4,7 +4,7 @@ Here's how we tag and build a new release of OneBody:
 
 1. Update the `VERSION` file in the root of the repo with the new version number.
 
-1. Update the `RELEASES.md` file in the root of the repo with a broad overview of features and bug fixes, and (if applicable) any release-specific upgrade instructions. (I usually use `git log previous..HEAD --oneline` to see list of all changes.)
+1. Update the `CHANGELOG.md` file in the root of the repo with a broad overview of features and bug fixes, and (if applicable) any release-specific upgrade instructions. (I usually use `git log previous..HEAD --oneline` to see list of all changes.)
 
 1. Commit with the message "Release x.y.z" (where `x.y.z` is the version number).
 
@@ -30,7 +30,7 @@ Here's how we tag and build a new release of OneBody:
     git push --tags
     ```
 
-1. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with changes you put in `RELEASES.md`:
+1. Update [the release on GitHub](https://github.com/churchio/onebody/releases) with changes you put in `CHANGELOG.md`:
 
 1. Build Debian/Ubuntu package:
 
