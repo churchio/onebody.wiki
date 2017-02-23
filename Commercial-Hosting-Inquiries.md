@@ -14,7 +14,7 @@ So, yes do it! I just ask that you follow these rules:
 
 4. If a support question results in a found bug, please fix the bug and submit a Pull Request. If you absolutely don't know where to start, then chat me and ask for some advice, but not before you do some digging yourself.
 
-## Promotion on http://church.io
+## Promotion on https://church.io
 
 I intend to create a page on http://church.io pointing people to hosting options. If your hosting option isn't crappy, then I'll link to it.
 
