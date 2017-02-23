@@ -16,7 +16,7 @@ So, yes do it! I just ask that you follow these rules:
 
 ## Promotion on https://church.io
 
-I intend to create a page on http://church.io pointing people to hosting options. If your hosting option isn't crappy, then I'll link to it.
+I intend to create a page on https://church.io pointing people to hosting options. If your hosting option isn't crappy, then I'll link to it.
 
 If there are more than one commercial option, I will do my best not to choose favorites.
 
