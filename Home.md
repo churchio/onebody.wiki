@@ -4,8 +4,6 @@ You can see screenshots and a feature list at https://church.io.
 
 ## Install Now
 
-[![Install on DigitalOcean](http://installer.71m.us/button.svg)](http://installer.71m.us/install?url=https://github.com/churchio/onebody)
-
 See the [[Installation]] page for other ways to install OneBody.
 
 ## Get Help
