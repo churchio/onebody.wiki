@@ -61,7 +61,7 @@ At minimum you'll need an `MX` record pointing to your domain name.
 
 ## 3. Testing Delivery
 
-Now, send a message to test@yourdomain.com. Now, let's check to see if the email arrived...
+Now, send a message to test@members.mychurch.com. Now, let's check to see if the email arrived...
 
 ```
 su -l onebodymail
