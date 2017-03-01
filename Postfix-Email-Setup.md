@@ -96,6 +96,7 @@ Check that something is there. A new file should appear in this directory every 
       smtp:
         address:   "localhost"
         domain:    "YOUR_DOMAIN"
+        enable_starttls_auto: false
     ```
 
 3.  Test that the script works:
