@@ -104,7 +104,9 @@ Check that something is there. A new file should appear in this directory every 
     onebody run script/inbox -e production localhost onebodymail PASSWORD_YOU_SET_EARLIER
     ```
 
-    This script should produce no output. If the test email was to a valid OneBody address and from a recognizable email (from a user within OneBody), then you should either get a reply or the message should send on. The easiest way to test is to:
+    This script should produce no output. If the test email was to a valid OneBody address and from a recognizable email (from a user within OneBody), then the message should disappear from the `/home/onebodymail/Maildir/new` directory.
+
+    If you want to test actual mail delivery within the OneBody system, then:
 
     1. Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
     2. Create a test group with one person in it (you), and give it an email address.
