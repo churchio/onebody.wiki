@@ -8,7 +8,7 @@ We have a page for that: [[Using Vagrant]]
 
 That's completely up to you. It helps if your editor supports syntax highlighting for Ruby, Haml, and CoffeeScript.
 
-If you're not sure what to use, [Sublime Text](http://www.sublimetext.com/) is a good choice.
+If you're not sure what to use, [Atom](https://atom.io/) is a good choice.
 
 ## How can I make sure my code is good enough?
 
@@ -22,6 +22,8 @@ Everyone who works on OneBody is super duper nice, and no one will ever tell you
 
 ## What if I don't like the idea of putting my stuff out there in a Pull Request for all to see?
 
+First, I'd try to convince you not to worry about it! Every experienced developer remembers what it's like in the beginning. But, I can't convince you to just submit your code as it is...
+
 You can do some things on your local computer to catch bugs and inconsistent coding style:
 
 * Run the test suite. The [README](https://github.com/churchio/onebody/blob/master/README.md) has instructions for getting it all set up, then running it is as simple as typing `rspec`.
@@ -33,7 +35,7 @@ If you're feeling uneasy about the process, go read through some of the [recent 
 
 You only need to add your stuff to the appropriate file in the English (`en`) locale at [config/locales/en](https://github.com/churchio/onebody/tree/master/config/locales/en).
 
-All other translations are managed via [OneSky](http://churchio.oneskyapp.com/collaboration/project?id=11209) and you don't have to worry about them!
+All other translations are managed by our team of translators and you don't have to worry about them!
 
 ## Will missing translation strings cause errors on the site?
 
