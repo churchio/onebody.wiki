@@ -4,7 +4,7 @@ You can see screenshots and a feature list at https://church.io.
 
 ## Install Now
 
-See the [[Installation]] page for other ways to install OneBody.
+See the [[Installation]] page for all the different ways to install OneBody.
 
 ## Get Help
 
