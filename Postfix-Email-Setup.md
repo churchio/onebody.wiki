@@ -72,40 +72,64 @@ Check that something is there. A new file should appear in this directory every 
 
 ## 4. Testing Login
 
-Test that OneBody can authenticate with pop to your mailbox:
+1.  Get back to your regular login (not onebodymail):
 
-```
-exit
-(get back to your normal login)
-cd /etc/onebody
-vim email.yml (set the username and password in the "pop" section appropriately)
-script/inbox -e production
-```
+    ```
+    exit
+    ```
 
-This script should produce no output. If the test email was to a valid OneBody address and from a recognizable email (from a user within OneBody), then you should either get a reply or the message should send on. The easiest way to test is to:
+2.  Edit your email config:
 
-1. Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
-2. Create a test group with one person in it (you), and give it an email address.
-3. Send a test message to that email address.
-4. Run `script/inbox -e production` to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
+    ```
+    cd /etc/onebody
+    vim email.yml
+    ```
 
-If that works, you should:
+    The config should look something like this:
 
-1. See the message when you view the group via the web.
-2. Get the email sent back to you as a member of the group.
+    ```
+    production:
+      pop:
+        host:      "localhost"
+        username:  "onebodymail"
+        password:  "PASSWORD_YOU_SET_EARLIER"
+      smtp:
+        address:   "localhost"
+        domain:    "YOUR_DOMAIN"
+    ```
 
-If all that worked, then there's only one more thing to do...
+3.  Test that the script works:
+
+    ```
+    onebody run script/inbox -e production localhost onebodymail PASSWORD_YOU_SET_EARLIER
+    ```
+
+    This script should produce no output. If the test email was to a valid OneBody address and from a recognizable email (from a user within OneBody), then you should either get a reply or the message should send on. The easiest way to test is to:
+
+    1. Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
+    2. Create a test group with one person in it (you), and give it an email address.
+    3. Send a test message to that email address.
+    4. Run `script/inbox -e production` to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
+
+    If that works, you should:
+
+    1. See the message when you view the group via the web.
+    2. Get the email sent back to you as a member of the group.
+
+    If all that worked, then there's only one more thing to do...
 
 ## 5. Automate with Crontab
 
 ```
-whenever -w
+onebody run whenever -w
 ```
+
+**NOTE: this currently generates a bad crontab and I'm working on a fix now... -Tim**
 
 This will set your user's crontab so that it runs script/inbox once a minute.
 
-Additional information - emails sent by onebody may be treated as SPAM.
-To fix this:
+Additional information - emails sent by onebody may be treated as SPAM without a bit of extra work. To fix this:
+
 1. Ensure reverse dns is set up - with digital ocean just make sure your server name is the same as your dns name.
 2. Add an SPF record to your DNS record (TXT entry - there are tools that can be used to create this string). 
 3. You may need to ask users to add noreply@yourdomain.com to address books/contacts.
