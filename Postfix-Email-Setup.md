@@ -77,8 +77,8 @@ Test that OneBody can authenticate with pop to your mailbox:
 ```
 exit
 (get back to your normal login)
-cd /var/www/onebody
-vim config/email.yml (set the username and password in the "pop" section appropriately)
+cd /etc/onebody
+vim email.yml (set the username and password in the "pop" section appropriately)
 script/inbox -e production
 ```
 
