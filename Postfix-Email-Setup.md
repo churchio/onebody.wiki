@@ -127,21 +127,6 @@ Check that something is there. A new file should appear in this directory every 
 onebody run whenever -w
 ```
 
-**NOTE: this currently generates a bad crontab and I'm working on a fix now... -Tim**
-
-In the meantime, update your crontab like this:
-
-```
-su -l onebody
-crontab -e
-```
-
-Add the following:
-
-```
-* * * * * onebody run script/inbox -e production localhost onebodymail PASSWORD_YOU_SET_EARLIER
-```
-
 This will set your user's crontab so that it runs script/inbox once a minute.
 
 Additional information - emails sent by onebody may be treated as SPAM without a bit of extra work. To fix this:
