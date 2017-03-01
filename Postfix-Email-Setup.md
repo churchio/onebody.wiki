@@ -10,51 +10,54 @@ At minimum you'll need an `MX` record pointing to your domain name.
 
 ## 2. Install Postfix
 
-Install Postfix and Courier POP on your server:
+1.  Install Postfix and Courier POP on your server:
 
-```
-sudo apt-get install postfix courier-pop
-```
+    ```
+    sudo apt-get install postfix courier-pop
+    ```
 
-When prompted, choose "Internet Site" for the Postfix configuration.
+    When prompted, choose "Internet Site" for the Postfix configuration.
 
-When prompted for the system name, enter the same domain you use to access OneBody, e.g. members.mychurch.com or whatever.
+    When prompted for the system name, enter the same domain you use to access OneBody, e.g. members.mychurch.com or whatever.
 
-Next, create a user:
+2.  Next, create a user:
 
-```
-sudo adduser onebodymail
-```
+    ```
+    sudo adduser onebodymail
+    ```
 
-(set the password to something you will remember)
+    (set the password to something you will remember)
 
-Now edit `/etc/postfix/main.cf` to include the following (just add below any existing config, adjusting for your own domain):
+3.  Edit your Postfix config file:
 
-```
-mydestination = yourdomain.com, localhost.localdomain, localhost
-home_mailbox = Maildir/
-smtp_discard_ehlo_keywords=pipelining,discard
-message_size_limit = 25600000
-local_recipient_maps =
-luser_relay = onebodymail
-```
+    Now edit `/etc/postfix/main.cf` to include the following (just add below any existing config, adjusting for your own domain):
 
-Make sure you change `yourdomain.com` to your actual domain name.
+    ```
+    mydestination = members.mychurch.com, localhost.localdomain, localhost
+    home_mailbox = Maildir/
+    smtp_discard_ehlo_keywords=pipelining,discard
+    message_size_limit = 25600000
+    local_recipient_maps =
+    luser_relay = onebodymail
+    ```
 
-If that last line doesn't work, you may need to put `onebodymail@yourdomain.com` instead of just onebodymail.
+    Make sure you change `members.mychurch.com` to your actual domain name you use to access OneBody.
 
-The size limit is to give messages a limit of about 25MB. Increase or decrease to fit your own need.
+    If that last line doesn't work, you may need to put `onebodymail@members.mychurch.com` instead of just onebodymail.
 
-If the follow line is in there, be sure to remove it, or it won't work:
-```
-mailbox_command = procmail -a "$EXTENSION"
-```
+    The size limit is to give messages a limit of about 25MB. Increase or decrease to fit your own need.
 
-Then:
+4.  If the follow line is in there, be sure to remove it, or it won't work:
 
-```
-sudo postfix reload
-```
+    ```
+    mailbox_command = procmail -a "$EXTENSION"
+    ```
+
+5.  Reload postfix:
+
+    ```
+    sudo postfix reload
+    ```
 
 ## 3. Testing Delivery
 
