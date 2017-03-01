@@ -12,8 +12,6 @@ Following are instructions for setting up a [Mailgun](http://www.mailgun.com) ac
 
         0 	catch_all() 	forward("http://members.mychurch.com/emails.mime")
 
-    We have an automated way of doing this using the Mailgun api. To try it, visit http://members.mychurch.com/email_setup, enter your API key, and press the button. That should create the catchall route for you.
-
 1. Under the "Domain information" section, take note of your SMTP Login and Password information.
 
 **On your OneBody server:**
