@@ -14,6 +14,15 @@ Install Postfix and Courier POP on your server:
 
 ```
 sudo apt-get install postfix courier-pop
+```
+
+When prompted, choose "Internet Site" for the Postfix configuration.
+
+When prompted for the system name, enter the same domain you use to access OneBody, e.g. members.mychurch.com or whatever.
+
+Next, create a user:
+
+```
 sudo adduser onebodymail
 ```
 
