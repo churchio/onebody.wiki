@@ -13,7 +13,7 @@ At minimum you'll need an `MX` record pointing to your domain name.
 Install Postfix and Courier POP on your server:
 
 ```
-sudo aptitude install postfix courier-pop
+sudo apt-get install postfix courier-pop
 sudo adduser onebodymail
 ```
 
