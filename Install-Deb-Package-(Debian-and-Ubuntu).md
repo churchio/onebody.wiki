@@ -59,6 +59,11 @@ Read [[Scaling OneBody]] if you have lots of RAM and want to handle lots of user
 
 We also build OneBody nightly from the bleeding-edge master branch. No guarantees here!
 
-To install nightly packages, just replace "stable" above with "nightly". All other steps are the same.
+To install nightly packages, just edit the `/etc/apt/sources.list.d/onebody.list` file and replace "stable" with "nightly". Then do:
+
+```
+[sudo] apt-get update
+[sudo] apt-get install onebody
+```
 
 To upgrade from a nightly package back to a stable package, you might need to first uninstall the existing package.
