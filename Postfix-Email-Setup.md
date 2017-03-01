@@ -111,7 +111,7 @@ Check that something is there. A new file should appear in this directory every 
     1. Ensure you're sending from an address OneBody knows about, like your personal email address (make sure your profile in OneBody has the email address, otherwise your message will be rejected as unknown sender).
     2. Create a test group with one person in it (you), and give it an email address.
     3. Send a test message to that email address.
-    4. Run `script/inbox -e production` to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
+    4. Run the "inbox" script to tell OneBody to grab the message (be sure to give it a little while to let the message arrive).
 
     If that works, you should:
 
@@ -127,6 +127,19 @@ onebody run whenever -w
 ```
 
 **NOTE: this currently generates a bad crontab and I'm working on a fix now... -Tim**
+
+In the meantime, update your crontab like this:
+
+```
+su -l onebody
+crontab -e
+```
+
+Add the following:
+
+```
+* * * * * onebody run script/inbox -e production localhost onebodymail PASSWORD_YOU_SET_EARLIER
+```
 
 This will set your user's crontab so that it runs script/inbox once a minute.
 
