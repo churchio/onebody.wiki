@@ -58,7 +58,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
-    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.6.0`.
+    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.7.0`.
 
 5. Make sure Apache will be able to write tmp files and logs and such:
 
@@ -194,16 +194,30 @@ You need to set up your email server for outgoing email. Since signing up sends 
 ```bash
 cd /var/www/onebody
 git fetch origin
-git checkout 3.6.0
+git checkout 3.7.0
 bundle install --deployment
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
 ```
 
-(Replace `3.6.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
+(Replace `3.7.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
 
 ### Version-Specific Upgrade Information
+
+#### Upgrading from 3.6.0 to 3.7.0
+
+1.  The encoding used for string/text columns in the database has changed. The migration to update the encoding can take quite awhile, especially if you have a lot of data in your database. Also be sure to **make a backup of your database** (see https://github.com/churchio/onebody/wiki/Backups for help).
+
+2.  Imports were not being properly scoped by site id before, and now they are. You will need to manually fix any imports to point to the proper site. For most people, the following should work:
+
+    ```
+    onebody console # or rails console
+    [1] pry(main)> Import.unscoped.update_all('site_id = 1')
+      SQL (0.7ms)  UPDATE `imports` SET site_id = 1
+    => 23
+    [2] pry(main)> exit
+    ```
 
 #### Upgrading from 3.5.0 to 3.6.0
 
