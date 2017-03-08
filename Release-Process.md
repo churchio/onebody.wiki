@@ -68,7 +68,7 @@ Here's how we tag and build a new release of OneBody:
 
     (Replace `x.y.z` with the current version number.)
 
-    Log into the Amazon web console and make **both** of the resulting AMIs "public".
+    Log into the Amazon web console [here](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Images:sort=name) and make **both** of the resulting AMIs "public".
 
     Copy the AMI identifiers and update the [[Amazon AMI]] wiki page.
 
