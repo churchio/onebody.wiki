@@ -51,6 +51,7 @@ Here's how we tag and build a new release of OneBody:
 
     ```bash
     cd build
+    rm -rf output-virtualbox-iso
     packer build -on-error=abort -only=virtualbox-iso packer.json
     cd output-virtualbox-iso
     zip onebody-x.y.z-1.zip onebody-disk1.vmdk onebody.ovf
