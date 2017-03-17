@@ -11,7 +11,7 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 
 ## Details
 
-* The AMI is built from a stock Ubuntu 14.04 AMI.
+* The AMI is built from a stock Ubuntu 16.06 AMI.
 * Username for logging in on the terminal is `ubuntu`.
 
 ## Security Rule
