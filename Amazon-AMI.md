@@ -20,4 +20,4 @@ You will need to create a security rule to allow http web traffic and apply it t
 
 ## Upgrading
 
-Use the same [instructions for upgrading a manual install](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade).
+Use the same [instructions for upgrading a deb package](https://github.com/churchio/onebody/wiki/Install-Deb-Package-%28Debian-and-Ubuntu%29#how-to-upgrade).
