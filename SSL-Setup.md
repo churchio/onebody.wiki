@@ -2,7 +2,7 @@
 
 Your installed site is not secure by default.  You must obtain and install an SSL security certificate that is provided by a certificate authority.  Let's Encrypt is a freely available certificate authority provided by the Electronic Frontier Foundation, who provides and supports tools to automate the process of obtaining and renewing your certificate.  [This LE Getting Started](https://letsencrypt.org/getting-started/) article explains the basics of how it works.  The instructions below give you information on completing this install for yourself.
 
-_NOTE: As of this writing, the best way to add SSL to an install using the DigitalOcean automation was to compile and run the latest version of the Certbot client as opposed to the current "released" version.  This documentation should be updated once the released version includes this functionality._
+_NOTE: As of this writing, the best way to add SSL to an install using the DigitalOcean automation was to compile and run the latest version of the Certbot client as opposed to the current "released" version.  This documentation should be updated once the released version includes the ability to update nginx configs._
 
 ## Prerequisites
 
