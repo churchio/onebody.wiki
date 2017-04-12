@@ -5,8 +5,9 @@ Your installed site is not secure by default.  You must obtain and install an SS
 _NOTE: As of this writing, the best way to add SSL to an install using the DigitalOcean automation was to compile and run the latest version of the Certbot client as opposed to the current "released" version.  This documentation should be updated once the released version includes this functionality._
 
 ## Prerequisites
+
 1. You have completed the DigitalOcean push button install and verified the site is running. If you installed the deb package manually or you are using the EC2 image then that should work too.
-2. You own a domain name for the site and have set up DNS to resolve to the site's IP address, and you've proven this is working.
+2. You own a domain name for the site and have set up DNS to resolve to the site's IP address, and you've proven this is working, e.g. you can access your site by visiting yourdomain.com or members.yourdomain.com or whatever.
 3. You have been able to use SSH to access a console to the server so you can run commands.
 
 ## Process
