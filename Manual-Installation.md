@@ -58,7 +58,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     This will put the latest and greatest, bleeding edge OneBody code in the `/var/www/onebody` directory.
 
-    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.7.0`.
+    Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.8.0`.
 
 5. Make sure Apache will be able to write tmp files and logs and such:
 
@@ -194,16 +194,44 @@ You need to set up your email server for outgoing email. Since signing up sends 
 ```bash
 cd /var/www/onebody
 git fetch origin
-git checkout 3.7.0
+git checkout 3.8.0
 bundle install --deployment
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
 ```
 
-(Replace `3.7.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
+(Replace `3.8.0` with the version you're upgrading to. You can see the latest releases [here](https://github.com/churchio/onebody/releases).)
 
 ### Version-Specific Upgrade Information
+
+#### Upgrading from 3.7.0 to 3.8.0
+
+1. OneBody now looks for the `X-Forwarded-Proto` header to determine if the connection is secure. Your existing nginx config will need `proxy_set_header X-Forwarded-Proto $scheme;` added.
+
+2. The default nginx config now sets `client_max_body_size 80m;` to match increased document sizes of 75mb.
+
+Make both of these changes to your nginx config (`/etc/nginx/sites-available/onebody`) so that it looks like this:
+
+```
+upstream onebody {
+    # -snip-
+}
+
+server {
+    listen 80;
+    client_max_body_size 80m;                                     # <---- change this line to 80m
+
+    location / {
+        proxy_pass http://onebody;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;               # <---- add this line
+    }
+}
+```
+
+Be sure to restart nginx with `systemctl restart nginx`
 
 #### Upgrading from 3.6.0 to 3.7.0
 
