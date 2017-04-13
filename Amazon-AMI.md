@@ -2,10 +2,10 @@ We've used Packer.io to build an Amazon AMI (two actually), which you can use to
 
 |AMI ID      |Region                   |OneBody Version            |
 |------------|-------------------------|---------------------------|
-|ami-c63b9dd0|us-east-1 (N. Virginia)  |**3.7.0 (current version)**|
-|ami-d07f26b0|us-west-1 (N. California)|**3.7.0 (current version)**|
-|ami-f7ae6ee1|us-east-1 (N. Virginia)  |3.6.0                      |
-|ami-d9603cb9|us-west-1 (N. California)|3.6.0                      |
+|ami-8dfb719b|us-east-1 (N. Virginia)  |**3.8.0 (current version)**|
+|ami-940b2ef4|us-west-1 (N. California)|**3.8.0 (current version)**|
+|ami-c63b9dd0|us-east-1 (N. Virginia)  |3.7.0                      |
+|ami-d07f26b0|us-west-1 (N. California)|3.7.0                      |
 
 ![Amazon EC2 AMI](http://church.io/docs/img/ec2_ami.png)
 
