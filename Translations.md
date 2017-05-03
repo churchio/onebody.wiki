@@ -6,7 +6,7 @@ All of the User Interface (UI) for OneBody is written in a way that English text
 
 That means translating the UI is a matter of creating a set of files for a given language.
 
-To make this a bit more manageable, we use [OneSky](http://churchio.oneskyapp.com/collaboration/project?id=11209) to track all these different strings.
+To make this a bit more manageable, we use [Translation.io](http://translation.io/seven1m/onebody) to track all these different strings.
 
 When a string is changed in English, then we update the English strings in OneSky, and matching strings in other languages are marked as "outdated".
 
@@ -27,7 +27,7 @@ Here is a list of translations in the works:
 |Portuguese             |https://github.com/gustavobim, https://github.com/theprogramer|
 |Romanian               |https://github.com/georgebejan                                |
 |Russian                |https://github.com/rosko                                      |
-|Spanish (Latin America)|https://github.com/abalbin                                    |
+|Spanish (Mexico)       |                                                              |
 
 ## How can I help?
 
