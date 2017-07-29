@@ -1,4 +1,4 @@
-If you cannot log in as an administrator because you've forgotten your password, do this:
+If you cannot log in as an administrator because you've forgotten your password, ssh into your server and run these commands:
 
 ```
 onebody run rails console
