@@ -2,10 +2,25 @@
 
 Use `mysqldump` to export your SQL data, then create a compressed archive of it and all your OneBody files:
 
-```
-mysqldump -u root -p onebody > /var/www/onebody/db/onebody.sql
-tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody
-```
+1. Dump the database to a sql file:
+
+   ```
+   mysqldump -u root -p onebody > /var/www/onebody/db/onebody.sql
+   ```
+
+2. Check that the file contains data:
+
+   ```
+   less /var/www/onebody/db/onebody.sql
+   ```
+
+   **IMPORTANT:** Verify your customer data is in this file.
+
+3. Compress the file to save space:
+
+   ```
+   tar czvf ~/onebody_backup_`date +%Y-%m-%d-%H%M`.tgz /var/www/onebody
+   ```
 
 ### Restore
 
