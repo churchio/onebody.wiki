@@ -25,7 +25,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
     ```bash
     sudo apt-get install -y vim build-essential curl \
     libreadline-dev libcurl4-openssl-dev \
-    nodejs git mysql-server libmysqlclient-dev \
+    git mysql-server libmysqlclient-dev \
     libaprutil1-dev libapr1-dev \
     apache2 apache2-threaded-dev libapache2-mod-xsendfile \
     imagemagick
@@ -47,6 +47,13 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
     If you're on Debian, you can follow [the instructions here](https://www.ruby-lang.org/en/installation/#building-from-source) for compiling Ruby from source.
 
     Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.2.0" (or a newer version) in your console.
+
+1. Install Node.js:
+
+    ```
+    curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+    sudo apt-get install -y nodejs
+    ```
 
 1. Install Yarn:
 
@@ -116,7 +123,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
 1. `RAILS_ENV=production bundle exec rake assets:precompile` to prepare all the CSS and JavaScript files.
 
-    If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
+    If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js above.
 
 1. Add the [Passenger APT repository](https://www.phusionpassenger.com/library/install/apache/install/oss/trusty/) from Phusion (follow directions at that link) and then run: 
 
@@ -221,6 +228,13 @@ touch tmp/restart.txt
 ### Version-Specific Upgrade Information
 
 #### Upgrading from 3.8.0 to 3.9.0 (not yet released)
+
+Upgrade Node to a newer version:
+
+```
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
 
 Install Yarn, as described above. Then run `yarn install` inside the OneBody directory.
 
