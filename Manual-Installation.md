@@ -218,6 +218,8 @@ cd /var/www/onebody
 git fetch origin
 git checkout 3.8.0
 bundle install --deployment
+# see note below about installing yarn if you don't already have it
+yarn install
 RAILS_ENV=production bundle exec rake db:migrate
 RAILS_ENV=production bundle exec rake tmp:clear assets:precompile
 touch tmp/restart.txt
