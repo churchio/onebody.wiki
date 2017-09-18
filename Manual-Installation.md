@@ -220,6 +220,12 @@ touch tmp/restart.txt
 
 ### Version-Specific Upgrade Information
 
+#### Upgrading from 3.8.0 to 3.9.0 (not yet released)
+
+Install Yarn, as described above. Then run `yarn install` inside the OneBody directory.
+
+Last, run `RAILS_ENV=production bundle exec rake tmp:clear assets:precompile`.
+
 #### Upgrading from 3.7.0 to 3.8.0
 
 1. OneBody now looks for the `X-Forwarded-Proto` header to determine if the connection is secure. Your existing nginx config will need `proxy_set_header X-Forwarded-Proto $scheme;` added.
