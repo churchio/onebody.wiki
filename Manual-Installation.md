@@ -50,8 +50,6 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
 1. Install Yarn:
 
-    *NOTE: This is for the next release of OneBody; I'm putting it here in case I forget when releasing later.*
-
     ```
     curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
     echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
