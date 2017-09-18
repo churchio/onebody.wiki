@@ -13,7 +13,7 @@ If you installed manually, or if you installed on Digital Ocean or as an Amazon 
     sudo apt-get install -y nodejs
     ```
 
-2. Install Yarn:
+2. Install Yarn (for managing JavaScript dependencies):
 
     ```bash
     curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
