@@ -2,7 +2,7 @@ For first-time installs, see [[Installation]].
 
 If you installed manually, or if you installed on Digital Ocean or as an Amazon AMI before March 2016, then the following instructions are to be followed to upgrade to a newer release.
 
-**IMPORTANT: you must incrementally upgrade from one point release to another.**
+**IMPORTANT: you must incrementally upgrade from one point release to another.** If you are on a especially old release, you might want to [[Upgrade by Copying Data]] instead.
 
 ## Upgrading from 3.8.0 to 3.9.0 (not yet released)
 
