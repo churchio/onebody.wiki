@@ -20,7 +20,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
    If you are using RedHat/CentOS, SuSE or something else "enterprise" worthy, you're kinda on your own.
 
-2. Install all this software first:
+1. Install all this software first:
 
     ```bash
     sudo apt-get install -y vim build-essential curl \
@@ -35,7 +35,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     On Debian Jessie there is a "nodejs" package, but not on older Debian releases. You may need to [install Node.js by following these steps from Joyent](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
 
-3. Install Ruby 2.2 or higher. Brightbox has a Ruby package for Ubuntu, which you can install like this:
+1. Install Ruby 2.2 or higher. Brightbox has a Ruby package for Ubuntu, which you can install like this:
 
     ```bash
     sudo apt-get install -y software-properties-common
@@ -48,7 +48,18 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     Whatever method you choose, **don't move on from this step** until you can type `ruby --version` and see "ruby 2.2.0" (or a newer version) in your console.
 
-4. Now, let's get the OneBody source code!
+1. Install Yarn:
+
+    *NOTE: This is for the next release of OneBody; I'm putting it here in case I forget when releasing later.*
+
+    ```
+    curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+    echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+    sudo apt-get update
+    sudo apt-get install -y yarn
+    ```
+
+1. Now, let's get the OneBody source code!
 
     ```bash
     cd /var/www
@@ -60,7 +71,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     Now, it's recommened you switch to a tagged release of OneBody, which you can do with the command `git checkout 3.8.0`.
 
-5. Make sure Apache will be able to write tmp files and logs and such:
+1. Make sure Apache will be able to write tmp files and logs and such:
 
     ```bash
     mkdir -p tmp/pids log public/system
@@ -68,7 +79,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
     chmod -R 777 cache
     ```
 
-6. Now, create your database:
+1. Now, create your database:
 
     ```bash
     mysql -u root -e "create database onebody default character set utf8 default collate utf8_general_ci; grant all on onebody.* to onebody@localhost identified by 'onebody';"
@@ -78,11 +89,11 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     You'll notice we set the username and password to "onebody" and "onebody". That is ok, as long as you: 1) trust all the users logging into this Linux server (or you're the only one), and 2) do not grant access to users outside of localhost (notice the `onebody@localhost` part). If you cannot answer yes to both of those questions, then please change the password to something else (you'll just need to change it also in the `config/database.yml` file in the next step) and make sure `/var/www/onebody` is not accessible to those devious users you let on your server. :-)
 
-7. `cp config/database.yml{.mysql-example,}`
+1. `cp config/database.yml{.mysql-example,}`
 
     If you used something other than "onebody" for your MySQL password, then change it appropriately in this file using vim or nano or another text editor.
 
-8. Install the bundler gem and then use bundler to install all OneBody gem dependencies:
+1. Install the bundler gem and then use bundler to install all OneBody gem dependencies:
 
     ```bash
     sudo gem install bundler
@@ -91,19 +102,25 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     Do not continue if you get an error saying something could not be downloaded/compiled/installed. There may be other development packages that need to be installed here, like "libxml", so read the errors carefully, install the needed stuff, then come back and run this command again.
 
-9. `cp config/secrets.yml{.example,}` then edit the `config/secrets.yml` file and add a random secret token to the "production" section.
+1. `cp config/secrets.yml{.example,}` then edit the `config/secrets.yml` file and add a random secret token to the "production" section.
 
     (You can use `bundle exec rake secret` to generate a new random secret that you can copy and paste into the secrets.yml file, or just make up something really long and random by smashing your head on the keyboard.)
 
-10. `RAILS_ENV=production bundle exec rake db:migrate db:seed`
+1. `RAILS_ENV=production bundle exec rake db:migrate db:seed`
 
     Watch the output! Don't move on if you see an error on the screen.
 
-11. `RAILS_ENV=production bundle exec rake assets:precompile` to prepare all the CSS and JavaScript files.
+1. Install JavaScript dependencies:
+
+    ```
+    yarn install
+    ```
+
+1. `RAILS_ENV=production bundle exec rake assets:precompile` to prepare all the CSS and JavaScript files.
 
     If this step fails complaining about lack of JavaScript runtime, you should make sure you have Node.js installed. You should have installed Node.js in step 2.
 
-12. Add the [Passenger APT repository](https://www.phusionpassenger.com/library/install/apache/install/oss/trusty/) from Phusion (follow directions at that link) and then run: 
+1. Add the [Passenger APT repository](https://www.phusionpassenger.com/library/install/apache/install/oss/trusty/) from Phusion (follow directions at that link) and then run: 
 
     ```bash
     sudo apt-get update
@@ -120,7 +137,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     You should see `passenger_module` in the list. If you don't, go back, read the Passenger documentation, and try again.
 
-13. Next we need to edit the default vhost (or create a new vhost) and point the `DocumentRoot` to the `onebody/public` folder.
+1. Next we need to edit the default vhost (or create a new vhost) and point the `DocumentRoot` to the `onebody/public` folder.
 
     For Ubuntu/Debian, that looks something like this: `vim /etc/apache2/sites-available/default` or `vim /etc/apache2/sites-available/000-default.conf` and change the DocumentRoot to be `/var/www/onebody/public`.
 
@@ -130,7 +147,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
         XSendFile On
         XSendFilePath /var/www/onebody/public/system
 
-14. Now enable the xsendfile Apache module and restart Apache:
+1. Now enable the xsendfile Apache module and restart Apache:
 
     ```bash
     sudo a2enmod xsendfile
@@ -143,11 +160,11 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     Oh, and a few more things:
 
-15. Pick a path in the [[Email Setup]] page to set up incoming and outgoing email.
+1. Pick a path in the [[Email Setup]] page to set up incoming and outgoing email.
 
     Incoming and outgoing email is a **must** for group interaction and person-to-person communication. Also, since signing up as a new user sends an email to admins, **sign-up will fail with a big ugly error message for new users** until this is complete.
 
-16. Write the user crontab:
+1. Write the user crontab:
 
     ```bash
     RAILS_ENV=production bundle exec whenever -w
@@ -155,13 +172,13 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     This is necessary for a whole lot of things (you can see what it wrote by typing `crontab -l`) such as incoming email, group membership updates, news feed imports, etc.
 
-17. Set up DNS on your domain so you can use `members.mychurch.org` instead of `111.222.333.444`.
+1. Set up DNS on your domain so you can use `members.mychurch.org` instead of `111.222.333.444`.
 
     You need an `A` record pointing your domain to your IP address. It's pretty simple.
 
     You'll also need an MX record for incoming email. See [[Email Setup]] for help with that.
 
-18. [[SSL Setup]]
+1. [[SSL Setup]]
 
 Whew! We know that was a lot. If you made it this far, and OneBody is running, then congratulations!
 
