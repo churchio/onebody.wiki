@@ -14,7 +14,7 @@ Use `mysqldump` to export your SQL data, then create a compressed archive of it 
    less /var/www/onebody/db/onebody.sql
    ```
 
-   **IMPORTANT:** Verify your customer data is in this file.
+   **IMPORTANT:** Verify your church's data is in this file.
 
    Press `q` to quit this view.
 
