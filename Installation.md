@@ -40,8 +40,8 @@ Based on how you chose to **install** OneBody, there is a different method for h
 |Installation Method|How to Upgrade|
 |-------------------|--------------|
 |Debian/Ubuntu Package|`apt-get update && apt-get install onebody` and follow on-screen instructions (if any)|
-|DigitalOcean installer / Amazon EC2 AMI / Virtual Appliance (OVF)|if `dpkg -s onebody | grep Status` says it's installed, then just run: `apt-get update && apt-get install onebody`<br>otherwise: [instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
-|Manual install|[instructions for manually upgrading](https://github.com/churchio/onebody/wiki/Manual-Installation#how-to-upgrade)|
+|DigitalOcean installer / Amazon EC2 AMI / Virtual Appliance (OVF)|if `dpkg -s onebody | grep Status` says it's installed, then just run: `apt-get update && apt-get install onebody`<br>otherwise: [[How to Upgrade Manually]]|
+|Manual install|[[How to Upgrade Manually]]|
 |Capistrano|`cap deploy` :-)|
 
 Alternatively, if you'd rather install OneBody from a fresh download (using any of the techniques at the top of this page), you can then [[Upgrade by Copying Data]] from your old install to the new one.
