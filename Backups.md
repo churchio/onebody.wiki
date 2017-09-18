@@ -16,6 +16,8 @@ Use `mysqldump` to export your SQL data, then create a compressed archive of it 
 
    **IMPORTANT:** Verify your customer data is in this file.
 
+   Press `q` to quit this view.
+
 3. Compress the file to save space:
 
    ```
