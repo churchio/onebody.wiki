@@ -26,16 +26,12 @@ _NOTE: As of this writing, the best way to add SSL to an install using the Digit
 
             ...
 
-3. Follow the instructions on [this article](https://certbot.eff.org/docs/contributing.html#running-a-local-copy-of-the-client) to run a local copy of the certbot client.  You will end up entering commands similar to these:
+3. Follow the instructions [here](https://certbot.eff.org/) to install certbot.
+
+4. Now run certbot:
 
    ```
-     cd ~
-     git clone https://github.com/certbot/certbot
-     cd certbot
-     ./letsencrypt-auto-source/letsencrypt-auto --os-packages-only
-     ./tools/venv.sh
-     source ./venv/bin/activate
-     certbot --nginx
+   sudo certbot --nginx
    ```
 
 If this all completed successfully, you should see messages at the end that suggest how to test your site to make sure it's working; you should also be able to go to your site at `https://www.yourdomain.com` and see OneBody come up.
