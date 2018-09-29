@@ -16,7 +16,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 
 |Method|Difficulty|Time Needed|Advantage|
 |------|----------|-----------|---------|
-|[![Install on DigitalOcean](http://installer.71m.us/button.svg)](http://installer.71m.us/install?url=https://github.com/churchio/onebody)|Easy|~ 10mins|Just a few clicks|
+|[![Install on DigitalOcean](http://installer.71m.us/button.svg)](http://installer.71m.us/install?url=https://github.com/seven1m/onebody)|Easy|~ 10mins|Just a few clicks|
 |[[Deb Package\|Install Deb Package (Debian and Ubuntu)]]|Moderate| ~ 15mins|Use your own Ubuntu or Debian server|
 |[[Amazon EC2 (AMI)\|Amazon AMI]]|Moderate|~ 15mins|Leverage Amazon's infrastructure|
 |[[OVF (VirtualBox/VMWare)\|Virtual Appliance]]|Moderate|~ 15mins*|Use your existing virtualization infrastructure|
@@ -25,7 +25,7 @@ We have many different ways to install OneBody, based on your expertise/needs. C
 
 *Plus the time it takes to download a 1 GiB file.
 
-If you're not sure which way to go, or if you have any trouble, [join the Slack chat](http://chat.church.io/) or [post to the Google Group](https://groups.google.com/forum/#!forum/churchio) and ask for help!
+If you're not sure which way to go, or if you have any trouble, [post to the Google Group](https://groups.google.com/forum/#!forum/churchio) and ask for help!
 
 ## Next Steps
 
