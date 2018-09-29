@@ -1,7 +1,5 @@
 OneBody is a private member portal for churches, built with Ruby on Rails.
 
-You can see screenshots and a feature list at https://church.io.
-
 ## Install Now
 
 See the [[Installation]] page for all the different ways to install OneBody.
