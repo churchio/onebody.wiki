@@ -10,25 +10,25 @@ Instructions below give an example of how to install the OVF in VirtualBox, but 
 
 3. Import the appliance by selecting the `onebody.ovf` file you just got from the zip file.
 
-      ![](http://church.io/docs/img/ovf_step1.png?1)
+      ![](https://downloads.church.io/onebody/docs/ovf_step1.png?1)
 
-      ![](http://church.io/docs/img/ovf_step2.png?2)
+      ![](https://downloads.church.io/onebody/docs/ovf_step2.png?2)
 
 4. Once the machine is imported, right-click and choose *settings*.
 
-      ![](http://church.io/docs/img/ovf_step3.png?3)
+      ![](https://downloads.church.io/onebody/docs/ovf_step3.png?3)
 
 5. Click the *Network* tab and then choose *advanced*.
 
-      ![](http://church.io/docs/img/ovf_step4.png?4)
+      ![](https://downloads.church.io/onebody/docs/ovf_step4.png?4)
 
 6. Click *Port Forwarding*
 
-      ![](http://church.io/docs/img/ovf_step5.png?5)
+      ![](https://downloads.church.io/onebody/docs/ovf_step5.png?5)
 
 7. Forward port 8080 from your local machine to the VM, as shown here:
 
-      ![](http://church.io/docs/img/ovf_step6.png?6)
+      ![](https://downloads.church.io/onebody/docs/ovf_step6.png?6)
 
 8. Save the settings and start the VM.
 
@@ -71,4 +71,4 @@ You can help write this section! How are you using this appliance?
 
 If you get a black screen on boot in VirtualBox, here is how to fix it:
 
-![](http://church.io/docs/img/disable_nested_paging.png)
+![](https://downloads.church.io/onebody/docs/disable_nested_paging.png)
