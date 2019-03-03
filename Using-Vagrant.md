@@ -15,7 +15,7 @@ Vagrant is free and runs on Windows, Mac, and Linux. It works by launching a vir
 
 ## View the App in Your Browser
 
-Visit the site running in development mode at [localhost:8080](http://localhost:8080).
+Visit the site running in development mode at [localhost:3000](http://localhost:3000).
 
 ## Use Your Favorite Editor
 
@@ -31,7 +31,7 @@ To gain access to the vagrant box terminal, run `vagrant ssh` to get an active S
 
 ## Restarting the Rails Server
 
-To restart the Rails server, type `touch tmp/restart.txt`. Or you can `vagrant reload` to restart the dev box.
+To restart the Rails server, type `vagrant ssh -c "sudo systemctl restart thin"`. Or you can `vagrant reload` to restart the dev box.
 
 ## Using MailCatcher (testing email)
 
