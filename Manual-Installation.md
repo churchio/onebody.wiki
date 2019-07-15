@@ -68,7 +68,7 @@ If you're logged in as the `root` user, then everywhere you see `sudo` below, yo
 
     ```bash
     cd /var/www
-    git clone git://github.com/churchio/onebody.git
+    git clone git://github.com/seven1m/onebody.git
     cd onebody
     ```
 
